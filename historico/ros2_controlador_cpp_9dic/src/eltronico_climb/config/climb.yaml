@@ -1,0 +1,8 @@
+eltronico_climb:
+  ros__parameters:
+    frequency: 50.0
+    joint_speed_deg_s: 13.0
+    behavior: idle
+    step_number: 1
+    # Solo diagnostico, nunca condicion de movimiento.
+    climb_allow_geometric_clearance: true

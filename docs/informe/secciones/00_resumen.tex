@@ -1,0 +1,8 @@
+\section*{Resumen}
+\addcontentsline{toc}{section}{Resumen}
+
+\robot{} es un robot bípedo de 230 × 249 × 244 mm en reposo, diseñado para aproximarse a la escalera del laboratorio, evitar un obstáculo y subir un peldaño de 179 mm sin ruedas activas. Tiene dos patas de dos articulaciones (cadera y rodilla) movidas por cuatro servos continuos Parallax Feedback 360 con una reducción de engranajes 3:1, y un apoyo delantero retráctil con rueda loca accionado por un servo MG90S. Una Raspberry Pi 4B controla los servos a través de un PCA9685 y lee la realimentación Hall de cada motor, una IMU MPU6050, un ultrasonidos HC-SR04 y un receptor IR que, con un mando, hace de botón físico de arranque y parada.
+
+El software está en ROS~2 Jazzy y se reparte en dos workspaces: \texttt{real\_ws} (servidor de hardware, TUI, mando IR y GPIO), que se ejecuta en la Pi dentro de Docker, y \texttt{sim\_ws} (Gazebo Harmonic, controladores de marcha, gemelo digital). El robot real dispone de modos de marcha, retracción del apoyo, subida grabada y marcha «rueda» con rumbo por IMU y evasión de obstáculos. Las pruebas en simulación completan la aproximación y los modos de subida en el gemelo cinemático; en el robot real se han ejecutado las fases de aproximación, retracción y avance.
+\clearpage
+

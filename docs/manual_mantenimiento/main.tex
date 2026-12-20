@@ -1,0 +1,20 @@
+\documentclass[11pt,a4paper]{article}
+\makeatletter\def\input@path{{./}{../}{manual_mantenimiento/}}\makeatother
+\input{comun/preambulo}
+\begin{document}
+\portada{Eltronico}{Manual de mantenimiento}
+Guía práctica de la instalación con PCB de alimentación y adaptación de señal integrada. Revisión: 20 de diciembre de 2026.
+\tableofcontents
+\medskip
+\textbf{Antes de intervenir:} apagar la Raspberry Pi, cortar la alimentación y desconectar la LiPo. Las conexiones se identifican por la serigrafía y por los números de pin de esta guía.
+\clearpage
+\input{secciones/01_esquema}
+\clearpage
+\input{secciones/02_pinout}
+\clearpage
+\input{secciones/03_bateria}
+\clearpage
+\input{secciones/04_materiales}
+\clearpage
+\input{secciones/05_cableado}
+\end{document}

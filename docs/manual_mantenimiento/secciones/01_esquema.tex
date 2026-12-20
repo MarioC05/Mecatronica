@@ -1,0 +1,29 @@
+\section{Esquema eléctrico y PCB}
+La LiPo 2S alimenta la PCB del robot. Esta placa proporciona las ramas de 5 V y 6 V e incorpora la adaptación de ECHO del HC-SR04. \textbf{No se añaden divisores de tensión externos}: el sensor y la Raspberry se conectan a los puertos correspondientes de la PCB.
+\begin{figure}[H]
+\centering\includegraphics[width=\linewidth]{esquema_potencia_actual.pdf}
+\caption{Alimentación actual mediante la PCB. Todas las masas son comunes; los positivos de 5 V y 6 V son distintos.}
+\end{figure}
+\begin{minipage}{.40\linewidth}
+\centering\includegraphics[width=\linewidth]{pcb_eltronico_3d.png}\par
+{\footnotesize Vista CAD de la PCB utilizada; referencia para reconocer el diseño.}
+\end{minipage}\hfill
+\begin{minipage}{.57\linewidth}
+\small
+\begin{tabularx}{\linewidth}{@{}l X@{}}
+\toprule Puerto & Función y pines \\\midrule
+J1 & 1: BAT+; 2: GND \\
+J2 y J4--J7 & 1: +5 V; 2: GND \\
+J3 & 1: +6 V; 2: GND \\
+J8: sensor & 1: +5 V; 2: TRIG; 3: ECHO\_5V; 4: GND \\
+J9: Raspberry & 1: TRIG; 2: ECHO\_GPIO adaptado; 3: GND \\
+\bottomrule
+\end{tabularx}
+\end{minipage}
+\medskip
+\begin{itemize}
+\item \textbf{5 V:} Raspberry Pi por GPIO, MG90S, HC-SR04 y NeoPixel. Los puntos J2/J4--J7 comparten una misma salida; no son fuentes independientes.
+\item \textbf{6 V:} cuatro servos Parallax. Si V+ del PCA9685 está conectado a 6 V, el positivo del MG90S se toma de 5 V por separado; PCA4 aporta su señal PWM.
+\item \textbf{3,3 V de la Pi:} lógica VCC del PCA9685, IMU y receptor IR. La alimentación de motores no se conecta a esos pines lógicos.
+\end{itemize}
+La PCB distribuye y regula la alimentación; \textbf{no carga ni balancea la batería}. Antes de conectar equipos, comprobar polaridad y tensión en las salidas. Los números J1--J9 corresponden al proyecto KiCad de la entrega: seguir su serigrafía, no deducir el orden de los pines de una perspectiva del render.

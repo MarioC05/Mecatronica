@@ -1,0 +1,3137 @@
+{
+  "CAD": "eltronico_patas.FCStd",
+  "piezas": [
+    {
+      "nombre_CAD": "FrontStrut",
+      "etiqueta_CAD": "pata_extensible",
+      "link": "front_leg",
+      "malla": "pybullet_meshes/cad_actual/FrontStrut.stl",
+      "pivote_global_m": [
+        0.09,
+        0.0,
+        0.199
+      ],
+      "origen_visual_m": [
+        -0.09,
+        -0.0,
+        -0.199
+      ],
+      "bounds_CAD_mm": [
+        [
+          80.0,
+          -9.0,
+          10.0
+        ],
+        [
+          100.0,
+          9.0,
+          207.9972
+        ]
+      ],
+      "triangulos": 560,
+      "visual_anterior": "front_strut",
+      "rgba": ".65 .68 .72 1"
+    },
+    {
+      "nombre_CAD": "MPU6050MountBossV23_1",
+      "etiqueta_CAD": "MPU6050MountBossV23_1 · MPU6050MountBossV23_1",
+      "link": "base",
+      "malla": "pybullet_meshes/cad_actual/MPU6050MountBossV23_1.stl",
+      "pivote_global_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origen_visual_m": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "bounds_CAD_mm": [
+        [
+          19.9026,
+          -9.0993,
+          230.0
+        ],
+        [
+          24.1,
+          -4.9007,
+          233.0
+        ]
+      ],
+      "triangulos": 504,
+      "visual_anterior": "mpu6050_mount_boss_v23_1",
+      "rgba": ".65 .68 .72 1"
+    },
+    {
+      "nombre_CAD": "MPU6050MountBossV23_2",
+      "etiqueta_CAD": "MPU6050MountBossV23_2 · MPU6050MountBossV23_2",
+      "link": "base",
+      "malla": "pybullet_meshes/cad_actual/MPU6050MountBossV23_2.stl",
+      "pivote_global_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origen_visual_m": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "bounds_CAD_mm": [
+        [
+          19.9026,
+          4.9007,
+          230.0
+        ],
+        [
+          24.1,
+          9.0993,
+          233.0
+        ]
+      ],
+      "triangulos": 504,
+      "visual_anterior": "mpu6050_mount_boss_v23_2",
+      "rgba": ".65 .68 .72 1"
+    },
+    {
+      "nombre_CAD": "NeoPixelTabV23_1",
+      "etiqueta_CAD": "NeoPixelTabV23_1 · NeoPixelTabV23_1",
+      "link": "base",
+      "malla": "pybullet_meshes/cad_actual/NeoPixelTabV23_1.stl",
+      "pivote_global_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origen_visual_m": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "bounds_CAD_mm": [
+        [
+          -28.0,
+          -3.5,
+          240.7
+        ],
+        [
+          -18.5,
+          3.5,
+          243.2
+        ]
+      ],
+      "triangulos": 284,
+      "visual_anterior": "neo_pixel_tab_v23_1",
+      "rgba": ".65 .68 .72 1"
+    },
+    {
+      "nombre_CAD": "NeoPixelTabV23_2",
+      "etiqueta_CAD": "NeoPixelTabV23_2 · NeoPixelTabV23_2",
+      "link": "base",
+      "malla": "pybullet_meshes/cad_actual/NeoPixelTabV23_2.stl",
+      "pivote_global_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origen_visual_m": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "bounds_CAD_mm": [
+        [
+          -62.134,
+          15.9365,
+          240.7
+        ],
+        [
+          -52.634,
+          22.9365,
+          243.2
+        ]
+      ],
+      "triangulos": 284,
+      "visual_anterior": "neo_pixel_tab_v23_2",
+      "rgba": ".65 .68 .72 1"
+    },
+    {
+      "nombre_CAD": "NeoPixelTabV23_3",
+      "etiqueta_CAD": "NeoPixelTabV23_3 · NeoPixelTabV23_3",
+      "link": "base",
+      "malla": "pybullet_meshes/cad_actual/NeoPixelTabV23_3.stl",
+      "pivote_global_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origen_visual_m": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "bounds_CAD_mm": [
+        [
+          -62.134,
+          -22.9365,
+          240.7
+        ],
+        [
+          -52.634,
+          -15.9365,
+          243.2
+        ]
+      ],
+      "triangulos": 284,
+      "visual_anterior": "neo_pixel_tab_v23_3",
+      "rgba": ".65 .68 .72 1"
+    },
+    {
+      "nombre_CAD": "PCA9685BasePostV25_1",
+      "etiqueta_CAD": "PCA9685BasePostV25_1 · PCA9685BasePostV25_1",
+      "link": "base",
+      "malla": "pybullet_meshes/cad_actual/PCA9685BasePostV25_1.stl",
+      "pivote_global_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origen_visual_m": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "bounds_CAD_mm": [
+        [
+          48.0031,
+          11.7508,
+          195.5
+        ],
+        [
+          53.0,
+          16.7492,
+          202.0
+        ]
+      ],
+      "triangulos": 504,
+      "visual_anterior": "pca9685_base_post_v25_1",
+      "rgba": ".65 .68 .72 1"
+    },
+    {
+      "nombre_CAD": "PCA9685BasePostV25_2",
+      "etiqueta_CAD": "PCA9685BasePostV25_2 · PCA9685BasePostV25_2",
+      "link": "base",
+      "malla": "pybullet_meshes/cad_actual/PCA9685BasePostV25_2.stl",
+      "pivote_global_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origen_visual_m": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "bounds_CAD_mm": [
+        [
+          103.9031,
+          11.7508,
+          195.5
+        ],
+        [
+          108.9,
+          16.7492,
+          202.0
+        ]
+      ],
+      "triangulos": 504,
+      "visual_anterior": "pca9685_base_post_v25_2",
+      "rgba": ".65 .68 .72 1"
+    },
+    {
+      "nombre_CAD": "PCA9685BasePostV25_3",
+      "etiqueta_CAD": "PCA9685BasePostV25_3 · PCA9685BasePostV25_3",
+      "link": "base",
+      "malla": "pybullet_meshes/cad_actual/PCA9685BasePostV25_3.stl",
+      "pivote_global_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origen_visual_m": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "bounds_CAD_mm": [
+        [
+          48.0031,
+          30.8008,
+          195.5
+        ],
+        [
+          53.0,
+          35.7992,
+          202.0
+        ]
+      ],
+      "triangulos": 504,
+      "visual_anterior": "pca9685_base_post_v25_3",
+      "rgba": ".65 .68 .72 1"
+    },
+    {
+      "nombre_CAD": "PCA9685BasePostV25_4",
+      "etiqueta_CAD": "PCA9685BasePostV25_4 · PCA9685BasePostV25_4",
+      "link": "base",
+      "malla": "pybullet_meshes/cad_actual/PCA9685BasePostV25_4.stl",
+      "pivote_global_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origen_visual_m": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "bounds_CAD_mm": [
+        [
+          103.9031,
+          30.8008,
+          195.5
+        ],
+        [
+          108.9,
+          35.7992,
+          202.0
+        ]
+      ],
+      "triangulos": 504,
+      "visual_anterior": "pca9685_base_post_v25_4",
+      "rgba": ".65 .68 .72 1"
+    },
+    {
+      "nombre_CAD": "PiCameraCarrierV27",
+      "etiqueta_CAD": "PiCameraCarrierV27 · PiCameraCarrierV27",
+      "link": "base",
+      "malla": "pybullet_meshes/cad_actual/PiCameraCarrierV27.stl",
+      "pivote_global_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origen_visual_m": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "bounds_CAD_mm": [
+        [
+          112.4,
+          9.5,
+          202.2002
+        ],
+        [
+          121.8,
+          36.5,
+          235.7998
+        ]
+      ],
+      "triangulos": 2064,
+      "visual_anterior": "pi_camera_carrier_v27",
+      "rgba": ".65 .68 .72 1"
+    },
+    {
+      "nombre_CAD": "PiCaseLid",
+      "etiqueta_CAD": "PiCaseLid · PiCaseLid",
+      "link": "base",
+      "malla": "pybullet_meshes/cad_actual/PiCaseLid.stl",
+      "pivote_global_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origen_visual_m": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "bounds_CAD_mm": [
+        [
+          -104.0,
+          -39.75,
+          241.25
+        ],
+        [
+          125.5,
+          41.0,
+          243.75
+        ]
+      ],
+      "triangulos": 1296,
+      "visual_anterior": "pi_case_lid",
+      "rgba": ".65 .68 .72 1"
+    },
+    {
+      "nombre_CAD": "Pololu1405MountV23_1",
+      "etiqueta_CAD": "Pololu1405MountV23_1 · Pololu1405MountV23_1",
+      "link": "base",
+      "malla": "pybullet_meshes/cad_actual/Pololu1405MountV23_1.stl",
+      "pivote_global_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origen_visual_m": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "bounds_CAD_mm": [
+        [
+          -35.4,
+          23.8,
+          213.0
+        ],
+        [
+          -9.6,
+          36.2,
+          216.0
+        ]
+      ],
+      "triangulos": 532,
+      "visual_anterior": "pololu1405_mount_v23_1",
+      "rgba": ".65 .68 .72 1"
+    },
+    {
+      "nombre_CAD": "Pololu1405WallSpacerV26",
+      "etiqueta_CAD": "Pololu1405WallSpacerV26 · Pololu1405WallSpacerV26",
+      "link": "base",
+      "malla": "pybullet_meshes/cad_actual/Pololu1405WallSpacerV26.stl",
+      "pivote_global_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origen_visual_m": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "bounds_CAD_mm": [
+        [
+          -35.4,
+          36.2,
+          213.0
+        ],
+        [
+          -33.4,
+          36.75,
+          216.0
+        ]
+      ],
+      "triangulos": 12,
+      "visual_anterior": "pololu1405_wall_spacer_v26",
+      "rgba": ".65 .68 .72 1"
+    },
+    {
+      "nombre_CAD": "ServoBECCradleV26_1",
+      "etiqueta_CAD": "ServoBECCradleV26_1 · ServoBECCradleV26_1 · holgura servo",
+      "link": "base",
+      "malla": "pybullet_meshes/cad_actual/ServoBECCradleV26_1.stl",
+      "pivote_global_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origen_visual_m": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "bounds_CAD_mm": [
+        [
+          41.5,
+          -33.5,
+          202.5
+        ],
+        [
+          57.5,
+          -30.5,
+          204.5
+        ]
+      ],
+      "triangulos": 20,
+      "visual_anterior": "servo_beccradle_v26_1",
+      "rgba": ".65 .68 .72 1"
+    },
+    {
+      "nombre_CAD": "ServoBECCradleV26_2",
+      "etiqueta_CAD": "ServoBECCradleV26_2 · ServoBECCradleV26_2",
+      "link": "base",
+      "malla": "pybullet_meshes/cad_actual/ServoBECCradleV26_2.stl",
+      "pivote_global_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origen_visual_m": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "bounds_CAD_mm": [
+        [
+          62.5,
+          -33.5,
+          202.5
+        ],
+        [
+          78.5,
+          -30.5,
+          204.5
+        ]
+      ],
+      "triangulos": 12,
+      "visual_anterior": "servo_beccradle_v26_2",
+      "rgba": ".65 .68 .72 1"
+    },
+    {
+      "nombre_CAD": "ServoBECCradleV26_3",
+      "etiqueta_CAD": "ServoBECCradleV26_3 · ServoBECCradleV26_3 · holgura servo",
+      "link": "base",
+      "malla": "pybullet_meshes/cad_actual/ServoBECCradleV26_3.stl",
+      "pivote_global_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origen_visual_m": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "bounds_CAD_mm": [
+        [
+          41.5,
+          -29.5,
+          202.5
+        ],
+        [
+          57.5,
+          -26.5,
+          204.5
+        ]
+      ],
+      "triangulos": 36,
+      "visual_anterior": "servo_beccradle_v26_3",
+      "rgba": ".65 .68 .72 1"
+    },
+    {
+      "nombre_CAD": "ServoBECCradleV26_4",
+      "etiqueta_CAD": "ServoBECCradleV26_4 · ServoBECCradleV26_4",
+      "link": "base",
+      "malla": "pybullet_meshes/cad_actual/ServoBECCradleV26_4.stl",
+      "pivote_global_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origen_visual_m": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "bounds_CAD_mm": [
+        [
+          62.5,
+          -29.5,
+          202.5
+        ],
+        [
+          78.5,
+          -26.5,
+          204.5
+        ]
+      ],
+      "triangulos": 12,
+      "visual_anterior": "servo_beccradle_v26_4",
+      "rgba": ".65 .68 .72 1"
+    },
+    {
+      "nombre_CAD": "SpeakerCradleV23",
+      "etiqueta_CAD": "SpeakerCradleV23 · SpeakerCradleV23",
+      "link": "base",
+      "malla": "pybullet_meshes/cad_actual/SpeakerCradleV23.stl",
+      "pivote_global_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origen_visual_m": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "bounds_CAD_mm": [
+        [
+          38.5193,
+          -30.4952,
+          234.3
+        ],
+        [
+          69.5,
+          0.4952,
+          235.8
+        ]
+      ],
+      "triangulos": 504,
+      "visual_anterior": "speaker_cradle_v23",
+      "rgba": ".65 .68 .72 1"
+    },
+    {
+      "nombre_CAD": "SpeakerLidPostV23_1",
+      "etiqueta_CAD": "SpeakerLidPostV23_1 · SpeakerLidPostV23_1",
+      "link": "base",
+      "malla": "pybullet_meshes/cad_actual/SpeakerLidPostV23_1.stl",
+      "pivote_global_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origen_visual_m": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "bounds_CAD_mm": [
+        [
+          51.75,
+          -0.9,
+          235.0
+        ],
+        [
+          56.25,
+          2.3,
+          241.0
+        ]
+      ],
+      "triangulos": 266,
+      "visual_anterior": "speaker_lid_post_v23_1",
+      "rgba": ".65 .68 .72 1"
+    },
+    {
+      "nombre_CAD": "SpeakerLidPostV23_2",
+      "etiqueta_CAD": "SpeakerLidPostV23_2 · SpeakerLidPostV23_2",
+      "link": "base",
+      "malla": "pybullet_meshes/cad_actual/SpeakerLidPostV23_2.stl",
+      "pivote_global_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origen_visual_m": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "bounds_CAD_mm": [
+        [
+          38.1534,
+          -24.45,
+          235.0
+        ],
+        [
+          42.6534,
+          -21.25,
+          241.0
+        ]
+      ],
+      "triangulos": 266,
+      "visual_anterior": "speaker_lid_post_v23_2",
+      "rgba": ".65 .68 .72 1"
+    },
+    {
+      "nombre_CAD": "SpeakerLidPostV23_3",
+      "etiqueta_CAD": "SpeakerLidPostV23_3 · SpeakerLidPostV23_3",
+      "link": "base",
+      "malla": "pybullet_meshes/cad_actual/SpeakerLidPostV23_3.stl",
+      "pivote_global_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origen_visual_m": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "bounds_CAD_mm": [
+        [
+          65.3466,
+          -24.45,
+          235.0
+        ],
+        [
+          69.8466,
+          -21.25,
+          241.0
+        ]
+      ],
+      "triangulos": 266,
+      "visual_anterior": "speaker_lid_post_v23_3",
+      "rgba": ".65 .68 .72 1"
+    },
+    {
+      "nombre_CAD": "V50_RaspberryPi4B_STEP_V23",
+      "etiqueta_CAD": "Raspberry Pi 4B 8GB · modelo STEP PartCAD/CanaKit · 92 sólidos",
+      "link": "base",
+      "malla": "pybullet_meshes/cad_actual/V50_RaspberryPi4B_STEP_V23.stl",
+      "pivote_global_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origen_visual_m": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "bounds_CAD_mm": [
+        [
+          -101.5,
+          -29.75,
+          220.5
+        ],
+        [
+          -13.5,
+          27.25,
+          238.5
+        ]
+      ],
+      "triangulos": 28824,
+      "visual_anterior": "raspberry_pi4_b_step_v23",
+      "rgba": ".2 .25 .3 1"
+    },
+    {
+      "nombre_CAD": "V50_PiCameraBoardV24",
+      "etiqueta_CAD": "IADIY MCM8M30M7F1 · placa IMX219 25×25 mm · FPC 15 pines",
+      "link": "base",
+      "malla": "pybullet_meshes/cad_actual/V50_PiCameraBoardV24.stl",
+      "pivote_global_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origen_visual_m": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "bounds_CAD_mm": [
+        [
+          114.0,
+          10.5,
+          206.5
+        ],
+        [
+          115.6,
+          35.5,
+          231.5
+        ]
+      ],
+      "triangulos": 12,
+      "visual_anterior": "pi_camera_board_v24",
+      "rgba": ".2 .25 .3 1"
+    },
+    {
+      "nombre_CAD": "V50_PiCameraLensV24",
+      "etiqueta_CAD": "IADIY M7 · portaobjetivo y lente IMX219 · Ø8 mm",
+      "link": "base",
+      "malla": "pybullet_meshes/cad_actual/V50_PiCameraLensV24.stl",
+      "pivote_global_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origen_visual_m": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "bounds_CAD_mm": [
+        [
+          115.6,
+          19.0012,
+          215.005
+        ],
+        [
+          122.3,
+          26.9988,
+          223.0
+        ]
+      ],
+      "triangulos": 500,
+      "visual_anterior": "pi_camera_lens_v24",
+      "rgba": ".2 .25 .3 1"
+    },
+    {
+      "nombre_CAD": "V50_AdafruitPCA9685_815_STEP_V23",
+      "etiqueta_CAD": "Adafruit PCA9685 #815 · pines de servos hacia arriba · zona de cableado libre",
+      "link": "base",
+      "malla": "pybullet_meshes/cad_actual/V50_AdafruitPCA9685_815_STEP_V23.stl",
+      "pivote_global_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origen_visual_m": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "bounds_CAD_mm": [
+        [
+          47.295,
+          11.123,
+          199.9902
+        ],
+        [
+          109.525,
+          36.523,
+          212.0902
+        ]
+      ],
+      "triangulos": 73899,
+      "visual_anterior": "adafruit_pca9685_815_step_v23",
+      "rgba": ".2 .25 .3 1"
+    },
+    {
+      "nombre_CAD": "V50_PCA9685ServoPlugHipRight",
+      "etiqueta_CAD": "PCA9685 · conector hembra de 3 pines · cadera derecha · canal 0",
+      "link": "base",
+      "malla": "pybullet_meshes/cad_actual/V50_PCA9685ServoPlugHipRight.stl",
+      "pivote_global_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origen_visual_m": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "bounds_CAD_mm": [
+        [
+          53.5,
+          11.8,
+          211.98
+        ],
+        [
+          56.5,
+          19.8,
+          217.98
+        ]
+      ],
+      "triangulos": 12,
+      "visual_anterior": "pca9685_servo_plug_hip_right",
+      "rgba": ".2 .25 .3 1"
+    },
+    {
+      "nombre_CAD": "V50_MPU6050BoardV23",
+      "etiqueta_CAD": "IMU ARCELI MPU6050 · módulo compacto 20×16×1.6",
+      "link": "base",
+      "malla": "pybullet_meshes/cad_actual/V50_MPU6050BoardV23.stl",
+      "pivote_global_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origen_visual_m": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "bounds_CAD_mm": [
+        [
+          10.0,
+          -10.0,
+          233.0
+        ],
+        [
+          26.0,
+          10.0,
+          234.6
+        ]
+      ],
+      "triangulos": 524,
+      "visual_anterior": "mpu6050_board_v23",
+      "rgba": ".2 .25 .3 1"
+    },
+    {
+      "nombre_CAD": "V50_Speaker1890V23",
+      "etiqueta_CAD": "Adafruit #1890 · altavoz Ø28×4.5",
+      "link": "base",
+      "malla": "pybullet_meshes/cad_actual/V50_Speaker1890V23.stl",
+      "pivote_global_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origen_visual_m": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "bounds_CAD_mm": [
+        [
+          40.0118,
+          -28.9956,
+          235.8
+        ],
+        [
+          68.0,
+          -1.003,
+          240.3
+        ]
+      ],
+      "triangulos": 270,
+      "visual_anterior": "speaker1890_v23",
+      "rgba": ".2 .25 .3 1"
+    },
+    {
+      "nombre_CAD": "V50_Pololu951RetractV24",
+      "etiqueta_CAD": "Pololu #951 · bola loca pasiva · punta desplegada · posición visible",
+      "link": "front_leg",
+      "malla": "pybullet_meshes/cad_actual/V50_Pololu951RetractV24.stl",
+      "pivote_global_m": [
+        0.09,
+        0.0,
+        0.199
+      ],
+      "origen_visual_m": [
+        -0.09,
+        -0.0,
+        -0.199
+      ],
+      "bounds_CAD_mm": [
+        [
+          80.4783,
+          -6.0325,
+          -0.069
+        ],
+        [
+          99.5217,
+          6.0325,
+          10.0
+        ]
+      ],
+      "triangulos": 6636,
+      "visual_anterior": "pololu951_retract_v24",
+      "rgba": ".2 .25 .3 1"
+    },
+    {
+      "nombre_CAD": "V50_HipServoLeftOutputLink",
+      "etiqueta_CAD": "Left · rueda 36T y acoplamiento de cadera desplazados al exterior · V37",
+      "link": "thigh_left",
+      "malla": "pybullet_meshes/cad_actual/V50_HipServoLeftOutputLink.stl",
+      "pivote_global_m": [
+        -0.005,
+        -0.045,
+        0.214
+      ],
+      "origen_visual_m": [
+        0.005,
+        0.045,
+        -0.214
+      ],
+      "bounds_CAD_mm": [
+        [
+          -23.9906,
+          -71.8,
+          195.0094
+        ],
+        [
+          13.9906,
+          -34.95,
+          232.9906
+        ]
+      ],
+      "triangulos": 7010,
+      "visual_anterior": "V50_HipServoLeftOutputLink",
+      "rgba": "0.22 0.26 0.31 1"
+    },
+    {
+      "nombre_CAD": "V50_HipServoRightOutputLink",
+      "etiqueta_CAD": "Right · rueda 36T y acoplamiento de cadera desplazados al exterior · V37",
+      "link": "thigh_right",
+      "malla": "pybullet_meshes/cad_actual/V50_HipServoRightOutputLink.stl",
+      "pivote_global_m": [
+        -0.005,
+        0.045,
+        0.214
+      ],
+      "origen_visual_m": [
+        0.005,
+        -0.045,
+        -0.214
+      ],
+      "bounds_CAD_mm": [
+        [
+          -23.9906,
+          34.95,
+          195.0094
+        ],
+        [
+          13.9906,
+          71.8,
+          232.9906
+        ]
+      ],
+      "triangulos": 7540,
+      "visual_anterior": "V50_HipServoRightOutputLink",
+      "rgba": "0.22 0.26 0.31 1"
+    },
+    {
+      "nombre_CAD": "V50_FrontMicroCase",
+      "etiqueta_CAD": "mg90s_carcasa",
+      "link": "base",
+      "malla": "pybullet_meshes/cad_actual/V50_FrontMicroCase.stl",
+      "pivote_global_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origen_visual_m": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "bounds_CAD_mm": [
+        [
+          84.0,
+          -26.9,
+          210.9
+        ],
+        [
+          106.8,
+          -4.1,
+          223.1
+        ]
+      ],
+      "triangulos": 12,
+      "visual_anterior": "front_micro_case",
+      "rgba": ".2 .25 .3 1"
+    },
+    {
+      "nombre_CAD": "V50_FrontMicroLid",
+      "etiqueta_CAD": "mg90s_tapa",
+      "link": "base",
+      "malla": "pybullet_meshes/cad_actual/V50_FrontMicroLid.stl",
+      "pivote_global_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origen_visual_m": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "bounds_CAD_mm": [
+        [
+          84.4,
+          -4.1,
+          211.3
+        ],
+        [
+          106.4,
+          -1.9,
+          222.7
+        ]
+      ],
+      "triangulos": 12,
+      "visual_anterior": "front_micro_lid",
+      "rgba": ".2 .25 .3 1"
+    },
+    {
+      "nombre_CAD": "V50_FrontMicroEar_1",
+      "etiqueta_CAD": "mg90s_orejeta_109",
+      "link": "base",
+      "malla": "pybullet_meshes/cad_actual/V50_FrontMicroEar_1.stl",
+      "pivote_global_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origen_visual_m": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "bounds_CAD_mm": [
+        [
+          106.8,
+          -24.9,
+          210.9
+        ],
+        [
+          111.6,
+          -22.9,
+          223.1
+        ]
+      ],
+      "triangulos": 268,
+      "visual_anterior": "front_micro_ear_1",
+      "rgba": ".2 .25 .3 1"
+    },
+    {
+      "nombre_CAD": "V50_FrontMicroEar1",
+      "etiqueta_CAD": "mg90s_orejeta_81",
+      "link": "base",
+      "malla": "pybullet_meshes/cad_actual/V50_FrontMicroEar1.stl",
+      "pivote_global_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origen_visual_m": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "bounds_CAD_mm": [
+        [
+          79.2,
+          -24.9,
+          210.9
+        ],
+        [
+          84.0,
+          -22.9,
+          223.1
+        ]
+      ],
+      "triangulos": 268,
+      "visual_anterior": "front_micro_ear1",
+      "rgba": ".2 .25 .3 1"
+    },
+    {
+      "nombre_CAD": "V50_FrontMicroBoss",
+      "etiqueta_CAD": "Microservo · formato SG90 · boss de salida Ø5",
+      "link": "base",
+      "malla": "pybullet_meshes/cad_actual/V50_FrontMicroBoss.stl",
+      "pivote_global_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origen_visual_m": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "bounds_CAD_mm": [
+        [
+          87.5008,
+          -29.4,
+          214.5031
+        ],
+        [
+          92.4992,
+          -26.9,
+          219.5
+        ]
+      ],
+      "triangulos": 248,
+      "visual_anterior": "front_micro_boss",
+      "rgba": ".2 .25 .3 1"
+    },
+    {
+      "nombre_CAD": "V50_FrontMicroSpline",
+      "etiqueta_CAD": "Microservo · formato SG90 · eje estriado microservo",
+      "link": "base",
+      "malla": "pybullet_meshes/cad_actual/V50_FrontMicroSpline.stl",
+      "pivote_global_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origen_visual_m": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "bounds_CAD_mm": [
+        [
+          88.2006,
+          -33.1,
+          215.2022
+        ],
+        [
+          91.7994,
+          -29.1,
+          218.8
+        ]
+      ],
+      "triangulos": 248,
+      "visual_anterior": "front_micro_spline",
+      "rgba": ".2 .25 .3 1"
+    },
+    {
+      "nombre_CAD": "V50_FrontMicroHornHub",
+      "etiqueta_CAD": "Microservo · formato SG90 · horn microservo",
+      "link": "front_leg",
+      "malla": "pybullet_meshes/cad_actual/V50_FrontMicroHornHub.stl",
+      "pivote_global_m": [
+        0.09,
+        0.0,
+        0.199
+      ],
+      "origen_visual_m": [
+        -0.09,
+        -0.0,
+        -0.199
+      ],
+      "bounds_CAD_mm": [
+        [
+          85.5014,
+          -34.6,
+          212.5056
+        ],
+        [
+          94.4986,
+          -32.6,
+          221.5
+        ]
+      ],
+      "triangulos": 248,
+      "visual_anterior": "front_micro_horn_hub",
+      "rgba": ".2 .25 .3 1"
+    },
+    {
+      "nombre_CAD": "V50_FrontMicroHornArm",
+      "etiqueta_CAD": "Microservo · formato SG90 · brazo del horn",
+      "link": "front_leg",
+      "malla": "pybullet_meshes/cad_actual/V50_FrontMicroHornArm.stl",
+      "pivote_global_m": [
+        0.09,
+        0.0,
+        0.199
+      ],
+      "origen_visual_m": [
+        -0.09,
+        -0.0,
+        -0.199
+      ],
+      "bounds_CAD_mm": [
+        [
+          88.5,
+          -34.6,
+          209.0
+        ],
+        [
+          91.5,
+          -32.6,
+          219.0
+        ]
+      ],
+      "triangulos": 524,
+      "visual_anterior": "front_micro_horn_arm",
+      "rgba": ".2 .25 .3 1"
+    },
+    {
+      "nombre_CAD": "V50_HipMotorPinionLeft",
+      "etiqueta_CAD": "Left · piñón 12T desplazado con la rueda · V37 · · acople coaxial 25T",
+      "link": "motor_hip_left",
+      "malla": "pybullet_meshes/cad_actual/V50_HipMotorPinionLeft.stl",
+      "pivote_global_m": [
+        0.019,
+        -0.04965,
+        0.214
+      ],
+      "origen_visual_m": [
+        -0.019,
+        0.04965,
+        -0.214
+      ],
+      "bounds_CAD_mm": [
+        [
+          12.7088,
+          -56.5,
+          207.1088
+        ],
+        [
+          26.4912,
+          -40.25,
+          220.8912
+        ]
+      ],
+      "triangulos": 2152,
+      "visual_anterior": "V50_HipMotorPinionLeft",
+      "rgba": ".2 .25 .3 1"
+    },
+    {
+      "nombre_CAD": "V50_HipMotorPinionRight",
+      "etiqueta_CAD": "Right · piñón 12T desplazado con la rueda · V37 · · acople coaxial 25T",
+      "link": "motor_hip_right",
+      "malla": "pybullet_meshes/cad_actual/V50_HipMotorPinionRight.stl",
+      "pivote_global_m": [
+        0.019,
+        0.04965,
+        0.214
+      ],
+      "origen_visual_m": [
+        -0.019,
+        -0.04965,
+        -0.214
+      ],
+      "bounds_CAD_mm": [
+        [
+          12.7088,
+          40.25,
+          207.1088
+        ],
+        [
+          26.4912,
+          56.5,
+          220.8912
+        ]
+      ],
+      "triangulos": 2152,
+      "visual_anterior": "V50_HipMotorPinionRight",
+      "rgba": ".2 .25 .3 1"
+    },
+    {
+      "nombre_CAD": "HipLeftCase",
+      "etiqueta_CAD": "3432 HipLeft · carcasa 40×20×37,2",
+      "link": "base",
+      "malla": "pybullet_meshes/cad_actual/HipLeftCase.stl",
+      "pivote_global_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origen_visual_m": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "bounds_CAD_mm": [
+        [
+          8.6,
+          -37.45,
+          204.0
+        ],
+        [
+          48.6,
+          -0.25,
+          224.0
+        ]
+      ],
+      "triangulos": 12,
+      "visual_anterior": "hip_left_case",
+      "rgba": ".2 .25 .3 1"
+    },
+    {
+      "nombre_CAD": "HipLeftMountEars",
+      "etiqueta_CAD": "3432 HipLeft · orejetas perforadas",
+      "link": "base",
+      "malla": "pybullet_meshes/cad_actual/HipLeftMountEars.stl",
+      "pivote_global_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origen_visual_m": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "bounds_CAD_mm": [
+        [
+          1.35,
+          -30.0,
+          204.0
+        ],
+        [
+          55.85,
+          -27.5,
+          224.0
+        ]
+      ],
+      "triangulos": 1048,
+      "visual_anterior": "hip_left_mount_ears",
+      "rgba": ".2 .25 .3 1"
+    },
+    {
+      "nombre_CAD": "HipLeftBoss",
+      "etiqueta_CAD": "3432 HipLeft · cuello de salida",
+      "link": "base",
+      "malla": "pybullet_meshes/cad_actual/HipLeftBoss.stl",
+      "pivote_global_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origen_visual_m": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "bounds_CAD_mm": [
+        [
+          14.1017,
+          -38.95,
+          208.5
+        ],
+        [
+          25.0983,
+          -37.45,
+          219.4932
+        ]
+      ],
+      "triangulos": 248,
+      "visual_anterior": "hip_left_boss",
+      "rgba": ".2 .25 .3 1"
+    },
+    {
+      "nombre_CAD": "HipLeftSpline25T",
+      "etiqueta_CAD": "3432 HipLeft · estriado 25T",
+      "link": "motor_hip_left",
+      "malla": "pybullet_meshes/cad_actual/HipLeftSpline25T.stl",
+      "pivote_global_m": [
+        0.019,
+        -0.04965,
+        0.214
+      ],
+      "origen_visual_m": [
+        -0.019,
+        0.04965,
+        -0.214
+      ],
+      "bounds_CAD_mm": [
+        [
+          16.62,
+          -43.35,
+          211.02
+        ],
+        [
+          22.5741,
+          -38.95,
+          216.9741
+        ]
+      ],
+      "triangulos": 652,
+      "visual_anterior": "hip_left_spline25_t",
+      "rgba": ".2 .25 .3 1"
+    },
+    {
+      "nombre_CAD": "HipLeftCableExit",
+      "etiqueta_CAD": "3432 HipLeft · salida de cable",
+      "link": "base",
+      "malla": "pybullet_meshes/cad_actual/HipLeftCableExit.stl",
+      "pivote_global_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origen_visual_m": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "bounds_CAD_mm": [
+        [
+          48.6,
+          -21.35,
+          216.0
+        ],
+        [
+          53.1,
+          -16.35,
+          221.0
+        ]
+      ],
+      "triangulos": 12,
+      "visual_anterior": "hip_left_cable_exit",
+      "rgba": ".2 .25 .3 1"
+    },
+    {
+      "nombre_CAD": "HipRightCase",
+      "etiqueta_CAD": "3432 HipRight · carcasa 40×20×37,2",
+      "link": "base",
+      "malla": "pybullet_meshes/cad_actual/HipRightCase.stl",
+      "pivote_global_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origen_visual_m": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "bounds_CAD_mm": [
+        [
+          8.6,
+          0.25,
+          204.0
+        ],
+        [
+          48.6,
+          37.45,
+          224.0
+        ]
+      ],
+      "triangulos": 12,
+      "visual_anterior": "hip_right_case",
+      "rgba": ".2 .25 .3 1"
+    },
+    {
+      "nombre_CAD": "HipRightMountEars",
+      "etiqueta_CAD": "3432 HipRight · orejetas perforadas",
+      "link": "base",
+      "malla": "pybullet_meshes/cad_actual/HipRightMountEars.stl",
+      "pivote_global_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origen_visual_m": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "bounds_CAD_mm": [
+        [
+          1.35,
+          27.5,
+          204.0
+        ],
+        [
+          55.85,
+          30.0,
+          224.0
+        ]
+      ],
+      "triangulos": 1048,
+      "visual_anterior": "hip_right_mount_ears",
+      "rgba": ".2 .25 .3 1"
+    },
+    {
+      "nombre_CAD": "HipRightBoss",
+      "etiqueta_CAD": "3432 HipRight · cuello de salida",
+      "link": "base",
+      "malla": "pybullet_meshes/cad_actual/HipRightBoss.stl",
+      "pivote_global_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origen_visual_m": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "bounds_CAD_mm": [
+        [
+          14.1017,
+          37.45,
+          208.5068
+        ],
+        [
+          25.0983,
+          38.95,
+          219.5
+        ]
+      ],
+      "triangulos": 248,
+      "visual_anterior": "hip_right_boss",
+      "rgba": ".2 .25 .3 1"
+    },
+    {
+      "nombre_CAD": "HipRightSpline25T",
+      "etiqueta_CAD": "3432 HipRight · estriado 25T",
+      "link": "motor_hip_right",
+      "malla": "pybullet_meshes/cad_actual/HipRightSpline25T.stl",
+      "pivote_global_m": [
+        0.019,
+        0.04965,
+        0.214
+      ],
+      "origen_visual_m": [
+        -0.019,
+        -0.04965,
+        -0.214
+      ],
+      "bounds_CAD_mm": [
+        [
+          16.62,
+          38.95,
+          211.02
+        ],
+        [
+          22.5741,
+          43.35,
+          216.9741
+        ]
+      ],
+      "triangulos": 652,
+      "visual_anterior": "hip_right_spline25_t",
+      "rgba": ".2 .25 .3 1"
+    },
+    {
+      "nombre_CAD": "HipRightCableExit",
+      "etiqueta_CAD": "3432 HipRight · salida de cable",
+      "link": "base",
+      "malla": "pybullet_meshes/cad_actual/HipRightCableExit.stl",
+      "pivote_global_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origen_visual_m": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "bounds_CAD_mm": [
+        [
+          48.6,
+          16.35,
+          216.0
+        ],
+        [
+          53.1,
+          21.35,
+          221.0
+        ]
+      ],
+      "triangulos": 12,
+      "visual_anterior": "hip_right_cable_exit",
+      "rgba": ".2 .25 .3 1"
+    },
+    {
+      "nombre_CAD": "Engranaje_superior",
+      "etiqueta_CAD": "engranaje_servo",
+      "link": "base",
+      "malla": "pybullet_meshes/cad_actual/Engranaje_superior.stl",
+      "pivote_global_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origen_visual_m": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "bounds_CAD_mm": [
+        [
+          80.0021,
+          -32.6,
+          207.0021
+        ],
+        [
+          99.9979,
+          -28.3,
+          226.9979
+        ]
+      ],
+      "triangulos": 4724,
+      "visual_anterior": "engranaje_superior",
+      "rgba": ".2 .25 .3 1"
+    },
+    {
+      "nombre_CAD": "Engranaje_inferior",
+      "etiqueta_CAD": "engranaje_pata",
+      "link": "front_leg",
+      "malla": "pybullet_meshes/cad_actual/Engranaje_inferior.stl",
+      "pivote_global_m": [
+        0.09,
+        0.0,
+        0.199
+      ],
+      "origen_visual_m": [
+        -0.09,
+        -0.0,
+        -0.199
+      ],
+      "bounds_CAD_mm": [
+        [
+          79.8749,
+          -31.3,
+          188.8749
+        ],
+        [
+          100.1251,
+          -28.3,
+          209.1251
+        ]
+      ],
+      "triangulos": 4172,
+      "visual_anterior": "engranaje_inferior",
+      "rgba": ".2 .25 .3 1"
+    },
+    {
+      "nombre_CAD": "Tornillo_engranaje_servo",
+      "etiqueta_CAD": "tornillo_horn_engranaje",
+      "link": "base",
+      "malla": "pybullet_meshes/cad_actual/Tornillo_engranaje_servo.stl",
+      "pivote_global_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origen_visual_m": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "bounds_CAD_mm": [
+        [
+          88.2006,
+          -36.1,
+          210.2022
+        ],
+        [
+          91.7994,
+          -27.8,
+          213.8
+        ]
+      ],
+      "triangulos": 500,
+      "visual_anterior": "tornillo_engranaje_servo",
+      "rgba": ".2 .25 .3 1"
+    },
+    {
+      "nombre_CAD": "Eje_retractil",
+      "etiqueta_CAD": "eje_retractil",
+      "link": "front_leg",
+      "malla": "pybullet_meshes/cad_actual/Eje_retractil.stl",
+      "pivote_global_m": [
+        0.09,
+        0.0,
+        0.199
+      ],
+      "origen_visual_m": [
+        -0.09,
+        -0.0,
+        -0.199
+      ],
+      "bounds_CAD_mm": [
+        [
+          87.0001,
+          -31.3,
+          196.9
+        ],
+        [
+          92.9999,
+          14.0,
+          202.0
+        ]
+      ],
+      "triangulos": 192,
+      "visual_anterior": "eje_retractil",
+      "rgba": ".65 .68 .72 1"
+    },
+    {
+      "nombre_CAD": "chasis_r3",
+      "etiqueta_CAD": "chasis_imanes",
+      "link": "base",
+      "malla": "pybullet_meshes/cad_actual/chasis_r3.stl",
+      "pivote_global_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origen_visual_m": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "bounds_CAD_mm": [
+        [
+          -104.5,
+          -40.5,
+          190.34
+        ],
+        [
+          124.3,
+          40.5,
+          241.04
+        ]
+      ],
+      "triangulos": 24821,
+      "visual_anterior": "chasis",
+      "rgba": ".65 .68 .72 1"
+    },
+    {
+      "nombre_CAD": "bola_0",
+      "etiqueta_CAD": "bola_0",
+      "link": "caster_left",
+      "malla": "pybullet_meshes/cad_actual/bola_0.stl",
+      "pivote_global_m": [
+        0.112,
+        -0.027,
+        0.19325
+      ],
+      "origen_visual_m": [
+        -0.112,
+        0.027,
+        -0.19325
+      ],
+      "bounds_CAD_mm": [
+        [
+          107.2486,
+          -31.7485,
+          188.4875
+        ],
+        [
+          116.7625,
+          -22.2515,
+          198.0125
+        ]
+      ],
+      "triangulos": 2022,
+      "visual_anterior": "bola_0",
+      "rgba": ".2 .25 .3 1"
+    },
+    {
+      "nombre_CAD": "bola_1",
+      "etiqueta_CAD": "bola_1",
+      "link": "caster_right",
+      "malla": "pybullet_meshes/cad_actual/bola_1.stl",
+      "pivote_global_m": [
+        0.112,
+        0.027,
+        0.19325
+      ],
+      "origen_visual_m": [
+        -0.112,
+        -0.027,
+        -0.19325
+      ],
+      "bounds_CAD_mm": [
+        [
+          107.2486,
+          22.2515,
+          188.4875
+        ],
+        [
+          116.7625,
+          31.7485,
+          198.0125
+        ]
+      ],
+      "triangulos": 2022,
+      "visual_anterior": "bola_1",
+      "rgba": ".2 .25 .3 1"
+    },
+    {
+      "nombre_CAD": "geometria_soporte_eje_exterior",
+      "etiqueta_CAD": "geometria_soporte_eje_exterior",
+      "link": "base",
+      "malla": "pybullet_meshes/cad_actual/geometria_soporte_eje_exterior.stl",
+      "pivote_global_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origen_visual_m": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "bounds_CAD_mm": [
+        [
+          84.9,
+          -26.5,
+          195.34
+        ],
+        [
+          95.1,
+          -20.5,
+          203.34
+        ]
+      ],
+      "triangulos": 1146,
+      "visual_anterior": "soporte_eje_exterior",
+      "rgba": ".65 .68 .72 1"
+    },
+    {
+      "nombre_CAD": "geometria_soporte_eje_interior",
+      "etiqueta_CAD": "geometria_soporte_eje_interior",
+      "link": "base",
+      "malla": "pybullet_meshes/cad_actual/geometria_soporte_eje_interior.stl",
+      "pivote_global_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origen_visual_m": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "bounds_CAD_mm": [
+        [
+          84.9,
+          10.0,
+          195.34
+        ],
+        [
+          95.1,
+          16.0,
+          203.34
+        ]
+      ],
+      "triangulos": 2344,
+      "visual_anterior": "soporte_eje_interior",
+      "rgba": ".65 .68 .72 1"
+    },
+    {
+      "nombre_CAD": "llave_cadera_izquierda",
+      "etiqueta_CAD": "llave_cadera_izquierda",
+      "link": "thigh_left",
+      "malla": "pybullet_meshes/cad_actual/llave_cadera_izquierda.stl",
+      "pivote_global_m": [
+        -0.005,
+        -0.045,
+        0.214
+      ],
+      "origen_visual_m": [
+        0.005,
+        0.045,
+        -0.214
+      ],
+      "bounds_CAD_mm": [
+        [
+          -11.4,
+          -40.4,
+          190.34
+        ],
+        [
+          1.4,
+          -34.85,
+          212.2679
+        ]
+      ],
+      "triangulos": 188,
+      "visual_anterior": null,
+      "rgba": "0.30 0.35 0.40 1"
+    },
+    {
+      "nombre_CAD": "llave_cadera_derecha",
+      "etiqueta_CAD": "llave_cadera_derecha",
+      "link": "thigh_right",
+      "malla": "pybullet_meshes/cad_actual/llave_cadera_derecha.stl",
+      "pivote_global_m": [
+        -0.005,
+        0.045,
+        0.214
+      ],
+      "origen_visual_m": [
+        0.005,
+        -0.045,
+        -0.214
+      ],
+      "bounds_CAD_mm": [
+        [
+          -11.4,
+          34.85,
+          190.34
+        ],
+        [
+          1.4,
+          40.4,
+          212.2679
+        ]
+      ],
+      "triangulos": 188,
+      "visual_anterior": null,
+      "rgba": "0.30 0.35 0.40 1"
+    },
+    {
+      "nombre_CAD": "soporte_nuevo_izquierdo",
+      "etiqueta_CAD": "soporte_nuevo_izquierdo",
+      "link": "base",
+      "malla": "pybullet_meshes/cad_actual/soporte_nuevo_izquierdo.stl",
+      "pivote_global_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origen_visual_m": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "bounds_CAD_mm": [
+        [
+          77.9,
+          -22.9,
+          195.34
+        ],
+        [
+          83.7,
+          -10.9,
+          222.4
+        ]
+      ],
+      "triangulos": 540,
+      "visual_anterior": "soporte_servo_izquierdo",
+      "rgba": ".65 .68 .72 1"
+    },
+    {
+      "nombre_CAD": "soporte_nuevo_derecho",
+      "etiqueta_CAD": "soporte_nuevo_derecho",
+      "link": "base",
+      "malla": "pybullet_meshes/cad_actual/soporte_nuevo_derecho.stl",
+      "pivote_global_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origen_visual_m": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "bounds_CAD_mm": [
+        [
+          107.1,
+          -22.9,
+          195.34
+        ],
+        [
+          112.9,
+          -10.9,
+          222.4
+        ]
+      ],
+      "triangulos": 592,
+      "visual_anterior": "soporte_servo_derecho",
+      "rgba": ".65 .68 .72 1"
+    },
+    {
+      "nombre_CAD": "bateria_lipo_1100",
+      "etiqueta_CAD": "LiPo 1100mAh 75x35x14",
+      "link": "base",
+      "malla": "pybullet_meshes/cad_actual/bateria_lipo_1100.stl",
+      "pivote_global_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origen_visual_m": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "bounds_CAD_mm": [
+        [
+          -94.0,
+          -22.0,
+          205.0
+        ],
+        [
+          -19.0,
+          13.0,
+          219.0
+        ]
+      ],
+      "triangulos": 12,
+      "visual_anterior": "bateria_lipo_1100",
+      "rgba": "0.82 0.18 0.16 1.0"
+    },
+    {
+      "nombre_CAD": "soporte_pi_bateria",
+      "etiqueta_CAD": "soporte_pi_bateria",
+      "link": "base",
+      "malla": "pybullet_meshes/cad_actual/soporte_pi_bateria.stl",
+      "pivote_global_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origen_visual_m": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "bounds_CAD_mm": [
+        [
+          -101.5,
+          -29.75,
+          196.34
+        ],
+        [
+          -16.0,
+          28.25,
+          222.0
+        ]
+      ],
+      "triangulos": 3382,
+      "visual_anterior": "soporte_pi_bateria",
+      "rgba": "0.7 0.72 0.75 1.0"
+    },
+    {
+      "nombre_CAD": "derecha_pierna_inferior",
+      "etiqueta_CAD": "derecha_pierna_inferior",
+      "link": "shin_right",
+      "malla": "pybullet_meshes/cad_actual/derecha_pierna_inferior.stl",
+      "pivote_global_m": [
+        -0.005,
+        0.078,
+        0.141635
+      ],
+      "origen_visual_m": [
+        0.005,
+        -0.078,
+        -0.141635
+      ],
+      "bounds_CAD_mm": [
+        [
+          -22.7839,
+          113.0,
+          17.4604
+        ],
+        [
+          4.9998,
+          124.5,
+          151.6349
+        ]
+      ],
+      "triangulos": 1104,
+      "visual_anterior": "derecha_pierna_inferior",
+      "rgba": "0.68 0.75 0.80 1"
+    },
+    {
+      "nombre_CAD": "derecha_pie",
+      "etiqueta_CAD": "derecha_pie",
+      "link": "shin_right",
+      "malla": "pybullet_meshes/cad_actual/derecha_pie.stl",
+      "pivote_global_m": [
+        -0.005,
+        0.078,
+        0.141635
+      ],
+      "origen_visual_m": [
+        0.005,
+        -0.078,
+        -0.141635
+      ],
+      "bounds_CAD_mm": [
+        [
+          -32.625,
+          108.0147,
+          8.7552
+        ],
+        [
+          1.8834,
+          124.2147,
+          37.8835
+        ]
+      ],
+      "triangulos": 1818,
+      "visual_anterior": "derecha_pie",
+      "rgba": "0.68 0.75 0.80 1"
+    },
+    {
+      "nombre_CAD": "derecha_suela",
+      "etiqueta_CAD": "derecha_suela",
+      "link": "shin_right",
+      "malla": "pybullet_meshes/cad_actual/derecha_suela.stl",
+      "pivote_global_m": [
+        -0.005,
+        0.078,
+        0.141635
+      ],
+      "origen_visual_m": [
+        0.005,
+        -0.078,
+        -0.141635
+      ],
+      "bounds_CAD_mm": [
+        [
+          -31.7111,
+          108.0268,
+          3.483
+        ],
+        [
+          0.4389,
+          124.1268,
+          11.393
+        ]
+      ],
+      "triangulos": 1788,
+      "visual_anterior": "derecha_suela",
+      "rgba": "0.20 0.48 0.44 1"
+    },
+    {
+      "nombre_CAD": "derecha_engranaje",
+      "etiqueta_CAD": "derecha_engranaje",
+      "link": "shin_right",
+      "malla": "pybullet_meshes/cad_actual/derecha_engranaje.stl",
+      "pivote_global_m": [
+        -0.005,
+        0.078,
+        0.141635
+      ],
+      "origen_visual_m": [
+        0.005,
+        -0.078,
+        -0.141635
+      ],
+      "bounds_CAD_mm": [
+        [
+          -23.9606,
+          96.0,
+          122.7144
+        ],
+        [
+          13.9542,
+          112.4,
+          160.6293
+        ]
+      ],
+      "triangulos": 8088,
+      "visual_anterior": "derecha_engranaje",
+      "rgba": "0.23 0.27 0.32 1"
+    },
+    {
+      "nombre_CAD": "derecha_eje",
+      "etiqueta_CAD": "derecha_eje",
+      "link": "shin_right",
+      "malla": "pybullet_meshes/cad_actual/derecha_eje.stl",
+      "pivote_global_m": [
+        -0.005,
+        0.078,
+        0.141635
+      ],
+      "origen_visual_m": [
+        0.005,
+        -0.078,
+        -0.141635
+      ],
+      "bounds_CAD_mm": [
+        [
+          -11.2045,
+          79.1,
+          136.2659
+        ],
+        [
+          1.1955,
+          119.7,
+          147.0046
+        ]
+      ],
+      "triangulos": 548,
+      "visual_anterior": "derecha_eje",
+      "rgba": "0.23 0.27 0.32 1"
+    },
+    {
+      "nombre_CAD": "derecha_casquillo_interior",
+      "etiqueta_CAD": "derecha_casquillo_interior",
+      "link": "shin_right",
+      "malla": "pybullet_meshes/cad_actual/derecha_casquillo_interior.stl",
+      "pivote_global_m": [
+        -0.005,
+        0.078,
+        0.141635
+      ],
+      "origen_visual_m": [
+        0.005,
+        -0.078,
+        -0.141635
+      ],
+      "bounds_CAD_mm": [
+        [
+          -13.8017,
+          79.2,
+          132.8462
+        ],
+        [
+          3.7928,
+          84.2,
+          150.4352
+        ]
+      ],
+      "triangulos": 528,
+      "visual_anterior": "derecha_casquillo_interior",
+      "rgba": "0.23 0.27 0.32 1"
+    },
+    {
+      "nombre_CAD": "derecha_casquillo_exterior",
+      "etiqueta_CAD": "derecha_casquillo_exterior",
+      "link": "shin_right",
+      "malla": "pybullet_meshes/cad_actual/derecha_casquillo_exterior.stl",
+      "pivote_global_m": [
+        -0.005,
+        0.078,
+        0.141635
+      ],
+      "origen_visual_m": [
+        0.005,
+        -0.078,
+        -0.141635
+      ],
+      "bounds_CAD_mm": [
+        [
+          -13.8017,
+          87.8,
+          132.8462
+        ],
+        [
+          3.7928,
+          95.9,
+          150.4352
+        ]
+      ],
+      "triangulos": 528,
+      "visual_anterior": "derecha_casquillo_exterior",
+      "rgba": "0.23 0.27 0.32 1"
+    },
+    {
+      "nombre_CAD": "derecha_retencion_eje",
+      "etiqueta_CAD": "derecha_retencion_eje",
+      "link": "shin_right",
+      "malla": "pybullet_meshes/cad_actual/derecha_retencion_eje.stl",
+      "pivote_global_m": [
+        -0.005,
+        0.078,
+        0.141635
+      ],
+      "origen_visual_m": [
+        0.005,
+        -0.078,
+        -0.141635
+      ],
+      "bounds_CAD_mm": [
+        [
+          -12.2022,
+          77.1,
+          134.4442
+        ],
+        [
+          2.1933,
+          79.1,
+          148.8352
+        ]
+      ],
+      "triangulos": 504,
+      "visual_anterior": "derecha_retencion_eje",
+      "rgba": "0.23 0.27 0.32 1"
+    },
+    {
+      "nombre_CAD": "derecha_arandela_engranaje",
+      "etiqueta_CAD": "derecha_arandela_engranaje",
+      "link": "shin_right",
+      "malla": "pybullet_meshes/cad_actual/derecha_arandela_engranaje.stl",
+      "pivote_global_m": [
+        -0.005,
+        0.078,
+        0.141635
+      ],
+      "origen_visual_m": [
+        0.005,
+        -0.078,
+        -0.141635
+      ],
+      "bounds_CAD_mm": [
+        [
+          -14.5015,
+          112.5,
+          132.147
+        ],
+        [
+          4.4926,
+          112.9,
+          151.1352
+        ]
+      ],
+      "triangulos": 276,
+      "visual_anterior": "derecha_arandela_engranaje",
+      "rgba": "0.23 0.27 0.32 1"
+    },
+    {
+      "nombre_CAD": "derecha_pinon_motor",
+      "etiqueta_CAD": "derecha_pinon_motor",
+      "link": "motor_knee_right",
+      "malla": "pybullet_meshes/cad_actual/derecha_pinon_motor.stl",
+      "pivote_global_m": [
+        -0.029608934,
+        0.1042,
+        0.141635
+      ],
+      "origen_visual_m": [
+        0.029608934,
+        -0.1042,
+        -0.141635
+      ],
+      "bounds_CAD_mm": [
+        [
+          -36.5236,
+          81.6,
+          134.7207
+        ],
+        [
+          -22.6944,
+          112.4,
+          148.5498
+        ]
+      ],
+      "triangulos": 2668,
+      "visual_anterior": "derecha_pinon_motor",
+      "rgba": "0.23 0.27 0.32 1"
+    },
+    {
+      "nombre_CAD": "derecha_pierna_superior",
+      "etiqueta_CAD": "derecha_pierna_superior",
+      "link": "thigh_right",
+      "malla": "pybullet_meshes/cad_actual/derecha_pierna_superior.stl",
+      "pivote_global_m": [
+        -0.005,
+        0.045,
+        0.214
+      ],
+      "origen_visual_m": [
+        0.005,
+        -0.045,
+        -0.214
+      ],
+      "bounds_CAD_mm": [
+        [
+          -66.8589,
+          55.325,
+          131.1352
+        ],
+        [
+          9.995,
+          94.9,
+          229.0
+        ]
+      ],
+      "triangulos": 14566,
+      "visual_anterior": "derecha_pierna_superior",
+      "rgba": "0.68 0.75 0.80 1"
+    },
+    {
+      "nombre_CAD": "derecha_tapa_pinon",
+      "etiqueta_CAD": "derecha_tapa_pinon",
+      "link": "thigh_right",
+      "malla": "pybullet_meshes/cad_actual/derecha_tapa_pinon.stl",
+      "pivote_global_m": [
+        -0.005,
+        0.045,
+        0.214
+      ],
+      "origen_visual_m": [
+        0.005,
+        -0.045,
+        -0.214
+      ],
+      "bounds_CAD_mm": [
+        [
+          -43.1089,
+          87.7,
+          131.6355
+        ],
+        [
+          -16.1089,
+          94.9,
+          141.6355
+        ]
+      ],
+      "triangulos": 4096,
+      "visual_anterior": "derecha_tapa_pinon",
+      "rgba": "0.23 0.27 0.32 1"
+    },
+    {
+      "nombre_CAD": "derecha_KneeRightCase",
+      "etiqueta_CAD": "derecha_KneeRightCase",
+      "link": "thigh_right",
+      "malla": "pybullet_meshes/cad_actual/derecha_KneeRightCase.stl",
+      "pivote_global_m": [
+        -0.005,
+        0.045,
+        0.214
+      ],
+      "origen_visual_m": [
+        0.005,
+        -0.045,
+        -0.214
+      ],
+      "bounds_CAD_mm": [
+        [
+          -58.6089,
+          41.6,
+          131.635
+        ],
+        [
+          -18.6089,
+          78.8,
+          151.635
+        ]
+      ],
+      "triangulos": 12,
+      "visual_anterior": "derecha_KneeRightCase",
+      "rgba": "0.22 0.26 0.31 1"
+    },
+    {
+      "nombre_CAD": "derecha_KneeRightMountEars",
+      "etiqueta_CAD": "derecha_KneeRightMountEars",
+      "link": "thigh_right",
+      "malla": "pybullet_meshes/cad_actual/derecha_KneeRightMountEars.stl",
+      "pivote_global_m": [
+        -0.005,
+        0.045,
+        0.214
+      ],
+      "origen_visual_m": [
+        0.005,
+        -0.045,
+        -0.214
+      ],
+      "bounds_CAD_mm": [
+        [
+          -65.8589,
+          68.85,
+          131.635
+        ],
+        [
+          -11.3589,
+          71.35,
+          151.635
+        ]
+      ],
+      "triangulos": 1048,
+      "visual_anterior": "derecha_KneeRightMountEars",
+      "rgba": "0.22 0.26 0.31 1"
+    },
+    {
+      "nombre_CAD": "derecha_KneeRightBoss",
+      "etiqueta_CAD": "derecha_KneeRightBoss",
+      "link": "thigh_right",
+      "malla": "pybullet_meshes/cad_actual/derecha_KneeRightBoss.stl",
+      "pivote_global_m": [
+        -0.005,
+        0.045,
+        0.214
+      ],
+      "origen_visual_m": [
+        0.005,
+        -0.045,
+        -0.214
+      ],
+      "bounds_CAD_mm": [
+        [
+          -35.1072,
+          78.8,
+          136.135
+        ],
+        [
+          -24.1106,
+          80.3,
+          147.1282
+        ]
+      ],
+      "triangulos": 248,
+      "visual_anterior": "derecha_KneeRightBoss",
+      "rgba": "0.22 0.26 0.31 1"
+    },
+    {
+      "nombre_CAD": "derecha_KneeRightSpline25T",
+      "etiqueta_CAD": "derecha_KneeRightSpline25T",
+      "link": "motor_knee_right",
+      "malla": "pybullet_meshes/cad_actual/derecha_KneeRightSpline25T.stl",
+      "pivote_global_m": [
+        -0.029608934,
+        0.1042,
+        0.141635
+      ],
+      "origen_visual_m": [
+        0.029608934,
+        -0.1042,
+        -0.141635
+      ],
+      "bounds_CAD_mm": [
+        [
+          -32.5809,
+          80.3,
+          138.6552
+        ],
+        [
+          -26.6291,
+          84.7,
+          144.6109
+        ]
+      ],
+      "triangulos": 652,
+      "visual_anterior": "derecha_KneeRightSpline25T",
+      "rgba": "0.23 0.27 0.32 1"
+    },
+    {
+      "nombre_CAD": "derecha_KneeRightCableExit",
+      "etiqueta_CAD": "derecha_KneeRightCableExit",
+      "link": "thigh_right",
+      "malla": "pybullet_meshes/cad_actual/derecha_KneeRightCableExit.stl",
+      "pivote_global_m": [
+        -0.005,
+        0.045,
+        0.214
+      ],
+      "origen_visual_m": [
+        0.005,
+        -0.045,
+        -0.214
+      ],
+      "bounds_CAD_mm": [
+        [
+          -63.1089,
+          57.7,
+          143.635
+        ],
+        [
+          -58.6089,
+          62.7,
+          148.635
+        ]
+      ],
+      "triangulos": 12,
+      "visual_anterior": "derecha_KneeRightCableExit",
+      "rgba": "0.22 0.26 0.31 1"
+    },
+    {
+      "nombre_CAD": "izquierda_pierna_inferior",
+      "etiqueta_CAD": "izquierda_pierna_inferior",
+      "link": "shin_left",
+      "malla": "pybullet_meshes/cad_actual/izquierda_pierna_inferior.stl",
+      "pivote_global_m": [
+        -0.005,
+        -0.078,
+        0.141635
+      ],
+      "origen_visual_m": [
+        0.005,
+        0.078,
+        -0.141635
+      ],
+      "bounds_CAD_mm": [
+        [
+          -22.7839,
+          -124.5,
+          17.4604
+        ],
+        [
+          4.9998,
+          -113.0,
+          151.6349
+        ]
+      ],
+      "triangulos": 1104,
+      "visual_anterior": "izquierda_pierna_inferior",
+      "rgba": "0.68 0.75 0.80 1"
+    },
+    {
+      "nombre_CAD": "izquierda_pie",
+      "etiqueta_CAD": "izquierda_pie",
+      "link": "shin_left",
+      "malla": "pybullet_meshes/cad_actual/izquierda_pie.stl",
+      "pivote_global_m": [
+        -0.005,
+        -0.078,
+        0.141635
+      ],
+      "origen_visual_m": [
+        0.005,
+        0.078,
+        -0.141635
+      ],
+      "bounds_CAD_mm": [
+        [
+          -32.625,
+          -124.2147,
+          8.7552
+        ],
+        [
+          1.8834,
+          -108.0147,
+          37.8835
+        ]
+      ],
+      "triangulos": 1818,
+      "visual_anterior": "izquierda_pie",
+      "rgba": "0.68 0.75 0.80 1"
+    },
+    {
+      "nombre_CAD": "izquierda_suela",
+      "etiqueta_CAD": "izquierda_suela",
+      "link": "shin_left",
+      "malla": "pybullet_meshes/cad_actual/izquierda_suela.stl",
+      "pivote_global_m": [
+        -0.005,
+        -0.078,
+        0.141635
+      ],
+      "origen_visual_m": [
+        0.005,
+        0.078,
+        -0.141635
+      ],
+      "bounds_CAD_mm": [
+        [
+          -31.7111,
+          -124.1268,
+          3.483
+        ],
+        [
+          0.4389,
+          -108.0268,
+          11.393
+        ]
+      ],
+      "triangulos": 1788,
+      "visual_anterior": "izquierda_suela",
+      "rgba": "0.20 0.48 0.44 1"
+    },
+    {
+      "nombre_CAD": "izquierda_engranaje",
+      "etiqueta_CAD": "izquierda_engranaje",
+      "link": "shin_left",
+      "malla": "pybullet_meshes/cad_actual/izquierda_engranaje.stl",
+      "pivote_global_m": [
+        -0.005,
+        -0.078,
+        0.141635
+      ],
+      "origen_visual_m": [
+        0.005,
+        0.078,
+        -0.141635
+      ],
+      "bounds_CAD_mm": [
+        [
+          -23.9606,
+          -112.4,
+          122.7144
+        ],
+        [
+          13.9542,
+          -96.0,
+          160.6293
+        ]
+      ],
+      "triangulos": 8088,
+      "visual_anterior": "izquierda_engranaje",
+      "rgba": "0.23 0.27 0.32 1"
+    },
+    {
+      "nombre_CAD": "izquierda_eje",
+      "etiqueta_CAD": "izquierda_eje",
+      "link": "shin_left",
+      "malla": "pybullet_meshes/cad_actual/izquierda_eje.stl",
+      "pivote_global_m": [
+        -0.005,
+        -0.078,
+        0.141635
+      ],
+      "origen_visual_m": [
+        0.005,
+        0.078,
+        -0.141635
+      ],
+      "bounds_CAD_mm": [
+        [
+          -11.2045,
+          -119.7,
+          136.2659
+        ],
+        [
+          1.1955,
+          -79.1,
+          147.0046
+        ]
+      ],
+      "triangulos": 548,
+      "visual_anterior": "izquierda_eje",
+      "rgba": "0.23 0.27 0.32 1"
+    },
+    {
+      "nombre_CAD": "izquierda_casquillo_interior",
+      "etiqueta_CAD": "izquierda_casquillo_interior",
+      "link": "shin_left",
+      "malla": "pybullet_meshes/cad_actual/izquierda_casquillo_interior.stl",
+      "pivote_global_m": [
+        -0.005,
+        -0.078,
+        0.141635
+      ],
+      "origen_visual_m": [
+        0.005,
+        0.078,
+        -0.141635
+      ],
+      "bounds_CAD_mm": [
+        [
+          -13.8017,
+          -84.2,
+          132.8462
+        ],
+        [
+          3.7928,
+          -79.2,
+          150.4352
+        ]
+      ],
+      "triangulos": 528,
+      "visual_anterior": "izquierda_casquillo_interior",
+      "rgba": "0.23 0.27 0.32 1"
+    },
+    {
+      "nombre_CAD": "izquierda_casquillo_exterior",
+      "etiqueta_CAD": "izquierda_casquillo_exterior",
+      "link": "shin_left",
+      "malla": "pybullet_meshes/cad_actual/izquierda_casquillo_exterior.stl",
+      "pivote_global_m": [
+        -0.005,
+        -0.078,
+        0.141635
+      ],
+      "origen_visual_m": [
+        0.005,
+        0.078,
+        -0.141635
+      ],
+      "bounds_CAD_mm": [
+        [
+          -13.8017,
+          -95.9,
+          132.8462
+        ],
+        [
+          3.7928,
+          -87.8,
+          150.4352
+        ]
+      ],
+      "triangulos": 528,
+      "visual_anterior": "izquierda_casquillo_exterior",
+      "rgba": "0.23 0.27 0.32 1"
+    },
+    {
+      "nombre_CAD": "izquierda_retencion_eje",
+      "etiqueta_CAD": "izquierda_retencion_eje",
+      "link": "shin_left",
+      "malla": "pybullet_meshes/cad_actual/izquierda_retencion_eje.stl",
+      "pivote_global_m": [
+        -0.005,
+        -0.078,
+        0.141635
+      ],
+      "origen_visual_m": [
+        0.005,
+        0.078,
+        -0.141635
+      ],
+      "bounds_CAD_mm": [
+        [
+          -12.2022,
+          -79.1,
+          134.4442
+        ],
+        [
+          2.1933,
+          -77.1,
+          148.8352
+        ]
+      ],
+      "triangulos": 504,
+      "visual_anterior": "izquierda_retencion_eje",
+      "rgba": "0.23 0.27 0.32 1"
+    },
+    {
+      "nombre_CAD": "izquierda_arandela_engranaje",
+      "etiqueta_CAD": "izquierda_arandela_engranaje",
+      "link": "shin_left",
+      "malla": "pybullet_meshes/cad_actual/izquierda_arandela_engranaje.stl",
+      "pivote_global_m": [
+        -0.005,
+        -0.078,
+        0.141635
+      ],
+      "origen_visual_m": [
+        0.005,
+        0.078,
+        -0.141635
+      ],
+      "bounds_CAD_mm": [
+        [
+          -14.5015,
+          -112.9,
+          132.147
+        ],
+        [
+          4.4926,
+          -112.5,
+          151.1352
+        ]
+      ],
+      "triangulos": 276,
+      "visual_anterior": "izquierda_arandela_engranaje",
+      "rgba": "0.23 0.27 0.32 1"
+    },
+    {
+      "nombre_CAD": "izquierda_pinon_motor",
+      "etiqueta_CAD": "izquierda_pinon_motor",
+      "link": "motor_knee_left",
+      "malla": "pybullet_meshes/cad_actual/izquierda_pinon_motor.stl",
+      "pivote_global_m": [
+        -0.029608934,
+        -0.1042,
+        0.141635
+      ],
+      "origen_visual_m": [
+        0.029608934,
+        0.1042,
+        -0.141635
+      ],
+      "bounds_CAD_mm": [
+        [
+          -36.5236,
+          -112.4,
+          134.7207
+        ],
+        [
+          -22.6944,
+          -81.6,
+          148.5498
+        ]
+      ],
+      "triangulos": 2668,
+      "visual_anterior": "izquierda_pinon_motor",
+      "rgba": "0.23 0.27 0.32 1"
+    },
+    {
+      "nombre_CAD": "izquierda_pierna_superior",
+      "etiqueta_CAD": "izquierda_pierna_superior",
+      "link": "thigh_left",
+      "malla": "pybullet_meshes/cad_actual/izquierda_pierna_superior.stl",
+      "pivote_global_m": [
+        -0.005,
+        -0.045,
+        0.214
+      ],
+      "origen_visual_m": [
+        0.005,
+        0.045,
+        -0.214
+      ],
+      "bounds_CAD_mm": [
+        [
+          -66.8589,
+          -94.9,
+          131.1352
+        ],
+        [
+          10.105,
+          -56.725,
+          229.0
+        ]
+      ],
+      "triangulos": 14504,
+      "visual_anterior": "izquierda_pierna_superior",
+      "rgba": "0.68 0.75 0.80 1"
+    },
+    {
+      "nombre_CAD": "izquierda_tapa_pinon",
+      "etiqueta_CAD": "izquierda_tapa_pinon",
+      "link": "thigh_left",
+      "malla": "pybullet_meshes/cad_actual/izquierda_tapa_pinon.stl",
+      "pivote_global_m": [
+        -0.005,
+        -0.045,
+        0.214
+      ],
+      "origen_visual_m": [
+        0.005,
+        0.045,
+        -0.214
+      ],
+      "bounds_CAD_mm": [
+        [
+          -43.1089,
+          -94.9,
+          131.6355
+        ],
+        [
+          -16.1089,
+          -87.7,
+          141.6355
+        ]
+      ],
+      "triangulos": 4096,
+      "visual_anterior": "izquierda_tapa_pinon",
+      "rgba": "0.23 0.27 0.32 1"
+    },
+    {
+      "nombre_CAD": "izquierda_KneeLeftCase",
+      "etiqueta_CAD": "izquierda_KneeLeftCase",
+      "link": "thigh_left",
+      "malla": "pybullet_meshes/cad_actual/izquierda_KneeLeftCase.stl",
+      "pivote_global_m": [
+        -0.005,
+        -0.045,
+        0.214
+      ],
+      "origen_visual_m": [
+        0.005,
+        0.045,
+        -0.214
+      ],
+      "bounds_CAD_mm": [
+        [
+          -58.6089,
+          -78.8,
+          131.635
+        ],
+        [
+          -18.6089,
+          -41.6,
+          151.635
+        ]
+      ],
+      "triangulos": 12,
+      "visual_anterior": "izquierda_KneeLeftCase",
+      "rgba": "0.22 0.26 0.31 1"
+    },
+    {
+      "nombre_CAD": "izquierda_KneeLeftMountEars",
+      "etiqueta_CAD": "izquierda_KneeLeftMountEars",
+      "link": "thigh_left",
+      "malla": "pybullet_meshes/cad_actual/izquierda_KneeLeftMountEars.stl",
+      "pivote_global_m": [
+        -0.005,
+        -0.045,
+        0.214
+      ],
+      "origen_visual_m": [
+        0.005,
+        0.045,
+        -0.214
+      ],
+      "bounds_CAD_mm": [
+        [
+          -65.8589,
+          -71.35,
+          131.635
+        ],
+        [
+          -11.3589,
+          -68.85,
+          151.635
+        ]
+      ],
+      "triangulos": 1048,
+      "visual_anterior": "izquierda_KneeLeftMountEars",
+      "rgba": "0.22 0.26 0.31 1"
+    },
+    {
+      "nombre_CAD": "izquierda_KneeLeftBoss",
+      "etiqueta_CAD": "izquierda_KneeLeftBoss",
+      "link": "thigh_left",
+      "malla": "pybullet_meshes/cad_actual/izquierda_KneeLeftBoss.stl",
+      "pivote_global_m": [
+        -0.005,
+        -0.045,
+        0.214
+      ],
+      "origen_visual_m": [
+        0.005,
+        0.045,
+        -0.214
+      ],
+      "bounds_CAD_mm": [
+        [
+          -35.1072,
+          -80.3,
+          136.135
+        ],
+        [
+          -24.1106,
+          -78.8,
+          147.1282
+        ]
+      ],
+      "triangulos": 248,
+      "visual_anterior": "izquierda_KneeLeftBoss",
+      "rgba": "0.22 0.26 0.31 1"
+    },
+    {
+      "nombre_CAD": "izquierda_KneeLeftSpline25T",
+      "etiqueta_CAD": "izquierda_KneeLeftSpline25T",
+      "link": "motor_knee_left",
+      "malla": "pybullet_meshes/cad_actual/izquierda_KneeLeftSpline25T.stl",
+      "pivote_global_m": [
+        -0.029608934,
+        -0.1042,
+        0.141635
+      ],
+      "origen_visual_m": [
+        0.029608934,
+        0.1042,
+        -0.141635
+      ],
+      "bounds_CAD_mm": [
+        [
+          -32.5809,
+          -84.7,
+          138.6552
+        ],
+        [
+          -26.6291,
+          -80.3,
+          144.6109
+        ]
+      ],
+      "triangulos": 652,
+      "visual_anterior": "izquierda_KneeLeftSpline25T",
+      "rgba": "0.23 0.27 0.32 1"
+    },
+    {
+      "nombre_CAD": "izquierda_KneeLeftCableExit",
+      "etiqueta_CAD": "izquierda_KneeLeftCableExit",
+      "link": "thigh_left",
+      "malla": "pybullet_meshes/cad_actual/izquierda_KneeLeftCableExit.stl",
+      "pivote_global_m": [
+        -0.005,
+        -0.045,
+        0.214
+      ],
+      "origen_visual_m": [
+        0.005,
+        0.045,
+        -0.214
+      ],
+      "bounds_CAD_mm": [
+        [
+          -63.1089,
+          -62.7,
+          143.635
+        ],
+        [
+          -58.6089,
+          -57.7,
+          148.635
+        ]
+      ],
+      "triangulos": 12,
+      "visual_anterior": "izquierda_KneeLeftCableExit",
+      "rgba": "0.22 0.26 0.31 1"
+    }
+  ],
+  "nota": "Visuales 1:1 con los BREP de CAD. No valida inercia ni colisiones; sí pivotes home del URDF."
+}

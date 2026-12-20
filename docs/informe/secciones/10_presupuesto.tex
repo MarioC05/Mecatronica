@@ -1,0 +1,49 @@
+\section{Presupuesto estimado}
+\label{sec:presupuesto}
+
+La Tabla~\ref{tab:presupuesto} recoge el coste estimado de los materiales de \robot{} a precios de mercado de diciembre de 2026, IVA incluido. Los precios de los componentes principales se han contrastado en tiendas españolas y europeas (Kolofonium para los Parallax, Hackeed para la Raspberry Pi, Electan para las bolas locas Pololu, Banggood España para la LiPo); el resto son precios orientativos de módulos genéricos equivalentes. El filamento se presupuesta por consumo estimado: la placa de piezas PETG de las patas usa 59,5 g y el total impreso, incluidas las muestras de encaje y las piezas rediseñadas tras las pruebas, se estima en unos 0,45 kg de PETG, 0,25 kg de ABS y 0,03 kg de TPU. No se incluyen la mano de obra, las herramientas ni el equipamiento del laboratorio (impresora, fuente de laboratorio, PC de simulación). La memoria RAM de la Raspberry Pi no consta en la entrega, por lo que se presupuesta el modelo de 4 GB; la cantidad de imanes es estimada.
+
+\begin{table}[H]
+\centering\small
+\renewcommand{\arraystretch}{1.00}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X r r r@{}}
+\toprule
+\rowcolor{CabeceraInforme} \cabecerainforme{Material} & \cabecerainforme{Cantidad} & \cabecerainforme{Precio unitario (€)} & \cabecerainforme{Subtotal (€)} \\
+\midrule
+\rowcolor{white} \multicolumn{4}{@{}l}{\textit{Actuación}} \\
+\rowcolor{FilaInforme} Servo Parallax Feedback 360 (\#3432) & 4 & 24,55 & 98,20 \\
+\rowcolor{white} Microservo TowerPro MG90S & 1 & 6,50 & 6,50 \\
+\rowcolor{FilaInforme} \multicolumn{3}{@{}r}{Subtotal actuación} & 104,70 \\
+\midrule
+\rowcolor{white} \multicolumn{4}{@{}l}{\textit{Electrónica y sensores}} \\
+\rowcolor{FilaInforme} Raspberry Pi 4B (4 GB) & 1 & 104,00 & 104,00 \\
+\rowcolor{white} Placa PCA9685 (PWM I\textsuperscript{2}C, 16 canales) & 1 & 10,00 & 10,00 \\
+\rowcolor{FilaInforme} IMU GY-521 (MPU6050) & 1 & 4,95 & 4,95 \\
+\rowcolor{white} Ultrasonidos HC-SR04 & 1 & 3,50 & 3,50 \\
+\rowcolor{FilaInforme} Anillo NeoPixel de 12 LED & 1 & 6,00 & 6,00 \\
+\rowcolor{white} Receptor IR (NEC) y mando de 21 botones & 1 & 4,50 & 4,50 \\
+\rowcolor{FilaInforme} PCB de alimentación propia con 2 × buck-boost TPS552892 (fabricada en PCBWay; sustituye a los XL4015: entrada desde 2,7 V y menor tamaño) & 1 & 140,00 & 140,00 \\
+\rowcolor{white} Batería LiPo 2S 1100 mAh (XT60) & 1 & 16,00 & 16,00 \\
+\rowcolor{FilaInforme} Consumibles eléctricos (interruptor, conector XT60, resistencias del divisor, cableado y bridas) & 1 lote & 6,00 & 6,00 \\
+\rowcolor{white} \multicolumn{3}{@{}r}{Subtotal electrónica y sensores} & 294,95 \\
+\midrule
+\rowcolor{white} \multicolumn{4}{@{}l}{\textit{Estructura y consumibles}} \\
+\rowcolor{FilaInforme} Bola loca Pololu 951 (3/8") & 2 & 4,07 & 8,14 \\
+\rowcolor{white} Imanes de Ø4 × 2 mm (cantidad estimada) & 8 & 0,30 & 2,40 \\
+\rowcolor{FilaInforme} Tornillería M3, M2,5 y M2 con tuercas & 1 lote & 5,00 & 5,00 \\
+\rowcolor{white} Filamento PETG (consumo estimado) & 0,45 kg & 20,00/kg & 9,00 \\
+\rowcolor{FilaInforme} Filamento ABS (consumo estimado) & 0,25 kg & 22,00/kg & 5,50 \\
+\rowcolor{white} Filamento TPU (consumo estimado) & 0,03 kg & 30,00/kg & 0,90 \\
+\rowcolor{FilaInforme} \multicolumn{3}{@{}r}{Subtotal estructura y consumibles} & 30,94 \\
+\midrule
+\rowcolor{white} \multicolumn{3}{@{}r}{\textbf{Total estimado}} & \textbf{430,59} \\
+\rowcolor{FilaInforme} \multicolumn{3}{@{}r}{Contingencia (10 \%, repuestos e iteraciones)} & 43,06 \\
+\rowcolor{white} \multicolumn{3}{@{}r}{\textbf{Total con contingencia}} & \textbf{473,65} \\
+\bottomrule
+\end{tabularx}
+\caption{Presupuesto estimado de materiales de \robot{} (precios de diciembre de 2026, IVA incluido)}
+\label{tab:presupuesto}
+\end{table}
+
+El coste de materiales del robot se estima en 430,59 €: 104,70 € de actuación, 294,95 € de electrónica y sensores y 30,94 € de estructura y consumibles. Como durante las pruebas se rompió un puente del microservo y se rediseñaron varias piezas, se añade una contingencia del 10 \% para repuestos e iteraciones de impresión, lo que deja el presupuesto total en 473,65 €. La partida mayor es la PCB de alimentación propia (140,00 €, fabricada en PCBWay), seguida de la Raspberry Pi 4B (104,00 €) y los cuatro servos Parallax Feedback 360 (98,20 €); entre las tres suman 342,20 €, el 79 \% del total. El resto de partidas de electrónica suma 50,95 € y la estructura impresa y los consumibles, 30,94 €.
+

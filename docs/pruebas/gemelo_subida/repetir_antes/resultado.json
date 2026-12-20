@@ -1,0 +1,44 @@
+{
+ "modo": "replay",
+ "velocidad": 0.3,
+ "picos_encoder": false,
+ "fallo_pca0": false,
+ "completado": true,
+ "mensaje_final": "Repetir movimiento completado.",
+ "duracion_s": 37.0,
+ "fases": [
+  [
+   "REPLAY",
+   0.02
+  ]
+ ],
+ "pulsado_N": false,
+ "inversiones": {},
+ "inversiones_por_waypoint_lift": 0.0,
+ "asimetria_max_deg": {},
+ "mando_max": {
+  "REPLAY": 0.295,
+  "None": 0.0
+ },
+ "error_seguimiento_max_deg": 0.77,
+ "error_seguimiento_final_deg": 0.0,
+ "postura_final_deg": {
+  "hip_left": -249.5,
+  "hip_right": -229.8,
+  "knee_left": 184.2,
+  "knee_right": 188.2,
+  "front_pitch": 0.0
+ },
+ "cubo": {
+  "posturas": 618,
+  "tam_max_mm": [
+   327.126,
+   249.0,
+   316.477
+  ],
+  "posturas_fuera": 539,
+  "cabe_siempre": false,
+  "peor_postura": 91
+ },
+ "limpia": false
+}

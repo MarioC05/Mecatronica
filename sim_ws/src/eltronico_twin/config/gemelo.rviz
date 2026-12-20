@@ -1,0 +1,43 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+Visualization Manager:
+  Class: ''
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Enabled: true
+      Cell Size: 0.05
+      Plane Cell Count: 12
+      Name: Cuadrícula (5 cm)
+    - Class: rviz_default_plugins/RobotModel
+      Name: Eltronico
+      Enabled: true
+      Description Source: Topic
+      Description Topic:
+        Value: /digital_twin/robot_description
+        Durability Policy: Transient Local
+        Reliability Policy: Reliable
+      TF Prefix: gemelo
+      Visual Enabled: true
+      Collision Enabled: false
+    - Class: rviz_default_plugins/MarkerArray
+      Name: Envolvente
+      Enabled: true
+      Topic:
+        Value: /digital_twin/markers
+  Global Options:
+    Fixed Frame: gemelo/base
+    Frame Rate: 30
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 0.7
+      Pitch: 0.6
+      Yaw: 0.8
+      Focal Point:
+        X: 0
+        Y: 0
+        Z: 0.12
+Window Geometry:
+  Width: 1100
+  Height: 750

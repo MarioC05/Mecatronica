@@ -1,0 +1,15 @@
+% Vistas del CAD real, compartidas por informe y manual. Sin dependencias fuera de docs.
+\newcommand{\piezaCAD}[3]{%
+  \begin{minipage}[t][4.65cm][t]{0.315\linewidth}
+    \centering
+    \includegraphics[width=\linewidth,height=3.35cm,keepaspectratio]{#1}\par
+    {\footnotesize\bfseries #2\par}
+    {\scriptsize #3\par}
+  \end{minipage}%
+}
+\newcommand{\hojaCAD}[2]{%
+  \clearpage
+  \subsection*{#1}
+  \noindent #2\par\medskip
+}
+

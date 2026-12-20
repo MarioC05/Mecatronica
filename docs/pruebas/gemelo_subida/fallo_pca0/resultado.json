@@ -1,0 +1,46 @@
+{
+ "modo": "climb",
+ "velocidad": 0.4,
+ "picos_encoder": false,
+ "fallo_pca0": true,
+ "completado": false,
+ "mensaje_final": "PCA0: gira al revés de la orden; revisa su cable de señal y el servo antes de seguir.",
+ "duracion_s": 2.34,
+ "fases": [
+  [
+   "APPROACH_STEP",
+   0.02
+  ]
+ ],
+ "pulsado_N": false,
+ "inversiones": {
+  "APPROACH_STEP/PCA0": 1
+ },
+ "inversiones_por_waypoint_lift": 0.0,
+ "asimetria_max_deg": {},
+ "mando_max": {
+  "APPROACH_STEP": 0.4,
+  "None": 0.0
+ },
+ "error_seguimiento_max_deg": 1.9,
+ "error_seguimiento_final_deg": 1.27,
+ "postura_final_deg": {
+  "hip_left": -32.1,
+  "hip_right": -8.8,
+  "knee_left": 8.5,
+  "knee_right": -0.0,
+  "front_pitch": 0.0
+ },
+ "cubo": {
+  "posturas": 40,
+  "tam_max_mm": [
+   248.686,
+   249.0,
+   243.819
+  ],
+  "posturas_fuera": 0,
+  "cabe_siempre": true,
+  "peor_postura": 0
+ },
+ "limpia": false
+}

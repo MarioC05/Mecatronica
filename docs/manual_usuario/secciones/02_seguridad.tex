@@ -1,0 +1,25 @@
+\section{Seguridad}
+
+\subsection{Parada}
+Hay cinco formas de parar el robot. Todas mandan los motores a neutro:
+\begin{enumerate}
+  \item \textbf{Mando IR}: pulsa \textbf{PLAY/PAUSE}. Con el servidor arrancado con \texttt{-{}-ir-zero}, también vale \textbf{5}.
+  \item \textbf{Tablet}: desde la interfaz gráfica de la tablet (apps de mando y panel), pulsa el botón de parada; manda los motores a neutro igual que el mando IR.
+  \item \textbf{TUI}: pulsa \textbf{ESPACIO} o \textbf{Esc}, que es la parada de emergencia en todas las pestañas.
+  \item \textbf{Perder la conexión}: si se cierra la TUI o se corta el Wi-Fi, el servidor detiene el movimiento. El servo delantero se desactiva tras 0,5 s sin heartbeat.
+  \item \textbf{Interruptor general}: corta la alimentación de la batería (último recurso: la Pi se apaga sin cerrar el sistema).
+\end{enumerate}
+El robot también se detiene solo si un motor no avanza, oscila, gira al revés de la orden o pierde el feedback. En ese caso, el NeoPixel se pone en rojo intermitente.
+
+\subsection{Precauciones}
+\begin{itemize}
+  \item Haz las primeras pruebas de cada sesión con el robot \textbf{levantado en un soporte} y las patas libres.
+  \item Los motores son de rotación continua: el neutro no es un freno. Con el motor en neutro, la pata puede caer por su peso.
+  \item No pongas los dedos entre los engranajes de cadera y rodilla mientras el servidor esté arrancado.
+  \item Evita que los cables queden sueltos fuera de la tapa, sobretodo mientras el robot maniobra.
+  \item No arranques dos programas que usen el PCA9685 a la vez (por ejemplo, el servidor y el nodo \texttt{posicion} con la pestaña LIFECYCLE).
+  \item Batería LiPo: no la cargues sin supervisión, usa siempre el modo balanceo y no la uses si está hinchada o dañada.
+  \item No alimentes la Pi directamente con los 7,4–8,4 V de la batería: necesita los 5 V regulados.
+  \item Deja un espacio libre alrededor del robot de al menos 25 cm mientras este se ejecuta.
+\end{itemize}
+

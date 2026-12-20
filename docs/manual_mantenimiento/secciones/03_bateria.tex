@@ -1,0 +1,21 @@
+\section{Batería y cargador balanceador}
+\textbf{Batería utilizada:} LiPo 2S, 7,4 V nominales y 1100 mAh; conector principal XT60 y cable de balanceo. Para una LiPo estándar 2S, la carga completa es 8,4 V: 4,2 V por celda.
+
+\textbf{Modelo del cargador:} \underline{\hspace{7cm}}\par
+\textbf{Corriente de carga utilizada:} \underline{\hspace{2cm}} A, según batería y cargador.
+\subsection{Carga balanceada, fuera del robot}
+\begin{enumerate}
+\item Apagar el robot y desconectar físicamente la batería de la PCB. La carga no se realiza a través de la placa de alimentación del robot.
+\item Inspeccionar la batería, los conectores y los cables. No cargar una batería hinchada, perforada, con fugas, aislamiento roto o calentamiento anormal.
+\item Colocar el cargador y la batería sobre una superficie estable y no combustible, con espacio y ventilación. Permanecer presente durante la carga.
+\item Conectar el cable de balanceo al puerto de \textbf{2S}, respetando su orientación. Conectar también el principal XT60 mediante el adaptador correspondiente si el modelo de cargador lo requiere. Seguir el orden de conexión de su manual y no forzar conectores.
+\item Si hay selección de programa, elegir \textbf{LiPo Balance, 2S} o su equivalente. Comprobar la detección de dos celdas y usar la corriente autorizada por la etiqueta de la batería y el manual del cargador. La capacidad de 1100 mAh no sustituye esa comprobación; un valor «C» de descarga no es una corriente de carga.
+\item Al finalizar, comprobar en el cargador el estado de las dos celdas, detener el programa y desconectar siguiendo el procedimiento del modelo. Dejar enfriar antes de volver a montar la batería.
+\end{enumerate}
+\subsection{Conservación y revisión}
+\begin{itemize}
+\item Para un periodo sin uso, emplear \emph{Storage} si está disponible: referencia aproximada de 3,8 V por celda, unos 7,6 V para 2S. Guardar con terminales protegidos, en un lugar fresco y seco y en una bolsa o recipiente apropiado para LiPo.
+\item Evitar golpes, compresión de la bolsa y tirones del cable de balanceo. Sujetar la batería sin aplastarla y evitar que el mazo roce engranajes o bordes.
+\item 7,4 V es una tensión nominal, no el límite inferior de descarga. Si el robot pierde alimentación o la placa corta por batería baja, detener la prueba y revisar ambas celdas con el cargador; no forzar nuevos arranques repetidos.
+\item La regulación y el corte de la PCB no sustituyen el balanceo ni el control de cada celda. Retirar de servicio una batería dañada y gestionarla mediante un punto de recogida adecuado.
+\end{itemize}

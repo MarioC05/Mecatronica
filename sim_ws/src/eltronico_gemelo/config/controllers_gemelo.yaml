@@ -1,0 +1,31 @@
+# Gazebo como gemelo del robot real: mismas 9 articulaciones que controllers.yaml de eltronico,
+# pero con nombres propios para no compartir topics con el robot real.
+controller_manager:
+  ros__parameters:
+    update_rate: 50
+    use_sim_time: true
+
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+
+    gemelo_position_controller:
+      type: forward_command_controller/ForwardCommandController
+
+# Publica en /joint_state_broadcaster/joint_states, no en el /joint_states del robot real.
+joint_state_broadcaster:
+  ros__parameters:
+    use_local_topics: true
+
+gemelo_position_controller:
+  ros__parameters:
+    joints:
+      - hip_left
+      - knee_left
+      - hip_right
+      - knee_right
+      - front_pitch
+      - motor_hip_left_joint
+      - motor_knee_left_joint
+      - motor_hip_right_joint
+      - motor_knee_right_joint
+    interface_name: position

@@ -1,0 +1,45 @@
+{
+ "tipo": "postura",
+ "i": 0,
+ "t": 0.02,
+ "pose_deg": {
+  "hip_left": 0.0,
+  "knee_left": 0.0,
+  "hip_right": -0.0,
+  "knee_right": -0.0,
+  "front_pitch": 0.2
+ },
+ "caja_mm": {
+  "min": [
+   -104.5,
+   -124.5,
+   -0.068
+  ],
+  "max": [
+   125.5,
+   124.5,
+   243.75
+  ],
+  "tam": [
+   230.0,
+   249.0,
+   243.818
+  ]
+ },
+ "cabe": true,
+ "fase": "RETRACT_FRONT",
+ "detalle": "RETRACT_FRONT: microservo a 180°",
+ "motor_deg": [
+  122.0,
+  163.0,
+  219.0,
+  348.0
+ ],
+ "mando": [
+  0.0,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "micro_deg": 0.4
+}

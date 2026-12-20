@@ -1,0 +1,24 @@
+\section{Cableado, termorretráctil y comprobación final}
+\subsection{Aislar y sujetar conexiones}
+\begin{enumerate}
+\item Apagar la Pi, cortar la alimentación y desconectar la LiPo antes de tocar cables o soldaduras.
+\item Identificar cada conductor: alimentación, GND o señal. Marcar los cables de 5 V y 6 V y los canales de motores; no fiarse únicamente del color del cable.
+\item Introducir el tubo termorretráctil antes de soldar. Elegir un diámetro que pase sobre la unión y se ajuste al contraerse; comprobar la relación de contracción indicada en el tubo.
+\item Aislar cada unión por separado: el tubo debe cubrir toda la zona conductora y solapar el aislamiento intacto a ambos lados. No dejar cobre ni puntas de estaño expuestos.
+\item Contraer con aire caliente de forma gradual, sin llama y lejos de la batería, los conectores, los sensores y las piezas de PETG/ABS. Dejar enfriar antes de fijar el mazo.
+\item Añadir sujeción del cable y holgura para el movimiento. El termorretráctil aísla, pero no sustituye un alivio de tracción ni la retención del conector.
+\end{enumerate}
+\subsection{Puntos que necesitan inspección}
+\begin{itemize}
+\item XT60, cable de balanceo y entrada BAT de la PCB: polaridad, aislamiento y soldaduras firmes; sin pellizcos ni tirones sobre la bolsa de la batería.
+\item J8/J9: sensor en J8 y GPIO en J9. No puentear ECHO\_5V con ECHO\_GPIO ni añadir resistencias externas del montaje antiguo.
+\item Cables junto a engranajes y servos: recorrido libre y sin roce. Bridas sin aplastar el aislamiento ni inmovilizar articulaciones.
+\item Si un tubo se abre, se desplaza o deja cobre visible, rehacer la unión y su aislamiento con la batería desconectada.
+\end{itemize}
+\subsection{Antes de cerrar la tapa}
+\begin{enumerate}
+\item Inspeccionar que no hay filamentos de cobre ni puentes de estaño entre bornes y que ningún positivo se ha unido a GND o a la otra rama de alimentación.
+\item Comprobar el asiento de conectores, las etiquetas y la polaridad. Verificar las salidas de 5 V y 6 V con multímetro antes de reconectar sus cargas tras una reparación de alimentación.
+\item Montar la batería sin comprimirla ni forzar sus cables. Encajar la tapa sin pellizcar el mazo.
+\item Probar primero con las patas libres en un soporte. Si hay un motor bloqueado, ausencia de feedback, olor o calentamiento anormal, parar y revisar antes de continuar.
+\end{enumerate}

@@ -1,0 +1,427 @@
+{
+  "alcance": "Inventario estatico de package.xml e importaciones Python, excluyendo historico, pruebas y artefactos de compilacion. Los imports pueden ser condicionales o historicos; no equivalen a dependencias obligatorias para todos los modos. No comprueba instalaciones ni resuelve dependencias transitivas.",
+  "workspaces": {
+    "real_ws": {
+      "paquetes_propios": [
+        {
+          "paquete": "eltronico_common",
+          "manifiesto": "real_ws/src/eltronico_common/package.xml",
+          "dependencias_directas": [
+            "ament_python",
+            "launch",
+            "launch_ros",
+            "lifecycle_msgs",
+            "python3-yaml",
+            "rcl_interfaces",
+            "rclpy",
+            "sensor_msgs",
+            "std_msgs",
+            "std_srvs"
+          ],
+          "pruebas": [
+            "python3-pytest"
+          ]
+        },
+        {
+          "paquete": "eltronico_ir",
+          "manifiesto": "real_ws/src/eltronico_ir/package.xml",
+          "dependencias_directas": [
+            "ament_index_python",
+            "ament_python",
+            "launch",
+            "launch_ros",
+            "python3-evdev",
+            "python3-yaml",
+            "rclpy",
+            "rosidl_runtime_py",
+            "std_msgs",
+            "std_srvs"
+          ],
+          "pruebas": [
+            "python3-pytest"
+          ]
+        },
+        {
+          "paquete": "gpio_topics",
+          "manifiesto": "real_ws/src/gpio_topics/package.xml",
+          "dependencias_directas": [
+            "ament_cmake",
+            "ament_cmake_python",
+            "python3-libgpiod",
+            "rcl_interfaces",
+            "rclpy",
+            "std_msgs"
+          ],
+          "pruebas": [
+            "python3-pytest"
+          ]
+        }
+      ],
+      "numero_paquetes_propios": 3,
+      "dependencias_externas_directas": [
+        "ament_cmake",
+        "ament_cmake_python",
+        "ament_index_python",
+        "ament_python",
+        "launch",
+        "launch_ros",
+        "lifecycle_msgs",
+        "python3-evdev",
+        "python3-libgpiod",
+        "python3-yaml",
+        "rcl_interfaces",
+        "rclpy",
+        "rosidl_runtime_py",
+        "sensor_msgs",
+        "std_msgs",
+        "std_srvs"
+      ],
+      "numero_dependencias_externas_directas": 16,
+      "importaciones_no_estandar": [
+        "adafruit_motor",
+        "adafruit_mpu6050",
+        "adafruit_pca9685",
+        "ament_index_python",
+        "board",
+        "busio",
+        "evdev",
+        "gpiod",
+        "launch",
+        "launch_ros",
+        "lgpio",
+        "lifecycle_msgs",
+        "neopixel_spi",
+        "paho",
+        "rcl_interfaces",
+        "rclpy",
+        "rosidl_runtime_py",
+        "sensor_msgs",
+        "setuptools",
+        "std_msgs",
+        "std_srvs",
+        "yaml"
+      ]
+    },
+    "sim_ws": {
+      "paquetes_propios": [
+        {
+          "paquete": "eltronico",
+          "manifiesto": "sim_ws/src/eltronico/package.xml",
+          "dependencias_directas": [
+            "ament_cmake",
+            "ament_index_python",
+            "controller_manager",
+            "gz_ros2_control",
+            "launch",
+            "launch_ros",
+            "nav_msgs",
+            "rclcpp",
+            "rclcpp_lifecycle",
+            "robot_state_publisher",
+            "ros_gz_bridge",
+            "ros_gz_interfaces",
+            "ros_gz_sim",
+            "sensor_msgs",
+            "std_msgs"
+          ],
+          "pruebas": []
+        },
+        {
+          "paquete": "eltronico_gemelo",
+          "manifiesto": "sim_ws/src/eltronico_gemelo/package.xml",
+          "dependencias_directas": [
+            "ament_index_python",
+            "ament_python",
+            "controller_manager",
+            "eltronico",
+            "eltronico_common",
+            "forward_command_controller",
+            "geometry_msgs",
+            "gz_ros2_control",
+            "joint_state_broadcaster",
+            "launch",
+            "launch_ros",
+            "python3-pil.imagetk",
+            "python3-tk",
+            "rclpy",
+            "robot_state_publisher",
+            "ros_gz_bridge",
+            "ros_gz_sim",
+            "sensor_msgs",
+            "std_msgs"
+          ],
+          "pruebas": [
+            "python3-pytest"
+          ]
+        },
+        {
+          "paquete": "eltronico_sim",
+          "manifiesto": "sim_ws/src/eltronico_sim/package.xml",
+          "dependencias_directas": [
+            "ament_index_python",
+            "ament_python",
+            "controller_manager",
+            "eltronico",
+            "forward_command_controller",
+            "gz_ros2_control",
+            "joint_state_broadcaster",
+            "launch",
+            "launch_ros",
+            "nav_msgs",
+            "python3-numpy",
+            "python3-yaml",
+            "rclpy",
+            "robot_state_publisher",
+            "ros_gz_bridge",
+            "ros_gz_sim",
+            "sensor_msgs",
+            "std_msgs"
+          ],
+          "pruebas": [
+            "python3-pytest"
+          ]
+        },
+        {
+          "paquete": "eltronico_twin",
+          "manifiesto": "sim_ws/src/eltronico_twin/package.xml",
+          "dependencias_directas": [
+            "ament_index_python",
+            "ament_python",
+            "eltronico_common",
+            "geometry_msgs",
+            "launch_ros",
+            "python3-matplotlib",
+            "python3-numpy",
+            "rclpy",
+            "robot_state_publisher",
+            "sensor_msgs",
+            "std_msgs",
+            "visualization_msgs"
+          ],
+          "pruebas": [
+            "python3-pytest"
+          ]
+        }
+      ],
+      "numero_paquetes_propios": 4,
+      "dependencias_externas_directas": [
+        "ament_cmake",
+        "ament_index_python",
+        "ament_python",
+        "controller_manager",
+        "eltronico_common",
+        "forward_command_controller",
+        "geometry_msgs",
+        "gz_ros2_control",
+        "joint_state_broadcaster",
+        "launch",
+        "launch_ros",
+        "nav_msgs",
+        "python3-matplotlib",
+        "python3-numpy",
+        "python3-pil.imagetk",
+        "python3-tk",
+        "python3-yaml",
+        "rclcpp",
+        "rclcpp_lifecycle",
+        "rclpy",
+        "robot_state_publisher",
+        "ros_gz_bridge",
+        "ros_gz_interfaces",
+        "ros_gz_sim",
+        "sensor_msgs",
+        "std_msgs",
+        "visualization_msgs"
+      ],
+      "numero_dependencias_externas_directas": 27,
+      "importaciones_no_estandar": [
+        "PIL",
+        "ament_index_python",
+        "eltronico_common",
+        "geometry_msgs",
+        "gz",
+        "launch",
+        "launch_ros",
+        "matplotlib",
+        "nav_msgs",
+        "numpy",
+        "rclpy",
+        "rosbag2_py",
+        "sensor_msgs",
+        "setuptools",
+        "std_msgs",
+        "std_srvs",
+        "visualization_msgs",
+        "yaml"
+      ]
+    },
+    "sim_pie_ws": {
+      "paquetes_propios": [
+        {
+          "paquete": "eltronico",
+          "manifiesto": "sim_pie_ws/src/eltronico/package.xml",
+          "dependencias_directas": [
+            "ament_cmake",
+            "ament_index_python",
+            "controller_manager",
+            "forward_command_controller",
+            "gz_ros2_control",
+            "joint_state_broadcaster",
+            "launch",
+            "launch_ros",
+            "nav_msgs",
+            "rcl_interfaces",
+            "rclcpp",
+            "rclcpp_lifecycle",
+            "robot_state_publisher",
+            "ros_gz_bridge",
+            "ros_gz_interfaces",
+            "ros_gz_sim",
+            "rosgraph_msgs",
+            "sensor_msgs",
+            "std_msgs"
+          ],
+          "pruebas": [
+            "ament_cmake_test",
+            "ament_lint_auto",
+            "ament_lint_common"
+          ]
+        },
+        {
+          "paquete": "eltronico_climb",
+          "manifiesto": "sim_pie_ws/src/eltronico_climb/package.xml",
+          "dependencias_directas": [
+            "ament_cmake",
+            "ament_index_python",
+            "controller_manager",
+            "eltronico",
+            "forward_command_controller",
+            "gz_ros2_control",
+            "joint_state_broadcaster",
+            "launch",
+            "launch_ros",
+            "nav_msgs",
+            "rcl_interfaces",
+            "rclcpp",
+            "rclcpp_lifecycle",
+            "robot_state_publisher",
+            "ros_gz_bridge",
+            "ros_gz_interfaces",
+            "ros_gz_sim",
+            "rosgraph_msgs",
+            "sensor_msgs",
+            "std_msgs"
+          ],
+          "pruebas": [
+            "ament_cmake_test",
+            "ament_lint_auto",
+            "ament_lint_common"
+          ]
+        }
+      ],
+      "numero_paquetes_propios": 2,
+      "dependencias_externas_directas": [
+        "ament_cmake",
+        "ament_index_python",
+        "controller_manager",
+        "forward_command_controller",
+        "gz_ros2_control",
+        "joint_state_broadcaster",
+        "launch",
+        "launch_ros",
+        "nav_msgs",
+        "rcl_interfaces",
+        "rclcpp",
+        "rclcpp_lifecycle",
+        "robot_state_publisher",
+        "ros_gz_bridge",
+        "ros_gz_interfaces",
+        "ros_gz_sim",
+        "rosgraph_msgs",
+        "sensor_msgs",
+        "std_msgs"
+      ],
+      "numero_dependencias_externas_directas": 19,
+      "importaciones_no_estandar": [
+        "ament_index_python",
+        "launch",
+        "launch_ros"
+      ]
+    }
+  },
+  "dependencias_directas_unicas_entre_workspaces": [
+    "ament_cmake",
+    "ament_cmake_python",
+    "ament_index_python",
+    "ament_python",
+    "controller_manager",
+    "eltronico_common",
+    "forward_command_controller",
+    "geometry_msgs",
+    "gz_ros2_control",
+    "joint_state_broadcaster",
+    "launch",
+    "launch_ros",
+    "lifecycle_msgs",
+    "nav_msgs",
+    "python3-evdev",
+    "python3-libgpiod",
+    "python3-matplotlib",
+    "python3-numpy",
+    "python3-pil.imagetk",
+    "python3-tk",
+    "python3-yaml",
+    "rcl_interfaces",
+    "rclcpp",
+    "rclcpp_lifecycle",
+    "rclpy",
+    "robot_state_publisher",
+    "ros_gz_bridge",
+    "ros_gz_interfaces",
+    "ros_gz_sim",
+    "rosgraph_msgs",
+    "rosidl_runtime_py",
+    "sensor_msgs",
+    "std_msgs",
+    "std_srvs",
+    "visualization_msgs"
+  ],
+  "numero_dependencias_directas_unicas": 35,
+  "dependencias_externas_al_proyecto": [
+    "ament_cmake",
+    "ament_cmake_python",
+    "ament_index_python",
+    "ament_python",
+    "controller_manager",
+    "forward_command_controller",
+    "geometry_msgs",
+    "gz_ros2_control",
+    "joint_state_broadcaster",
+    "launch",
+    "launch_ros",
+    "lifecycle_msgs",
+    "nav_msgs",
+    "python3-evdev",
+    "python3-libgpiod",
+    "python3-matplotlib",
+    "python3-numpy",
+    "python3-pil.imagetk",
+    "python3-tk",
+    "python3-yaml",
+    "rcl_interfaces",
+    "rclcpp",
+    "rclcpp_lifecycle",
+    "rclpy",
+    "robot_state_publisher",
+    "ros_gz_bridge",
+    "ros_gz_interfaces",
+    "ros_gz_sim",
+    "rosgraph_msgs",
+    "rosidl_runtime_py",
+    "sensor_msgs",
+    "std_msgs",
+    "std_srvs",
+    "visualization_msgs"
+  ],
+  "numero_dependencias_externas_al_proyecto": 34
+}

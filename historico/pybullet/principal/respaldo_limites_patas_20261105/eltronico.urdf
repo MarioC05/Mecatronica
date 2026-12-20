@@ -1,0 +1,392 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="eltronico">
+  <link name="base">
+    <inertial>
+      <origin xyz="0.01075 0 0.216" />
+      <mass value="0.7" />
+      <inertia ixx="0.0025" ixy="0" ixz="0" iyy="0.004" iyz="0" izz="0.004" />
+    </inertial>
+    <collision name="chassis_floor">
+      <origin xyz="0.01075 0 0.193" rpy="0 0 0" />
+      <geometry>
+        <box size="0.2295 0.0795 0.005" />
+      </geometry>
+    </collision>
+    <collision name="chassis_lid">
+      <origin xyz="0.01075 0 0.2425" rpy="0 0 0" />
+      <geometry>
+        <box size="0.2295 0.08075 0.003" />
+      </geometry>
+    </collision>
+    <collision name="chassis_left_wall">
+      <origin xyz="0.00275 -0.038275 0.216" rpy="0 0 0" />
+      <geometry>
+        <box size="0.2135 0.00385 0.0505" />
+      </geometry>
+    </collision>
+    <collision name="chassis_right_wall">
+      <origin xyz="0.00275 0.038275 0.216" rpy="0 0 0" />
+      <geometry>
+        <box size="0.2135 0.00385 0.0505" />
+      </geometry>
+    </collision>
+    <collision name="chassis_rear_wall">
+      <origin xyz="-0.10325 0 0.218" rpy="0 0 0" />
+      <geometry>
+        <box size="0.0025 0.0795 0.046" />
+      </geometry>
+    </collision>
+    <collision name="chassis_front_wall">
+      <origin xyz="0.124 0 0.218" rpy="0 0 0" />
+      <geometry>
+        <box size="0.0044 0.089 0.046" />
+      </geometry>
+    </collision>
+    <collision name="hip_servo_case_left">
+      <origin xyz="0.028600 -0.018850 0.214000" rpy="0 0 0" />
+      <geometry>
+        <box size="0.040000 0.037200 0.020000" />
+      </geometry>
+    </collision>
+    <collision name="hip_servo_case_right">
+      <origin xyz="0.028600 0.018850 0.214000" rpy="0 0 0" />
+      <geometry>
+        <box size="0.040000 0.037200 0.020000" />
+      </geometry>
+    </collision>
+  <collision name="front_micro_case"><origin xyz="0.09540000000000001 -0.015499999999999998 0.217" rpy="0 0 0" /><geometry><box size="0.022799999999999997 0.0228 0.012199999999999989" /></geometry></collision><visual name="battery_strap58_0"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/battery_strap58_0.stl" scale=".001 .001 .001" /></geometry><material name="battery_strap58_0_color"><color rgba=".65 .68 .72 1" /></material></visual><visual name="battery_strap96_0"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/battery_strap96_0.stl" scale=".001 .001 .001" /></geometry><material name="battery_strap96_0_color"><color rgba=".65 .68 .72 1" /></material></visual><visual name="battery_tray_v25"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/battery_tray_v25.stl" scale=".001 .001 .001" /></geometry><material name="battery_tray_v25_color"><color rgba=".65 .68 .72 1" /></material></visual><visual name="mpu6050_mount_boss_v23_1"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/mpu6050_mount_boss_v23_1.stl" scale=".001 .001 .001" /></geometry><material name="mpu6050_mount_boss_v23_1_color"><color rgba=".65 .68 .72 1" /></material></visual><visual name="mpu6050_mount_boss_v23_2"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/mpu6050_mount_boss_v23_2.stl" scale=".001 .001 .001" /></geometry><material name="mpu6050_mount_boss_v23_2_color"><color rgba=".65 .68 .72 1" /></material></visual><visual name="neo_pixel_tab_v23_1"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/neo_pixel_tab_v23_1.stl" scale=".001 .001 .001" /></geometry><material name="neo_pixel_tab_v23_1_color"><color rgba=".65 .68 .72 1" /></material></visual><visual name="neo_pixel_tab_v23_2"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/neo_pixel_tab_v23_2.stl" scale=".001 .001 .001" /></geometry><material name="neo_pixel_tab_v23_2_color"><color rgba=".65 .68 .72 1" /></material></visual><visual name="neo_pixel_tab_v23_3"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/neo_pixel_tab_v23_3.stl" scale=".001 .001 .001" /></geometry><material name="neo_pixel_tab_v23_3_color"><color rgba=".65 .68 .72 1" /></material></visual><visual name="pca9685_base_post_v25_1"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/pca9685_base_post_v25_1.stl" scale=".001 .001 .001" /></geometry><material name="pca9685_base_post_v25_1_color"><color rgba=".65 .68 .72 1" /></material></visual><visual name="pca9685_base_post_v25_2"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/pca9685_base_post_v25_2.stl" scale=".001 .001 .001" /></geometry><material name="pca9685_base_post_v25_2_color"><color rgba=".65 .68 .72 1" /></material></visual><visual name="pca9685_base_post_v25_3"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/pca9685_base_post_v25_3.stl" scale=".001 .001 .001" /></geometry><material name="pca9685_base_post_v25_3_color"><color rgba=".65 .68 .72 1" /></material></visual><visual name="pca9685_base_post_v25_4"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/pca9685_base_post_v25_4.stl" scale=".001 .001 .001" /></geometry><material name="pca9685_base_post_v25_4_color"><color rgba=".65 .68 .72 1" /></material></visual><visual name="pi_boss_1"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/pi_boss_1.stl" scale=".001 .001 .001" /></geometry><material name="pi_boss_1_color"><color rgba=".65 .68 .72 1" /></material></visual><visual name="pi_boss_2"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/pi_boss_2.stl" scale=".001 .001 .001" /></geometry><material name="pi_boss_2_color"><color rgba=".65 .68 .72 1" /></material></visual><visual name="pi_boss_3"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/pi_boss_3.stl" scale=".001 .001 .001" /></geometry><material name="pi_boss_3_color"><color rgba=".65 .68 .72 1" /></material></visual><visual name="pi_boss_4"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/pi_boss_4.stl" scale=".001 .001 .001" /></geometry><material name="pi_boss_4_color"><color rgba=".65 .68 .72 1" /></material></visual><visual name="pi_camera_carrier_v27"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/pi_camera_carrier_v27.stl" scale=".001 .001 .001" /></geometry><material name="pi_camera_carrier_v27_color"><color rgba=".65 .68 .72 1" /></material></visual><visual name="pi_case_lid"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/pi_case_lid.stl" scale=".001 .001 .001" /></geometry><material name="pi_case_lid_color"><color rgba=".65 .68 .72 1" /></material></visual><visual name="pololu1405_mount_v23_1"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/pololu1405_mount_v23_1.stl" scale=".001 .001 .001" /></geometry><material name="pololu1405_mount_v23_1_color"><color rgba=".65 .68 .72 1" /></material></visual><visual name="pololu1405_wall_spacer_v26"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/pololu1405_wall_spacer_v26.stl" scale=".001 .001 .001" /></geometry><material name="pololu1405_wall_spacer_v26_color"><color rgba=".65 .68 .72 1" /></material></visual><visual name="servo_beccradle_v26_1"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/servo_beccradle_v26_1.stl" scale=".001 .001 .001" /></geometry><material name="servo_beccradle_v26_1_color"><color rgba=".65 .68 .72 1" /></material></visual><visual name="servo_beccradle_v26_2"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/servo_beccradle_v26_2.stl" scale=".001 .001 .001" /></geometry><material name="servo_beccradle_v26_2_color"><color rgba=".65 .68 .72 1" /></material></visual><visual name="servo_beccradle_v26_3"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/servo_beccradle_v26_3.stl" scale=".001 .001 .001" /></geometry><material name="servo_beccradle_v26_3_color"><color rgba=".65 .68 .72 1" /></material></visual><visual name="servo_beccradle_v26_4"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/servo_beccradle_v26_4.stl" scale=".001 .001 .001" /></geometry><material name="servo_beccradle_v26_4_color"><color rgba=".65 .68 .72 1" /></material></visual><visual name="speaker_cradle_v23"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/speaker_cradle_v23.stl" scale=".001 .001 .001" /></geometry><material name="speaker_cradle_v23_color"><color rgba=".65 .68 .72 1" /></material></visual><visual name="speaker_lid_post_v23_1"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/speaker_lid_post_v23_1.stl" scale=".001 .001 .001" /></geometry><material name="speaker_lid_post_v23_1_color"><color rgba=".65 .68 .72 1" /></material></visual><visual name="speaker_lid_post_v23_2"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/speaker_lid_post_v23_2.stl" scale=".001 .001 .001" /></geometry><material name="speaker_lid_post_v23_2_color"><color rgba=".65 .68 .72 1" /></material></visual><visual name="speaker_lid_post_v23_3"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/speaker_lid_post_v23_3.stl" scale=".001 .001 .001" /></geometry><material name="speaker_lid_post_v23_3_color"><color rgba=".65 .68 .72 1" /></material></visual><visual name="raspberry_pi4_b_step_v23"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/raspberry_pi4_b_step_v23.stl" scale=".001 .001 .001" /></geometry><material name="raspberry_pi4_b_step_v23_color"><color rgba=".2 .25 .3 1" /></material></visual><visual name="pi_camera_board_v24"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/pi_camera_board_v24.stl" scale=".001 .001 .001" /></geometry><material name="pi_camera_board_v24_color"><color rgba=".2 .25 .3 1" /></material></visual><visual name="pi_camera_lens_v24"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/pi_camera_lens_v24.stl" scale=".001 .001 .001" /></geometry><material name="pi_camera_lens_v24_color"><color rgba=".2 .25 .3 1" /></material></visual><visual name="adafruit_pca9685_815_step_v23"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/adafruit_pca9685_815_step_v23.stl" scale=".001 .001 .001" /></geometry><material name="adafruit_pca9685_815_step_v23_color"><color rgba=".2 .25 .3 1" /></material></visual><visual name="pca9685_servo_plug_hip_right"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/pca9685_servo_plug_hip_right.stl" scale=".001 .001 .001" /></geometry><material name="pca9685_servo_plug_hip_right_color"><color rgba=".2 .25 .3 1" /></material></visual><visual name="mpu6050_board_v23"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/mpu6050_board_v23.stl" scale=".001 .001 .001" /></geometry><material name="mpu6050_board_v23_color"><color rgba=".2 .25 .3 1" /></material></visual><visual name="speaker1890_v23"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/speaker1890_v23.stl" scale=".001 .001 .001" /></geometry><material name="speaker1890_v23_color"><color rgba=".2 .25 .3 1" /></material></visual><visual name="front_micro_case"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/front_micro_case.stl" scale=".001 .001 .001" /></geometry><material name="front_micro_case_color"><color rgba=".2 .25 .3 1" /></material></visual><visual name="front_micro_lid"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/front_micro_lid.stl" scale=".001 .001 .001" /></geometry><material name="front_micro_lid_color"><color rgba=".2 .25 .3 1" /></material></visual><visual name="front_micro_ear_1"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/front_micro_ear_1.stl" scale=".001 .001 .001" /></geometry><material name="front_micro_ear_1_color"><color rgba=".2 .25 .3 1" /></material></visual><visual name="front_micro_ear1"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/front_micro_ear1.stl" scale=".001 .001 .001" /></geometry><material name="front_micro_ear1_color"><color rgba=".2 .25 .3 1" /></material></visual><visual name="front_micro_boss"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/front_micro_boss.stl" scale=".001 .001 .001" /></geometry><material name="front_micro_boss_color"><color rgba=".2 .25 .3 1" /></material></visual><visual name="front_micro_spline"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/front_micro_spline.stl" scale=".001 .001 .001" /></geometry><material name="front_micro_spline_color"><color rgba=".2 .25 .3 1" /></material></visual><visual name="hip_left_case"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/hip_left_case.stl" scale=".001 .001 .001" /></geometry><material name="hip_left_case_color"><color rgba=".2 .25 .3 1" /></material></visual><visual name="hip_left_mount_ears"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/hip_left_mount_ears.stl" scale=".001 .001 .001" /></geometry><material name="hip_left_mount_ears_color"><color rgba=".2 .25 .3 1" /></material></visual><visual name="hip_left_boss"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/hip_left_boss.stl" scale=".001 .001 .001" /></geometry><material name="hip_left_boss_color"><color rgba=".2 .25 .3 1" /></material></visual><visual name="hip_left_cable_exit"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/hip_left_cable_exit.stl" scale=".001 .001 .001" /></geometry><material name="hip_left_cable_exit_color"><color rgba=".2 .25 .3 1" /></material></visual><visual name="hip_right_case"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/hip_right_case.stl" scale=".001 .001 .001" /></geometry><material name="hip_right_case_color"><color rgba=".2 .25 .3 1" /></material></visual><visual name="hip_right_mount_ears"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/hip_right_mount_ears.stl" scale=".001 .001 .001" /></geometry><material name="hip_right_mount_ears_color"><color rgba=".2 .25 .3 1" /></material></visual><visual name="hip_right_boss"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/hip_right_boss.stl" scale=".001 .001 .001" /></geometry><material name="hip_right_boss_color"><color rgba=".2 .25 .3 1" /></material></visual><visual name="hip_right_cable_exit"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/hip_right_cable_exit.stl" scale=".001 .001 .001" /></geometry><material name="hip_right_cable_exit_color"><color rgba=".2 .25 .3 1" /></material></visual><visual name="engranaje_superior"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/engranaje_superior.stl" scale=".001 .001 .001" /></geometry><material name="engranaje_superior_color"><color rgba=".2 .25 .3 1" /></material></visual><visual name="tornillo_engranaje_servo"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/tornillo_engranaje_servo.stl" scale=".001 .001 .001" /></geometry><material name="tornillo_engranaje_servo_color"><color rgba=".2 .25 .3 1" /></material></visual><visual name="chasis"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/chasis.stl" scale=".001 .001 .001" /></geometry><material name="chasis_color"><color rgba=".65 .68 .72 1" /></material></visual><visual name="soporte_servo_izquierdo"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/soporte_servo_izquierdo.stl" scale=".001 .001 .001" /></geometry><material name="soporte_servo_izquierdo_color"><color rgba=".65 .68 .72 1" /></material></visual><visual name="soporte_servo_derecho"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/soporte_servo_derecho.stl" scale=".001 .001 .001" /></geometry><material name="soporte_servo_derecho_color"><color rgba=".65 .68 .72 1" /></material></visual><visual name="soporte_eje_exterior"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/soporte_eje_exterior.stl" scale=".001 .001 .001" /></geometry><material name="soporte_eje_exterior_color"><color rgba=".65 .68 .72 1" /></material></visual><visual name="soporte_eje_interior"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/soporte_eje_interior.stl" scale=".001 .001 .001" /></geometry><material name="soporte_eje_interior_color"><color rgba=".65 .68 .72 1" /></material></visual><visual name="llave_cadera_izquierda"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/llave_cadera_izquierda.stl" scale=".001 .001 .001" /></geometry><material name="llave_cadera_izquierda_color"><color rgba=".82 .57 .25 1" /></material></visual><visual name="llave_cadera_derecha"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/llave_cadera_derecha.stl" scale=".001 .001 .001" /></geometry><material name="llave_cadera_derecha_color"><color rgba=".82 .57 .25 1" /></material></visual></link>
+  <link name="front_leg">
+    <inertial>
+      <origin xyz="0 0 -0.1" />
+      <mass value="0.095" />
+      <inertia ixx="0.00055" ixy="0" ixz="0" iyy="0.00055" iyz="0" izz="3e-05" />
+    </inertial>
+    <collision name="extensible_leg_proxy_bar">
+      <origin xyz="0 0 -0.0935" rpy="0 0 0" />
+      <geometry>
+        <cylinder length="0.187" radius="0.009000" />
+      </geometry>
+    </collision>
+    <collision name="extensible_leg_proxy_cap">
+      <origin xyz="0 0 -0.187" />
+      <geometry>
+        <sphere radius="0.009000" />
+      </geometry>
+    </collision>
+    <collision name="extensible_leg_proxy_cap">
+      <origin xyz="0 0 0" />
+      <geometry>
+        <sphere radius="0.009000" />
+      </geometry>
+    </collision>
+    <collision name="distal_pololu_951_ball_proxy">
+      <origin xyz="0 0 -0.1943" />
+      <geometry>
+        <sphere radius="0.0047625" />
+      </geometry>
+    </collision>
+    <collision name="distal_caster_mount_proxy">
+      <origin xyz="0 0 -0.19175" rpy="0 0 0" />
+      <geometry>
+        <box size="0.01905 0.0121 0.0055" />
+      </geometry>
+    </collision>
+  <visual name="front_strut"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/front_strut.stl" scale=".001 .001 .001" /></geometry><material name="front_strut_color"><color rgba=".65 .68 .72 1" /></material></visual><visual name="pololu951_retract_v24"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/pololu951_retract_v24.stl" scale=".001 .001 .001" /></geometry><material name="pololu951_retract_v24_color"><color rgba=".2 .25 .3 1" /></material></visual><visual name="front_micro_horn_hub"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/front_micro_horn_hub.stl" scale=".001 .001 .001" /></geometry><material name="front_micro_horn_hub_color"><color rgba=".2 .25 .3 1" /></material></visual><visual name="front_micro_horn_arm"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/front_micro_horn_arm.stl" scale=".001 .001 .001" /></geometry><material name="front_micro_horn_arm_color"><color rgba=".2 .25 .3 1" /></material></visual><visual name="engranaje_inferior"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/engranaje_inferior.stl" scale=".001 .001 .001" /></geometry><material name="engranaje_inferior_color"><color rgba=".2 .25 .3 1" /></material></visual><visual name="eje_retractil"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/eje_retractil.stl" scale=".001 .001 .001" /></geometry><material name="eje_retractil_color"><color rgba=".65 .68 .72 1" /></material></visual></link>
+  <link name="motor_hip_left">
+    <inertial>
+      <origin xyz="0 0 0" />
+      <mass value="0.003" />
+      <inertia ixx="2e-06" ixy="0" ixz="0" iyy="2e-06" iyz="0" izz="2e-06" />
+    </inertial>
+    <collision name="hip_pinion_proxy">
+      <origin xyz="0 -0.002 0" rpy="1.57079633 0 0" />
+      <geometry>
+        <cylinder radius="0.0069" length="0.0097" />
+      </geometry>
+    </collision>
+  <visual name="hip_motor_pinion_left"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/hip_motor_pinion_left.stl" scale=".001 .001 .001" /></geometry><material name="hip_motor_pinion_left_color"><color rgba=".2 .25 .3 1" /></material></visual><visual name="hip_left_spline25_t"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/hip_left_spline25_t.stl" scale=".001 .001 .001" /></geometry><material name="hip_left_spline25_t_color"><color rgba=".2 .25 .3 1" /></material></visual></link>
+  <link name="motor_hip_right">
+    <inertial>
+      <origin xyz="0 0 0" />
+      <mass value="0.003" />
+      <inertia ixx="2e-06" ixy="0" ixz="0" iyy="2e-06" iyz="0" izz="2e-06" />
+    </inertial>
+    <collision name="hip_pinion_proxy">
+      <origin xyz="0 -0.002 0" rpy="1.57079633 0 0" />
+      <geometry>
+        <cylinder radius="0.0069" length="0.0097" />
+      </geometry>
+    </collision>
+  <visual name="hip_motor_pinion_right"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/hip_motor_pinion_right.stl" scale=".001 .001 .001" /></geometry><material name="hip_motor_pinion_right_color"><color rgba=".2 .25 .3 1" /></material></visual><visual name="hip_right_spline25_t"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/hip_right_spline25_t.stl" scale=".001 .001 .001" /></geometry><material name="hip_right_spline25_t_color"><color rgba=".2 .25 .3 1" /></material></visual></link>
+  <link name="motor_knee_left">
+    <inertial>
+      <origin xyz="0 0 0" />
+      <mass value="0.003" />
+      <inertia ixx="2e-06" ixy="0" ixz="0" iyy="2e-06" iyz="0" izz="2e-06" />
+    </inertial>
+    <collision name="knee_pinion_proxy">
+      <origin xyz="0 0 0" rpy="1.57079633 0 0" />
+      <geometry>
+        <cylinder radius="0.0069" length="0.0097" />
+      </geometry>
+    </collision>
+  <visual name="knee_motor_pinion_left"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/knee_motor_pinion_left.stl" scale=".001 .001 .001" /></geometry><material name="knee_motor_pinion_left_color"><color rgba=".2 .25 .3 1" /></material></visual><visual name="knee_left_spline25_t"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/knee_left_spline25_t.stl" scale=".001 .001 .001" /></geometry><material name="knee_left_spline25_t_color"><color rgba=".2 .25 .3 1" /></material></visual></link>
+  <link name="motor_knee_right">
+    <inertial>
+      <origin xyz="0 0 0" />
+      <mass value="0.003" />
+      <inertia ixx="2e-06" ixy="0" ixz="0" iyy="2e-06" iyz="0" izz="2e-06" />
+    </inertial>
+    <collision name="knee_pinion_proxy">
+      <origin xyz="0 0 0" rpy="1.57079633 0 0" />
+      <geometry>
+        <cylinder radius="0.0069" length="0.0097" />
+      </geometry>
+    </collision>
+  <visual name="knee_motor_pinion_right"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/knee_motor_pinion_right.stl" scale=".001 .001 .001" /></geometry><material name="knee_motor_pinion_right_color"><color rgba=".2 .25 .3 1" /></material></visual><visual name="knee_right_spline25_t"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/knee_right_spline25_t.stl" scale=".001 .001 .001" /></geometry><material name="knee_right_spline25_t_color"><color rgba=".2 .25 .3 1" /></material></visual></link>
+  <link name="shin_left">
+    <inertial>
+      <origin xyz="-0.008 -0.025 -0.078" />
+      <mass value="0.075" />
+      <inertia ixx="0.0002" ixy="0" ixz="0" iyy="0.0002" iyz="0" izz="5e-05" />
+    </inertial>
+    <collision name="tibia_sweep_capsule_bar">
+      <origin xyz="-0.006555 -0.019000 -0.072065" rpy="0.00000000 2.86960392 -1.90300988" />
+      <geometry>
+        <cylinder length="0.109631" radius="0.010000" />
+      </geometry>
+    </collision>
+    <collision name="tibia_sweep_capsule_cap">
+      <origin xyz="-0.001752 -0.005079 -0.019265" />
+      <geometry>
+        <sphere radius="0.010000" />
+      </geometry>
+    </collision>
+    <collision name="tibia_sweep_capsule_cap">
+      <origin xyz="-0.011358 -0.032921 -0.124865" />
+      <geometry>
+        <sphere radius="0.010000" />
+      </geometry>
+    </collision>
+    <collision name="tpu_foot_proxy">
+      <origin xyz="-0.0175 -0.038 -0.126" rpy="0 0 0" />
+      <geometry>
+        <box size="0.034 0.016 0.026" />
+      </geometry>
+    </collision>
+  <visual name="interchangeable_tpusole_left_v29"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/interchangeable_tpusole_left_v29.stl" scale=".001 .001 .001" /></geometry><material name="interchangeable_tpusole_left_v29_color"><color rgba=".65 .68 .72 1" /></material></visual><visual name="rear_foot_left"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/rear_foot_left.stl" scale=".001 .001 .001" /></geometry><material name="rear_foot_left_color"><color rgba=".65 .68 .72 1" /></material></visual><visual name="shin_left"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/shin_left.stl" scale=".001 .001 .001" /></geometry><material name="shin_left_color"><color rgba=".65 .68 .72 1" /></material></visual></link>
+  <link name="shin_right">
+    <inertial>
+      <origin xyz="-0.008 0.025 -0.078" />
+      <mass value="0.075" />
+      <inertia ixx="0.0002" ixy="0" ixz="0" iyy="0.0002" iyz="0" izz="5e-05" />
+    </inertial>
+    <collision name="tibia_sweep_capsule_bar">
+      <origin xyz="-0.006555 0.019000 -0.072065" rpy="0.00000000 2.86960392 1.90300988" />
+      <geometry>
+        <cylinder length="0.109631" radius="0.010000" />
+      </geometry>
+    </collision>
+    <collision name="tibia_sweep_capsule_cap">
+      <origin xyz="-0.001752 0.005079 -0.019265" />
+      <geometry>
+        <sphere radius="0.010000" />
+      </geometry>
+    </collision>
+    <collision name="tibia_sweep_capsule_cap">
+      <origin xyz="-0.011358 0.032921 -0.124865" />
+      <geometry>
+        <sphere radius="0.010000" />
+      </geometry>
+    </collision>
+    <collision name="tpu_foot_proxy">
+      <origin xyz="-0.0175 0.038 -0.126" rpy="0 0 0" />
+      <geometry>
+        <box size="0.034 0.016 0.026" />
+      </geometry>
+    </collision>
+  <visual name="interchangeable_tpusole_right_v29"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/interchangeable_tpusole_right_v29.stl" scale=".001 .001 .001" /></geometry><material name="interchangeable_tpusole_right_v29_color"><color rgba=".65 .68 .72 1" /></material></visual><visual name="rear_foot_right"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/rear_foot_right.stl" scale=".001 .001 .001" /></geometry><material name="rear_foot_right_color"><color rgba=".65 .68 .72 1" /></material></visual><visual name="shin_right"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/shin_right.stl" scale=".001 .001 .001" /></geometry><material name="shin_right_color"><color rgba=".65 .68 .72 1" /></material></visual></link>
+  <link name="thigh_left">
+    <inertial>
+      <origin xyz="0.02 -0.033 -0.05" />
+      <mass value="0.14" />
+      <inertia ixx="0.00045" ixy="0" ixz="0" iyy="0.00045" iyz="0" izz="0.00015" />
+    </inertial>
+    <collision name="femur_sweep_capsule_bar">
+      <origin xyz="0.000000 -0.016500 -0.036183" rpy="0.00000000 2.71374376 -1.57079633" />
+      <geometry>
+        <cylinder length="0.043534" radius="0.009000" />
+      </geometry>
+    </collision>
+    <collision name="femur_sweep_capsule_cap">
+      <origin xyz="-0.000000 -0.007468 -0.016377" />
+      <geometry>
+        <sphere radius="0.009000" />
+      </geometry>
+    </collision>
+    <collision name="femur_sweep_capsule_cap">
+      <origin xyz="0.000000 -0.025532 -0.055988" />
+      <geometry>
+        <sphere radius="0.009000" />
+      </geometry>
+    </collision>
+    <collision name="knee_servo_case_proxy">
+      <origin xyz="0.033600 -0.045600 -0.072365" rpy="0 0 0" />
+      <geometry>
+        <box size="0.040000 0.037200 0.020000" />
+      </geometry>
+    </collision>
+  <visual name="knee_axel_bushing_inst1"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/knee_axel_bushing_inst1.stl" scale=".001 .001 .001" /></geometry><material name="knee_axel_bushing_inst1_color"><color rgba=".65 .68 .72 1" /></material></visual><visual name="knee_axel_bushing_inst2"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/knee_axel_bushing_inst2.stl" scale=".001 .001 .001" /></geometry><material name="knee_axel_bushing_inst2_color"><color rgba=".65 .68 .72 1" /></material></visual><visual name="knee_bearing_inst1"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/knee_bearing_inst1.stl" scale=".001 .001 .001" /></geometry><material name="knee_bearing_inst1_color"><color rgba=".65 .68 .72 1" /></material></visual><visual name="thigh_left"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/thigh_left.stl" scale=".001 .001 .001" /></geometry><material name="thigh_left_color"><color rgba=".65 .68 .72 1" /></material></visual><visual name="hip_servo_left_output_link"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/hip_servo_left_output_link.stl" scale=".001 .001 .001" /></geometry><material name="hip_servo_left_output_link_color"><color rgba=".2 .25 .3 1" /></material></visual><visual name="knee_left_case"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/knee_left_case.stl" scale=".001 .001 .001" /></geometry><material name="knee_left_case_color"><color rgba=".2 .25 .3 1" /></material></visual><visual name="knee_left_mount_ears"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/knee_left_mount_ears.stl" scale=".001 .001 .001" /></geometry><material name="knee_left_mount_ears_color"><color rgba=".2 .25 .3 1" /></material></visual><visual name="knee_left_boss"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/knee_left_boss.stl" scale=".001 .001 .001" /></geometry><material name="knee_left_boss_color"><color rgba=".2 .25 .3 1" /></material></visual><visual name="knee_left_cable_exit"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/knee_left_cable_exit.stl" scale=".001 .001 .001" /></geometry><material name="knee_left_cable_exit_color"><color rgba=".2 .25 .3 1" /></material></visual></link>
+  <link name="thigh_right">
+    <inertial>
+      <origin xyz="0.02 0.033 -0.05" />
+      <mass value="0.14" />
+      <inertia ixx="0.00045" ixy="0" ixz="0" iyy="0.00045" iyz="0" izz="0.00015" />
+    </inertial>
+    <collision name="femur_sweep_capsule_bar">
+      <origin xyz="0.000000 0.016500 -0.036183" rpy="0.00000000 2.71374376 1.57079633" />
+      <geometry>
+        <cylinder length="0.043534" radius="0.009000" />
+      </geometry>
+    </collision>
+    <collision name="femur_sweep_capsule_cap">
+      <origin xyz="-0.000000 0.007468 -0.016377" />
+      <geometry>
+        <sphere radius="0.009000" />
+      </geometry>
+    </collision>
+    <collision name="femur_sweep_capsule_cap">
+      <origin xyz="0.000000 0.025532 -0.055988" />
+      <geometry>
+        <sphere radius="0.009000" />
+      </geometry>
+    </collision>
+    <collision name="knee_servo_case_proxy">
+      <origin xyz="0.033600 0.045600 -0.072365" rpy="0 0 0" />
+      <geometry>
+        <box size="0.040000 0.037200 0.020000" />
+      </geometry>
+    </collision>
+  <visual name="knee_axel_bushing_inst3"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/knee_axel_bushing_inst3.stl" scale=".001 .001 .001" /></geometry><material name="knee_axel_bushing_inst3_color"><color rgba=".65 .68 .72 1" /></material></visual><visual name="knee_axel_bushing_inst4"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/knee_axel_bushing_inst4.stl" scale=".001 .001 .001" /></geometry><material name="knee_axel_bushing_inst4_color"><color rgba=".65 .68 .72 1" /></material></visual><visual name="knee_bearing_inst2"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/knee_bearing_inst2.stl" scale=".001 .001 .001" /></geometry><material name="knee_bearing_inst2_color"><color rgba=".65 .68 .72 1" /></material></visual><visual name="thigh_right"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/thigh_right.stl" scale=".001 .001 .001" /></geometry><material name="thigh_right_color"><color rgba=".65 .68 .72 1" /></material></visual><visual name="hip_servo_right_output_link"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/hip_servo_right_output_link.stl" scale=".001 .001 .001" /></geometry><material name="hip_servo_right_output_link_color"><color rgba=".2 .25 .3 1" /></material></visual><visual name="knee_right_case"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/knee_right_case.stl" scale=".001 .001 .001" /></geometry><material name="knee_right_case_color"><color rgba=".2 .25 .3 1" /></material></visual><visual name="knee_right_mount_ears"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/knee_right_mount_ears.stl" scale=".001 .001 .001" /></geometry><material name="knee_right_mount_ears_color"><color rgba=".2 .25 .3 1" /></material></visual><visual name="knee_right_boss"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/knee_right_boss.stl" scale=".001 .001 .001" /></geometry><material name="knee_right_boss_color"><color rgba=".2 .25 .3 1" /></material></visual><visual name="knee_right_cable_exit"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/knee_right_cable_exit.stl" scale=".001 .001 .001" /></geometry><material name="knee_right_cable_exit_color"><color rgba=".2 .25 .3 1" /></material></visual></link>
+  <link name="caster_left">
+    <inertial>
+      <origin xyz="0 0 0" />
+      <mass value="0.001" />
+      <inertia ixx="2e-06" ixy="0" ixz="0" iyy="2e-06" iyz="0" izz="2e-06" />
+    </inertial>
+    <collision name="pololu_951_ball_proxy">
+      <origin xyz="0 0 0" />
+      <geometry>
+        <sphere radius="0.0047625" />
+      </geometry>
+    </collision>
+  <visual name="bola_0"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/bola_0.stl" scale=".001 .001 .001" /></geometry><material name="bola_0_color"><color rgba=".2 .25 .3 1" /></material></visual></link>
+  <link name="caster_right">
+    <inertial>
+      <origin xyz="0 0 0" />
+      <mass value="0.001" />
+      <inertia ixx="2e-06" ixy="0" ixz="0" iyy="2e-06" iyz="0" izz="2e-06" />
+    </inertial>
+    <collision name="pololu_951_ball_proxy">
+      <origin xyz="0 0 0" />
+      <geometry>
+        <sphere radius="0.0047625" />
+      </geometry>
+    </collision>
+  <visual name="bola_1"><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="pybullet_meshes/bola_1.stl" scale=".001 .001 .001" /></geometry><material name="bola_1_color"><color rgba=".2 .25 .3 1" /></material></visual></link>
+  <link name="pi_collision_guard">
+    <inertial>
+      <origin xyz="0 0 0" />
+      <mass value="0.002" />
+      <inertia ixx="2e-06" ixy="0" ixz="0" iyy="2e-06" iyz="0" izz="2e-06" />
+    </inertial>
+    <collision name="raspberry_pi4_collision_proxy">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.088 0.057 0.018" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="pi_collision_guard_fixed" type="fixed">
+    <parent link="base" />
+    <child link="pi_collision_guard" />
+    <origin xyz="-.0575 -.00125 .2295" rpy="0 0 0" />
+  </joint>
+  <joint name="hip_left" type="continuous">
+    <parent link="base" />
+    <child link="thigh_left" />
+    <origin xyz="-0.005000 -0.045000 0.214000" rpy="0 0 0" />
+    <axis xyz="0 -1 0" />
+    <limit effort="2.0" velocity="2.0" />
+  </joint>
+  <joint name="hip_right" type="continuous">
+    <parent link="base" />
+    <child link="thigh_right" />
+    <origin xyz="-0.005000 0.045000 0.214000" rpy="0 0 0" />
+    <axis xyz="0 -1 0" />
+    <limit effort="2.0" velocity="2.0" />
+  </joint>
+  <joint name="knee_left" type="continuous">
+    <parent link="thigh_left" />
+    <child link="shin_left" />
+    <origin xyz="0.000000 -0.033000 -0.072365" rpy="0 0 0" />
+    <axis xyz="0 -1 0" />
+    <limit effort="1.5" velocity="2.0" />
+  </joint>
+  <joint name="knee_right" type="continuous">
+    <parent link="thigh_right" />
+    <child link="shin_right" />
+    <origin xyz="0.000000 0.033000 -0.072365" rpy="0 0 0" />
+    <axis xyz="0 -1 0" />
+    <limit effort="1.5" velocity="2.0" />
+  </joint>
+  <joint name="front_pitch" type="revolute">
+    <parent link="base" />
+    <child link="front_leg" />
+    <origin xyz="0.090 0 0.199" rpy="0 0 0" />
+    <axis xyz="0 1 0" />
+    <limit lower="0" upper="1.5707963267948966" effort="0.18" velocity="0.8" />
+  </joint>
+  <joint name="motor_hip_left" type="continuous">
+    <parent link="base" />
+    <child link="motor_hip_left" />
+    <origin xyz="0.019000 -0.049650 0.214000" rpy="0 0 0" />
+    <axis xyz="0 1 0" />
+    <limit effort="0.2157" velocity="12.56" />
+  </joint>
+  <joint name="motor_hip_right" type="continuous">
+    <parent link="base" />
+    <child link="motor_hip_right" />
+    <origin xyz="0.019000 0.049650 0.214000" rpy="0 0 0" />
+    <axis xyz="0 1 0" />
+    <limit effort="0.2157" velocity="12.56" />
+  </joint>
+  <joint name="motor_knee_left" type="continuous">
+    <parent link="thigh_left" />
+    <child link="motor_knee_left" />
+    <origin xyz="0.024600 -0.018650 -0.072365" rpy="0 0 0" />
+    <axis xyz="0 1 0" />
+    <limit effort="0.2157" velocity="12.56" />
+  </joint>
+  <joint name="motor_knee_right" type="continuous">
+    <parent link="thigh_right" />
+    <child link="motor_knee_right" />
+    <origin xyz="0.024600 0.018650 -0.072365" rpy="0 0 0" />
+    <axis xyz="0 1 0" />
+    <limit effort="0.2157" velocity="12.56" />
+  </joint>
+  <joint name="caster_left_roll" type="continuous">
+    <parent link="base" />
+    <child link="caster_left" />
+    <origin xyz=".112 -0.027 .19325" rpy="0 0 0" />
+    <axis xyz="0 1 0" />
+    <limit effort="0.02" velocity="30" />
+  </joint>
+  <joint name="caster_right_roll" type="continuous">
+    <parent link="base" />
+    <child link="caster_right" />
+    <origin xyz=".112 0.027 .19325" rpy="0 0 0" />
+    <axis xyz="0 1 0" />
+    <limit effort="0.02" velocity="30" />
+  </joint>
+</robot>

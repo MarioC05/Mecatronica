@@ -1,0 +1,102 @@
+
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\fontfamily{lmr}\selectfont\DeclareFontShape{T1}{lmr}{bx}{sc}{<->ssub*lmr/m/sc}{}\fontfamily{\familydefault}\selectfont
+\usepackage{textcomp}
+\DeclareUnicodeCharacter{03A9}{\ensuremath{\Omega}}
+\DeclareUnicodeCharacter{2192}{\ensuremath{\rightarrow}}
+\DeclareUnicodeCharacter{2191}{\ensuremath{\uparrow}}
+\DeclareUnicodeCharacter{2193}{\ensuremath{\downarrow}}
+\DeclareUnicodeCharacter{2212}{\ensuremath{-}}
+\DeclareUnicodeCharacter{00B2}{\textsuperscript{2}}
+\DeclareUnicodeCharacter{00B3}{\textsuperscript{3}}
+\DeclareUnicodeCharacter{00B5}{\textmu}
+\usepackage[spanish,es-tabla,es-noshorthands,es-nodecimaldot]{babel}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{longtable}
+\usepackage{xcolor}
+\usepackage{listings}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,fit,backgrounds,shapes.geometric,calc}
+\setlength{\marginparwidth}{2cm}
+\usepackage[colorinlistoftodos,textsize=footnotesize]{todonotes}
+\usepackage{enumitem}
+\usepackage{float}
+\usepackage{caption}
+\captionsetup{justification=raggedright,singlelinecheck=false}
+\emergencystretch=3em
+\hbadness=2000
+\usepackage{hyperref}
+\urlstyle{tt}
+\makeatletter\g@addto@macro{\UrlBreaks}{\do\/\do\_\do\.\do\-}\makeatother
+\hypersetup{colorlinks=true,linkcolor=blue!50!black,urlcolor=blue!60!black,citecolor=blue!50!black}
+
+\graphicspath{{../figuras/}{figuras/}}
+\setlength{\parskip}{0.4em}
+\setlength{\parindent}{0pt}
+\setlist{itemsep=0.1em,topsep=0.3em}
+\renewcommand{\arraystretch}{1.15}
+
+
+\newcommand{\asignatura}{Mecatrónica}
+\newcommand{\grado}{Grado en Ingeniería de Robótica Software · Universidad Rey Juan Carlos}
+\newcommand{\equipo}{Adrián Manzanares Romera \and Claudia Élez Mencía \and Mario Casero Sández \and Rebeca Castilla Puerta}
+\newcommand{\repo}{\url{https://github.com/MarioC05/Mecatronica}}
+\newcommand{\robot}{Eltronico}
+
+
+\lstset{
+  basicstyle=\ttfamily\small,
+  breaklines=true,
+  breakatwhitespace=false,
+  columns=fullflexible,
+  keepspaces=true,
+  frame=single,
+  rulecolor=\color{black!30},
+  backgroundcolor=\color{black!3},
+  showstringspaces=false,
+  upquote=true,
+  literate={á}{{\'a}}1 {é}{{\'e}}1 {í}{{\'i}}1 {ó}{{\'o}}1 {ú}{{\'u}}1
+           {Á}{{\'A}}1 {É}{{\'E}}1 {Í}{{\'I}}1 {Ó}{{\'O}}1 {Ú}{{\'U}}1
+           {ñ}{{\~n}}1 {Ñ}{{\~N}}1 {°}{{\textdegree}}1 {·}{{\textperiodcentered}}1
+           {→}{{$\rightarrow$}}1 {±}{{$\pm$}}1
+}
+\lstdefinestyle{bash}{language=bash}
+\newcommand{\cmd}[1]{\texttt{#1}}
+
+
+\newcommand{\figuraPendiente}[2][0.3\textheight]{%
+  \fbox{\parbox[c][#1][c]{0.9\linewidth}{\centering\sffamily [FIGURA: #2]}}}
+
+
+\newcommand{\portada}[2]{%
+  \begin{titlepage}
+    \centering
+    {\large \grado\par}
+    \vspace{0.5cm}
+    {\large Asignatura: \asignatura\par}
+    \vspace{2.5cm}
+    {\Huge\bfseries #1\par}
+    \vspace{0.6cm}
+    {\Large #2\par}
+    \vspace{1.2cm}
+    \includegraphics[width=0.55\linewidth]{eltronico-general.png}\par
+    \vspace{1.2cm}
+    {\large Grupo F\par}
+    \vspace{0.3cm}
+    \begin{tabular}{c}
+      Adrián Manzanares Romera \\ Claudia Élez Mencía \\ Mario Casero Sández \\ Rebeca Castilla Puerta
+    \end{tabular}\par
+    \vfill
+    {\large \today\par}
+    \vspace{0.3cm}
+    Repositorio: \repo\par
+  \end{titlepage}\setcounter{page}{2}}
+

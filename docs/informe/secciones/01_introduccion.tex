@@ -1,0 +1,17 @@
+\section{Introducción y objetivos}
+
+El presente informe técnico recoge el proceso de diseño, desarrollo, fabricación y evaluación de Eltronico, un robot bípedo desarrollado en el marco de la asignatura de Mecatrónica del Grado en Ingeniería de Robótica Software. El objetivo principal del proyecto es desarrollar un sistema robótico capaz de desplazarse, evadir obstáculos y superar un peldaño mediante el accionamiento de sus articulaciones.
+
+El diseño mecánico se ha desarrollado teniendo en cuenta las dimensiones reales de la escalera de los Laboratorios III, cuyo primer peldaño presenta una altura de 179 mm y una huella de 299 mm. El robot dispone de dos patas articuladas y un apoyo delantero retráctil, así como de un sistema sensorial para la percepción del entorno y la realimentación del control.
+
+Para el desarrollo del software se ha optado por ROS~2 Jazzy, siguiendo una arquitectura modular y utilizando nodos de ciclo de vida en los controladores correspondientes. Durante las distintas etapas del proyecto se han empleado PyBullet y Gazebo Harmonic como entornos de simulación para estudiar la viabilidad de los movimientos, desarrollar estrategias de control y evaluar el comportamiento del robot antes de su implementación física.
+
+Finalmente, se han realizado pruebas tanto en simulación como en el robot real, identificando las limitaciones mecánicas y de control del sistema, así como posibles mejoras para futuras iteraciones del diseño.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[height=4.8cm]{robot_nov.jpeg}\hspace{1cm}
+  \includegraphics[height=4.8cm,trim=250 0 250 0,clip]{eltronico-general.png}
+  \caption{\robot{}: montaje real a 19/11/2026 y modelo CAD vigente (\texttt{cad/ensamble/eltronico\_patas.FCStd})}
+\end{figure}
+

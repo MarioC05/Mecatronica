@@ -1,0 +1,47 @@
+\section{Pruebas y resultados}
+
+\subsection*{Pruebas en simulación}
+\begin{table}[H]
+\centering\footnotesize
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{3.2cm} >{\raggedright\arraybackslash}p{3.4cm} X@{}}
+\toprule
+\rowcolor{CabeceraInforme} \cabecerainforme{Prueba} & \cabecerainforme{Esperado} & \cabecerainforme{Obtenido} \\
+\midrule
+\rowcolor{white} Marcha lenta en PyBullet & Avanzar sin caída & 21,08 mm en 18 s; inclinación pico 3,74°; par RMS del 16--21 \% del de bloqueo. \\
+\rowcolor{FilaInforme} Aproximación al peldaño en PyBullet & Bola delantera sobre la huella & 144,97 mm en 25,64 s; contacto con la huella. \\
+\rowcolor{white} Plegado del MG90S en PyBullet & 89° a 0° & Con 0,176 N·m se queda en 54,6°; con 0,203 N·m llega en 8 s. \\
+\rowcolor{FilaInforme} Modo rueda en PyBullet & Avanzar arrastrando & Atrás 9,7 cm/s; adelante 4,4 cm/s; giro de 13--18°/s. \\
+\rowcolor{white} Rumbo con IMU simulada & Avance recto & 2,5 cm de desvío en 70 cm. \\
+\rowcolor{FilaInforme} Gemelo cinemático, modos LIFECYCLE & Completar sin salir del cubo & Máximo de 234,6 × 249,0 × 243,8 mm durante la marcha; la subida grabada llega a 316--320 mm en X. \\
+\rowcolor{white} Gazebo, controlador C++ & WALK y evasión & Ambos comportamientos grabados en vídeo. \\
+\rowcolor{FilaInforme} CLIMB con patas extendidas & Superar el peldaño & Pérdida de estabilidad y caída debido a la distribución del peso. \\
+\rowcolor{white} CLIMB con patas contraídas & Superar el peldaño & Estrategia viable en simulación, sin completar su implementación. \\
+\rowcolor{FilaInforme} \texttt{eltronico\_sim} (Gazebo) & Andar, esquivar el tubo, subir & 35 tests unitarios superados. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection*{Pruebas en el robot real}
+\begin{table}[H]
+\centering\footnotesize
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{0.29\linewidth} X@{}}
+\toprule
+\rowcolor{CabeceraInforme} \cabecerainforme{Prueba} & \cabecerainforme{Obtenido} \\
+\midrule
+\rowcolor{white} Consumo con 5 motores & Aproximadamente 1 A con fuente a 7,4 V. \\
+\rowcolor{FilaInforme} Subida, intento 1 (13/12) & Para en APPROACH\_STEP 2/2: «PCA1: sin avance». \\
+\rowcolor{white} Subida, intento 2 (13/12) & Pico de feedback en PCA2 (34° a 327° a 58°). \\
+\rowcolor{FilaInforme} Plegado, modo 7 (13/12) & Completa APPROACH, RETRACT y 5 ciclos de ADVANCE; para en LIFT\_LEGS 1/12: «PCA0 sin avance». \\
+\rowcolor{white} Diagnóstico PCA0 (13--16/12) & Gira igual con +0,60 y −0,60. Fallo de servo o cable. \\
+\rowcolor{FilaInforme} Repetición de subida grabada (16/12) & Para en waypoint 12/95 con PCA0: neutro desplazado (1745 µs reales frente a 1720 µs guardados). \\
+\rowcolor{white} ANDAR (18/12) & IMU funcionando; se pierde el cero en marcha; rumbo +10,9°. \\
+\rowcolor{FilaInforme} Evasión (18/12) & Toca el tubo; corte de 24 s del feedback de PCA2; la Pi registra bajadas de tensión. \\
+\rowcolor{white} Evasión (19/12) & Maniobra de evasión en posición horizontal y aproximación a un lado del obstáculo registrada en vídeo. \\
+\rowcolor{FilaInforme} Arranque y parada IR & Probado con servidor simulado y TUI real. \\
+\rowcolor{white} Subida teleoperada & Prueba de subida realizada mediante teleoperación. \\
+\rowcolor{FilaInforme} Subida en menos de 1 minuto & Sin medición temporal registrada. \\
+\bottomrule
+\end{tabularx}
+\caption{Pruebas realizadas. Fuentes: \texttt{docs/calculos/motores.pdf}, \texttt{docs/pruebas/} y registros del equipo}
+\end{table}
+

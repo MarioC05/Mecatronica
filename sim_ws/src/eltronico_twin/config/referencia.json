@@ -1,0 +1,9 @@
+{
+  "patas": {
+    "0": {"articulacion": "hip_left", "signo": 1, "referencia_deg": 0},
+    "1": {"articulacion": "hip_right", "signo": 1, "referencia_deg": 0},
+    "2": {"articulacion": "knee_left", "signo": 1, "referencia_deg": 0},
+    "3": {"articulacion": "knee_right", "signo": 1, "referencia_deg": 0}
+  },
+  "pca4": {"servo_extendido_deg": 0, "servo_retraido_deg": 180}
+}

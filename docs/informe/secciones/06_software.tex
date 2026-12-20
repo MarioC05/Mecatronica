@@ -1,0 +1,103 @@
+\section{Software y control en ROS~2}
+
+\subsection{Arquitectura}
+El software se desarrolla sobre ROS~2 Jazzy y se organiza en tres workspaces:
+\begin{table}[H]
+\centering\small
+\begin{tabularx}{\linewidth}{@{}l >{\raggedright\arraybackslash}X@{}}
+\toprule
+\rowcolor{CabeceraInforme} \cabecerainforme{Workspace} & \cabecerainforme{Función} \\
+\midrule
+\rowcolor{white} \texttt{real\_ws} & Control del robot físico, ejecutado en la Raspberry Pi mediante Docker. \\
+\rowcolor{FilaInforme} \texttt{sim\_ws} & Simulación y gemelo digital en Gazebo Harmonic. \\
+\rowcolor{white} \texttt{sim\_pie\_ws} & Controlador C++ para el robot en posición erguida. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+La utilización de Python permitió reutilizar las clases de acceso al hardware y la interfaz de usuario desarrolladas inicialmente. Para el controlador en posición erguida se empleó C++, siguiendo la arquitectura de nodos lifecycle de ROS~2.
+
+\begin{figure}[H]
+\centering
+\textbf{Software en ROS~2}\\[2mm]
+\resizebox{\linewidth}{!}{%
+\begin{tikzpicture}[
+    nodo/.style={draw=blue!50!black,fill=blue!8,rounded corners,thick,minimum width=24mm,minimum height=10mm,font=\small,align=center},
+    hw/.style={draw=gray,fill=gray!10,rounded corners,minimum width=17mm,minimum height=8mm,font=\footnotesize,align=center},
+    flecha/.style={-{Stealth[length=4.5pt,width=3.2pt]},thick,draw=blue!50!black,shorten >=0.5pt},
+    doble/.style={{Stealth[length=4.5pt,width=3.2pt]}-{Stealth[length=4.5pt,width=3.2pt]},thick,draw=blue!50!black,shorten >=0.5pt,shorten <=0.5pt},
+    lbl/.style={font=\scriptsize\ttfamily,inner sep=1pt,fill=white}]
+  \node[hw]   (rx)  at (-4.0,2.8) {Receptor IR\\[-2pt] {\scriptsize BCM18}};
+  \node[nodo] (ir)  at (-1.0,2.8) {\texttt{mando\_ir}};
+  \node[nodo] (pm)  at (3.3,2.8)  {\texttt{puente\_mando}\\[-2pt] {\scriptsize wifi :8765}};
+  \node[hw]   (tab) at (6.4,2.8)  {Tablet\\[-2pt] {\scriptsize apps mando y panel}};
+  \node[nodo] (pt)  at (9.6,2.8) {\texttt{puente\_telemetria}\\[-2pt] {\scriptsize wifi :8766}};
+  \node[nodo] (ex)  at (-2.4,0)   {\texttt{examen}\\[-2pt] {\scriptsize latidos · IR · log}};
+  \node[nodo,minimum width=46mm,minimum height=17mm] (srv) at (4.3,0)
+    {\texttt{servidor}\\[-1pt]
+     {\scriptsize cero articular y retorno}\\[-3pt]
+     {\scriptsize subida (\texttt{climb\_n}) · andar/esquivar}};
+  \node[nodo,dashed] (tui) at (9.6,0) {\texttt{tui}\\[-2pt] {\scriptsize calibrar · grabar · pruebas}};
+  \node[hw] (pca)  at (0.6,-2.8) {PCA9685\\[-2pt] {\scriptsize 4 servos + retráctil}};
+  \node[hw] (hall) at (3.2,-2.8) {Encoders\\[-2pt] {\scriptsize Hall ×4}};
+  \node[hw] (imu)  at (5.4,-2.8) {IMU\\[-2pt] {\scriptsize MPU6050}};
+  \node[hw] (us)   at (7.5,-2.8) {Ultra-\\[-2pt]sonido};
+  \node[hw] (led)  at (9.6,-2.8) {NeoPixel\\[-2pt] {\scriptsize ×12}};
+  \node[nodo,fill=white,dashed] (tw) at (-3.3,-2.8) {\texttt{eltronico\_twin}\\[-2pt] {\scriptsize gemelo · PyBullet}};
+  \draw[flecha] (rx) -- (ir);
+  \draw[flecha] (pm) -- node[lbl,above]{/ir/simular} (ir);
+  \draw[doble]  (tab) -- (pm);
+  \draw[doble]  (tab) -- (pt);
+  \draw[flecha] (ir.south) -- ++(0,-0.55) -| ([xshift=-15mm]srv.north);
+  \node[lbl,above] at (0.9,1.78) {/ir/evento};
+  \draw[doble]  (ex) -- node[lbl,above]{/robot/set} node[lbl,below]{/robot/state} (srv);
+  \draw[doble]  (pt.south) -- ++(0,-0.7) -| ([xshift=17mm]srv.north);
+  \node[lbl,above] at (7.85,1.62) {/robot/set · state};
+  \draw[doble]  (tui) -- (srv);
+  \draw[flecha] ([xshift=-17mm]srv.south) -- node[lbl,midway,above left=1pt]{I²C} (pca.north);
+  \draw[flecha] (hall.north) -- ([xshift=-6mm]srv.south);
+  \draw[flecha] (imu.north) -- ([xshift=3mm]srv.south);
+  \draw[flecha] (us.north) -- ([xshift=12mm]srv.south);
+  \draw[flecha] ([xshift=20mm]srv.south) -- (led.north);
+  \draw[flecha,dashed] (srv.south west) to[out=195,in=65] node[lbl,above]{bags} (tw.north east);
+\end{tikzpicture}}
+\caption{Software en ROS~2: nodos, topics y hardware del robot real}
+\label{fig:arquitectura}
+\end{figure}
+
+\subsection{Sistema principal y TUI}
+El nodo \path{/eltronico_devices} centraliza el acceso al hardware. Envía velocidades normalizadas (−1 a 1) a PCA0--3, posiciones angulares al MG90S y adquiere la realimentación Hall a aproximadamente 910 Hz. El estado del robot se publica en \path{/robot/state} a 20 Hz mediante mensajes JSON.
+
+La interfaz TUI, desarrollada en Python con curses, se comunica con el servidor mediante topics. Envía un \emph{heartbeat} a 10 Hz; si se pierde la conexión durante más de 0,5 s, el servidor detiene los motores y desactiva el microservo.
+
+Como los Parallax son de rotación continua, la posición articular se reconstruye contabilizando las vueltas del motor y aplicando la relación de transmisión 3:1. La postura de referencia se almacena en \texttt{servos.ini} mediante la función de calibración CERO.
+
+\subsection{Desarrollo en simulación}
+Las primeras simulaciones se realizaron entre octubre y noviembre en PyBullet, utilizando un modelo URDF obtenido del CAD. Se estudiaron la aproximación al peldaño, la retracción del apoyo delantero y distintas secuencias de subida.
+
+Posteriormente se migró a Gazebo Harmonic con \texttt{gz\_ros2\_control}, desarrollando distintas versiones de los controladores y realizando sucesivas pruebas de movimiento antes de consolidar la implementación.
+\begin{itemize}
+  \item \texttt{sim\_pie\_ws}: controlador C++ para el robot en posición erguida.
+  \item \texttt{eltronico\_sim}: simulación de la locomoción en posición horizontal y evasión de obstáculos.
+  \item \texttt{eltronico\_twin}: gemelo cinemático que ejecuta el código del servidor real sobre motores simulados.
+  \item \texttt{eltronico\_gemelo}: representación en Gazebo de la postura del robot físico.
+\end{itemize}
+
+\subsection{Controladores de movimiento}
+\paragraph{Controlador C++} Implementado mediante nodos lifecycle, contempla los modos IDLE, WALK, TURN\_LEFT, TURN\_RIGHT y CLIMB para el robot en posición erguida.
+
+\paragraph{Locomoción en posición horizontal} Implementada en \texttt{rueda.py}, mantiene las caderas fijas y genera el desplazamiento mediante la rotación de las rodillas. El rumbo se corrige mediante la IMU y un controlador PI con $k_p=2$ y $k_i=0{,}4$.
+
+\paragraph{Evasión de obstáculos} El robot detecta el obstáculo mediante el sensor de ultrasonidos, retrocede, gira, se desplaza lateralmente y recupera su orientación hacia el escalón para continuar la aproximación. Se utilizan umbrales de detección y llegada de 16 cm y 8 cm, respectivamente.
+
+\paragraph{Seguimiento de trayectorias} El controlador \texttt{walk\_cycle.py} dispone de los modos walk, paired, retract, extend, climb, stair y climb\_n.
+
+Las trayectorias articulares se almacenan en ficheros JSON. \texttt{walk\_cycle.json} procede del ControlCore C++, mientras que \texttt{subida\_escalon.json} contiene una secuencia grabada directamente en el robot.
+
+El seguimiento se realiza mediante waypoints de 5°, tolerancia de 2,5° y mando normalizado entre 0,12 y 0,40. Se incluye un mecanismo de antioscilación y detección de movimientos en sentido contrario.
+
+En caso de fallo, el servidor detiene el movimiento, registra la incidencia, activa el indicador NeoPixel en rojo y realiza hasta tres reintentos desde el mismo waypoint.
+
+\subsection{Interfaz de arranque y parada}
+El nodo \texttt{eltronico\_ir} lee los eventos del receptor IR mediante evdev y publica los comandos en \path{/ir/evento}. El arranque requiere pulsar 0 y posteriormente PLAY/PAUSE. Durante la marcha, PLAY/PAUSE permite detener el robot.
+

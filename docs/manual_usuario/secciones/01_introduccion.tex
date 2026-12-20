@@ -1,0 +1,27 @@
+\section{Introducción}
+
+\robot{} es un robot bípedo con un apoyo delantero retráctil. Puede andar, arrastrarse en modo «rueda», detectar y esquivar obstáculos y ejecutar una subida de escalón de hasta 18 cm de altura. Se maneja de tres formas:
+\begin{itemize}
+  \item \textbf{TUI}: interfaz de terminal desde un PC conectado por red a la Raspberry Pi.
+  \item \textbf{Mando IR}: botón físico para arrancar y parar sin teclado.
+  \item \textbf{Simulación}: el mismo robot en Gazebo, en un PC, sin necesidad hardware.
+\end{itemize}
+
+Este manual explica cómo encenderlo, usarlo y apagarlo. Para reparaciones y calibraciones avanzadas, consulta el \emph{Manual de mantenimiento}.
+
+\begin{table}[H]
+\centering\small
+\begin{tabular}{@{}ll@{}}
+\toprule
+Término & Significado \\
+\midrule
+PCA0–PCA3 & Motores de cadera derecha, cadera izquierda, rodilla derecha y rodilla izquierda \\
+PCA4 & Servo del apoyo delantero (retráctil) \\
+Cero & Postura de referencia guardada (patas extendidas) desde la que se miden los ángulos \\
+Neutro & Pulso PWM con el que un motor queda quieto \\
+\bottomrule
+\end{tabular}
+\caption{Términos usados en este manual.}
+\end{table}
+
+

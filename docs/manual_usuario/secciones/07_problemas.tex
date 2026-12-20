@@ -1,0 +1,28 @@
+\section{Solución de problemas}
+\label{sec:problemas}
+
+\renewcommand{\arraystretch}{1.15}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{3.4cm} >{\raggedright\arraybackslash}p{4.8cm} >{\raggedright\arraybackslash}p{6.3cm}@{}}
+\toprule
+Problema & Causa probable & Solución \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+La TUI no muestra datos o pone «Sin conexión ROS» & Servidor parado o dominio ROS distinto & Arranca el servidor. Usa el mismo \texttt{ROS\_DOMAIN\_ID=67} en todas las terminales \\
+Un motor gira solo en reposo & Neutro desplazado & Pestaña SERVOS: \textbf{J/L} sin pulsar A hasta que pare, y \textbf{S} para guardar. O arranca el servidor con \texttt{-{}-auto-neutral} \\
+Parada con «PCAx: sin avance» & Par insuficiente, engranaje atascado o servo dañado & Comprueba con la mano que la articulación gira libre. Baja la velocidad con \textbf{−}. Pulsa \textbf{C} para continuar \\
+El motor gira igual con mando positivo y negativo (PCA0) & Servo o cable de PCA0 dañado & Cambia el servo de PCA0 (Manual de mantenimiento) \\
+Parada por «feedback no fiable» o ángulos que saltan (PCA2) & Cable de feedback suelto o bajada de tensión & Revisa el conector del feedback y su masa. Revisa la batería y el regulador \\
+«Cero perdido» o ángulos que no coinciden con la postura & El motor dio vueltas sin feedback & Pestaña CERO: \textbf{R} recupera el cero. Si no coincide, toma uno nuevo (\textbf{G}) \\
+NeoPixel rojo parpadeando & Fallo en un movimiento; el robot espera un reintento & Espera el reintento automático (2 s, máximo 3) o pulsa \textbf{C}. \textbf{Espacio} cancela \\
+IMU «SIN DATOS» & Cable I²C suelto o dirección distinta & Revisa SDA/SCL. Prueba \texttt{-{}-imu-address 0x68} o \texttt{0x69} \\
+La distancia no cambia & Ultrasonidos no conectado o servidor sin \texttt{-{}-distance-backend gpio} & Arranca el servidor con esa opción. Revisa TRIG/ECHO \\
+El mando no hace nada & Pestaña IR inactiva, \texttt{logger\_ir} sin arrancar o receptor sin el overlay & Pulsa \textbf{I} en la pestaña IR. Arranca \texttt{ros2 run eltronico\_ir logger\_ir}. Comprueba \texttt{dtoverlay=gpio-ir,gpio\_pin=18} en la Pi \\
+0 + PLAY no arranca & Sin cero activo o sin feedback & Recupera el cero (\textbf{Z}, \textbf{R}) y comprueba los cuatro feedback \\
+La Pi se reinicia o avisa de subtensión & Batería baja o regulador de 5 V insuficiente & Carga la batería. Comprueba \texttt{vcgencmd get\_throttled} (debe ser \texttt{0x0}) \\
+El microservo no se mueve & Sin heartbeat de la TUI (se desactiva a los 0,5 s) & Deja la TUI abierta mientras uses la pestaña MICROSERVO \\
+Salta un diente en la rodilla & Distancia entre centros mayor que la nominal & Sustituye el piñón y la rueda por las versiones corregidas (Manual de mantenimiento) \\
+Gazebo no abre ventana & Ejecución remota o sin GPU & Usa \texttt{headless:=true} o ejecútalo en local \\
+\end{longtable}
+

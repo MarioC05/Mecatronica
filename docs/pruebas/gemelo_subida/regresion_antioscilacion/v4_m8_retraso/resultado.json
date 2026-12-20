@@ -1,0 +1,54 @@
+{
+ "modo": "lift_clean_knee_rev",
+ "velocidad": 0.3,
+ "picos_encoder": false,
+ "fallo_pca0": false,
+ "completado": true,
+ "mensaje_final": "Plegar patas limpio, rodillas al otro lado completado.",
+ "duracion_s": 41.52,
+ "fases": [
+  [
+   "RETRACT_FRONT",
+   0.02
+  ],
+  [
+   "LIFT_CLEAN",
+   8.98
+  ]
+ ],
+ "pulsado_N": false,
+ "inversiones": {
+  "LIFT_CLEAN/PCA0": 1,
+  "LIFT_CLEAN/PCA1": 1
+ },
+ "inversiones_por_waypoint_lift": 0.03,
+ "asimetria_max_deg": {
+  "LIFT_CLEAN": 4.18
+ },
+ "mando_max": {
+  "RETRACT_FRONT": 0.0,
+  "LIFT_CLEAN": 0.25,
+  "None": 0.0
+ },
+ "error_seguimiento_max_deg": 0.94,
+ "error_seguimiento_final_deg": 0.06,
+ "postura_final_deg": {
+  "hip_left": -91.2,
+  "hip_right": -90.4,
+  "knee_left": -181.2,
+  "knee_right": -180.0,
+  "front_pitch": 89.8
+ },
+ "cubo": {
+  "posturas": 693,
+  "tam_max_mm": [
+   240.707,
+   249.0,
+   243.818
+  ],
+  "posturas_fuera": 0,
+  "cabe_siempre": true,
+  "peor_postura": 0
+ },
+ "limpia": true
+}

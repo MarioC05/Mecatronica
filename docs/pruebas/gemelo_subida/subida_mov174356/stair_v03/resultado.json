@@ -1,0 +1,46 @@
+{
+ "modo": "stair",
+ "velocidad": 0.3,
+ "picos_encoder": false,
+ "fallo_pca0": false,
+ "completado": true,
+ "mensaje_final": "Subida de escalón (mov 174356) completado.",
+ "duracion_s": 46.06,
+ "fases": [
+  [
+   "STAIR",
+   0.02
+  ]
+ ],
+ "pulsado_N": false,
+ "inversiones": {
+  "STAIR/PCA2": 1
+ },
+ "inversiones_por_waypoint_lift": 0.0,
+ "asimetria_max_deg": {},
+ "mando_max": {
+  "STAIR": 0.25,
+  "None": 0.0
+ },
+ "error_seguimiento_max_deg": 0.67,
+ "error_seguimiento_final_deg": 0.0,
+ "postura_final_deg": {
+  "hip_left": -236.6,
+  "hip_right": -238.5,
+  "knee_left": 134.5,
+  "knee_right": 147.0,
+  "front_pitch": 0.0
+ },
+ "cubo": {
+  "posturas": 769,
+  "tam_max_mm": [
+   316.351,
+   249.0,
+   316.476
+  ],
+  "posturas_fuera": 692,
+  "cabe_siempre": false,
+  "peor_postura": 537
+ },
+ "limpia": false
+}

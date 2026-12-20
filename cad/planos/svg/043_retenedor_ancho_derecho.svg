@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 297 210"><rect width="297" height="210" fill="white"/><g font-family="DejaVu Sans, sans-serif"><rect x="7" y="7" width="283" height="196" fill="none" stroke="#263b48" stroke-width="0.35"/><text x="12" y="15" font-size="3.3" text-anchor="start" font-weight="bold" fill="#182a36" stroke="none">ELTRONICO / DESPIECE Y REPUESTOS</text><text x="285" y="15" font-size="3.8" text-anchor="end" font-weight="bold" fill="#182a36" stroke="none">ELT-043</text><text x="12" y="22" font-size="3.7" text-anchor="start" font-weight="bold" fill="#182a36" stroke="none">retenedor ancho derecho</text><path d="M7,26 L290,26" fill="none" stroke="#263b48" stroke-width="0.18"/><text x="12" y="31" font-size="2.5" text-anchor="start" font-weight="normal" fill="#182a36" stroke="none">Variante: montaje real por confirmar</text><text x="86" y="37" font-size="2.5" text-anchor="middle" font-weight="normal" fill="#182a36" stroke="none">PLANTA</text><text x="86" y="106" font-size="2.5" text-anchor="middle" font-weight="normal" fill="#182a36" stroke="none">ALZADO</text><text x="225" y="37" font-size="2.5" text-anchor="middle" font-weight="normal" fill="#182a36" stroke="none">PERFIL</text><text x="225" y="106" font-size="2.5" text-anchor="middle" font-weight="normal" fill="#182a36" stroke="none">ISOMETRICA</text><path d="M7,164 L290,164" fill="none" stroke="#263b48" stroke-width="0.18"/><text x="12" y="170" font-size="2.3" text-anchor="start" font-weight="normal" fill="#182a36" stroke="none">Unidades: mm  |  Cotas nominales del CAD, sin tolerancias asignadas  |  Proyeccion: tercer diedro</text><text x="12" y="175" font-size="2.3" text-anchor="start" font-weight="normal" fill="#182a36" stroke="none">Envolvente local: 18 x 17.37 x 4.25 mm. Los diametros marcados corresponden a aristas visibles.</text><text x="12" y="180" font-size="2.4" text-anchor="start" font-weight="normal" fill="#182a36" stroke="none">Material: Por confirmar  |  Escala: 2:1  |  A4 horizontal  |  19/12/2026</text><text x="12" y="185" font-size="2.0" text-anchor="start" font-weight="normal" fill="#182a36" stroke="none">Fuente: actualizado_reunion/impresion/retenedores_ajustados/retenedor_ancho_derecho.FCStd :: Body</text><text x="12" y="195" font-size="1.85" text-anchor="start" font-weight="normal" fill="#182a36" stroke="none">STL: retenedores_ajustados/retenedor_ancho_derecho.stl</text><text x="12" y="200" font-size="2.1" text-anchor="start" font-weight="normal" fill="#182a36" stroke="none">Geometria y acotacion editables en FreeCAD / TechDraw. No deducir roscas ni ajustes de los modelos comerciales.</text></g><g transform="translate(86,64)"><g   fill="none"
+   stroke="rgb(0, 0, 0)"
+   stroke-linecap="butt"
+   stroke-linejoin="miter"
+   stroke-width="0.22"
+   transform="scale(1, -1)"
+  >
+<path d="M-6.6 17.3732 A18 18 0 0 1 -4.40873e-15 -17.3732" /><path id= "2" d=" M -6.6 0.626829 L -6.6 17.3732 " />
+<path d="M0 -17.3732 A18 18 0 0 1 6.6 17.3732" /><path d="M-6.6 0.626829 A6.6 6.6 0 0 1 -1.61653e-15 -5.97317" /><path id= "5" d=" M 6.6 0.626829 L 6.6 17.3732 " />
+<path d="M0 -5.97317 A6.6 6.6 0 0 1 6.6 0.626829" /><circle cx ="-10" cy ="0.626829" r ="2.4" /><circle cx ="10" cy ="0.626829" r ="2.4" /></g>
+</g><g transform="translate(86,133)"><g   fill="none"
+   stroke="rgb(0, 0, 0)"
+   stroke-linecap="butt"
+   stroke-linejoin="miter"
+   stroke-width="0.22"
+   transform="scale(1, -1)"
+  >
+<path d="M-6.6, -4.25 L-8.00409, -4.25  L-9.34985, -4.25  L-10.6275, -4.25  L-11.8277, -4.25  L-12.9418, -4.25  L-13.9615, -4.25  L-14.8795, -4.25  L-15.6891, -4.25  L-16.3844, -4.25  L-16.9603, -4.25  L-17.4127, -4.25  L-17.7382, -4.25  L-17.9344, -4.25  L-18, -4.25 " /><path d="M18, -4.25 L17.9344, -4.25  L17.7382, -4.25  L17.4127, -4.25  L16.9603, -4.25  L16.3844, -4.25  L15.6891, -4.25  L14.8795, -4.25  L13.9615, -4.25  L12.9418, -4.25  L11.8277, -4.25  L10.6275, -4.25  L9.34985, -4.25  L8.00409, -4.25  L6.6, -4.25 " /><path d="M-6.6, -4.25 L-6.5585, -4.25  L-6.43452, -4.25  L-6.22963, -4.25  L-5.94639, -4.25  L-5.58838, -4.25  L-5.16009, -4.25  L-4.6669, -4.25  L-4.11503, -4.25  L-3.51141, -4.25  L-2.86363, -4.25  L-2.17984, -4.25  L-1.46864, -4.25  L-0.738966, -4.25  L-1.77636e-15, -4.25 " /><path d="M0, -4.25 L0.738966, -4.25  L1.46864, -4.25  L2.17984, -4.25  L2.86363, -4.25  L3.51141, -4.25  L4.11503, -4.25  L4.6669, -4.25  L5.16009, -4.25  L5.58838, -4.25  L5.94639, -4.25  L6.22963, -4.25  L6.43452, -4.25  L6.5585, -4.25  L6.6, -4.25 " /><path id= "5" d=" M -6.6 -4.25 L -6.6 4.25 " />
+<path d="M-6.6, 4.25 L-8.00409, 4.25  L-9.34985, 4.25  L-10.6275, 4.25  L-11.8277, 4.25  L-12.9418, 4.25  L-13.9615, 4.25  L-14.8795, 4.25  L-15.6891, 4.25  L-16.3844, 4.25  L-16.9603, 4.25  L-17.4127, 4.25  L-17.7382, 4.25  L-17.9344, 4.25  L-18, 4.25 " /><path d="M18, 4.25 L17.9344, 4.25  L17.7382, 4.25  L17.4127, 4.25  L16.9603, 4.25  L16.3844, 4.25  L15.6891, 4.25  L14.8795, 4.25  L13.9615, 4.25  L12.9418, 4.25  L11.8277, 4.25  L10.6275, 4.25  L9.34985, 4.25  L8.00409, 4.25  L6.6, 4.25 " /><path d="M-6.6, 4.25 L-6.5585, 4.25  L-6.43452, 4.25  L-6.22963, 4.25  L-5.94639, 4.25  L-5.58838, 4.25  L-5.16009, 4.25  L-4.6669, 4.25  L-4.11503, 4.25  L-3.51141, 4.25  L-2.86363, 4.25  L-2.17984, 4.25  L-1.46864, 4.25  L-0.738966, 4.25  L-1.77636e-15, 4.25 " /><path d="M0, 4.25 L0.738966, 4.25  L1.46864, 4.25  L2.17984, 4.25  L2.86363, 4.25  L3.51141, 4.25  L4.11503, 4.25  L4.6669, 4.25  L5.16009, 4.25  L5.58838, 4.25  L5.94639, 4.25  L6.22963, 4.25  L6.43452, 4.25  L6.5585, 4.25  L6.6, 4.25 " /><path id= "10" d=" M 6.6 -4.25 L 6.6 4.25 " />
+<path id= "11" d=" M -18 -4.25 L -18 4.25 " />
+<path id= "12" d=" M 18 -4.25 L 18 4.25 " />
+</g>
+</g><g transform="translate(225,64)"><g   fill="none"
+   stroke="rgb(0, 0, 0)"
+   stroke-linecap="butt"
+   stroke-linejoin="miter"
+   stroke-width="0.22"
+   transform="scale(1, -1)"
+  >
+<path d="M17.3732, -4.25 Q17.1981, -4.25 17.023, -4.25  Q16.5045, -4.25 15.986, -4.25  Q15.1442, -4.25 14.3025, -4.25  Q13.1703, -4.25 12.0381, -4.25  Q10.6595, -4.25 9.28091, -4.25  Q7.70953, -4.25 6.13816, -4.25  Q4.43517, -4.25 2.73218, -4.25  Q-0.806455, -4.25 -4.33429, -4.25  Q-6.02705, -4.25 -7.71981, -4.25  Q-9.27456, -4.25 -10.8293, -4.25  Q-12.1856, -4.25 -13.5418, -4.25  Q-14.6468, -4.25 -15.7518, -4.25  Q-16.5625, -4.25 -17.3732, -4.25 " /><path d="M17.3732, 4.25 Q17.1981, 4.25 17.023, 4.25  Q16.5045, 4.25 15.986, 4.25  Q15.1442, 4.25 14.3025, 4.25  Q13.1703, 4.25 12.0381, 4.25  Q10.6595, 4.25 9.28091, 4.25  Q7.70953, 4.25 6.13816, 4.25  Q4.43517, 4.25 2.73218, 4.25  Q-0.806455, 4.25 -4.33429, 4.25  Q-6.02705, 4.25 -7.71981, 4.25  Q-9.27456, 4.25 -10.8293, 4.25  Q-12.1856, 4.25 -13.5418, 4.25  Q-14.6468, 4.25 -15.7518, 4.25  Q-16.5625, 4.25 -17.3732, 4.25 " /><path id= "3" d=" M -17.3732 -4.25 L -17.3732 4.25 " />
+<path id= "4" d=" M 17.3732 -4.25 L 17.3732 4.25 " />
+</g>
+</g><g transform="translate(225,133)"><g   fill="none"
+   stroke="rgb(0, 0, 0)"
+   stroke-linecap="butt"
+   stroke-linejoin="miter"
+   stroke-width="0.22"
+   transform="scale(1, -1)"
+  >
+<path d="M-16.5084 0.672117 A18 10.3923 180 0 1 -18 -3.47011" />
+<path d="M-18 -3.47011 A18 10.3923 180 0 1 12.7279 -10.8186" />
+<path id= "3" d=" M -4.6669 -6.16455 L -16.5084 0.672117 " />
+<path d="M12.7279 -10.8186 A18 10.3923 180 0 1 18 -3.47011" />
+<path d="M18 -3.47011 A18 10.3923 180 0 1 -7.17455 6.06099" />
+<path d="M-4.6669 -6.16455 A6.6 3.81051 180 0 1 4.6669 -6.16455" />
+<path id= "7" d=" M 4.6669 -0.775672 L -7.17455 6.06099 " />
+<path d="M4.6669 -6.16455 A6.6 3.81051 180 0 1 6.6 -3.47011" />
+<path d="M6.6 -3.47011 A6.6 3.81051 180 0 1 4.6669 -0.775672" />
+<path d="M-5.37401 -8.53239 A2.4 1.38564 180 0 1 -4.67107 -7.55259" />
+<path d="M-4.67107 -7.55259 A2.4 1.38564 180 0 1 -9.47107 -7.55259" />
+<path d="M-9.47107 -7.55259 A2.4 1.38564 180 0 1 -5.37401 -8.53239" />
+<path d="M8.76812 -0.367423 A2.4 1.38564 180 0 1 9.47107 0.612372" />
+<path d="M9.47107 0.612372 A2.4 1.38564 180 0 1 4.67107 0.612372" />
+<path d="M4.67107 0.612372 A2.4 1.38564 180 0 1 8.76812 -0.367423" />
+<path id= "16" d=" M -4.6669 -6.16455 L -4.6669 0.775672 " />
+<path id= "17" d=" M -4.6669 0.775672 L -16.5084 7.61234 " />
+<path id= "18" d=" M -16.5084 0.672117 L -16.5084 7.61234 " />
+<path d="M-16.5084 7.61234 A18 10.3923 180 0 1 -18 3.47011" />
+<path d="M18 3.47011 A18 10.3923 180 0 1 -7.17455 13.0012" />
+<path d="M-4.6669 0.775672 A6.6 3.81051 180 0 1 3.12584 0.114064" />
+<path id= "22" d=" M -7.17455 6.06099 L -7.17455 13.0012 " />
+<path id= "23" d=" M -18 -3.47011 L -18 3.47011 " />
+<path id= "24" d=" M 18 -3.47011 L 18 3.47011 " />
+</g>
+</g><path d="M68.0,81.37317144217172 L68.0,90.87317144217172" fill="none" stroke="#263b48" stroke-width="0.18"/><path d="M104.0,81.37317144217172 L104.0,90.87317144217172" fill="none" stroke="#263b48" stroke-width="0.18"/><path d="M68.0,89.37317144217172 L104.0,89.37317144217172" fill="none" stroke="#263b48" stroke-width="0.18"/><path d="M68.0,89.37317144217172 l2,-0.65 l0,1.3 Z" fill="#263b48"/><path d="M104.0,89.37317144217172 l-2,-0.65 l0,1.3 Z" fill="#263b48"/><rect x="79.0" y="85.87317144217172" width="14" height="3.6" fill="white"/><text x="86.0" y="88.67317144217172" font-size="2.7" text-anchor="middle" font-weight="normal" fill="#182a36" stroke="none">18</text><path d="M68.0,46.626828557828276 L58.5,46.626828557828276" fill="none" stroke="#263b48" stroke-width="0.18"/><path d="M68.0,81.37317144217172 L58.5,81.37317144217172" fill="none" stroke="#263b48" stroke-width="0.18"/><path d="M60.0,46.626828557828276 L60.0,81.37317144217172" fill="none" stroke="#263b48" stroke-width="0.18"/><path d="M60.0,46.626828557828276 l-0.65,2 l1.3,0 Z" fill="#263b48"/><path d="M60.0,81.37317144217172 l-0.65,-2 l1.3,0 Z" fill="#263b48"/><g transform="translate(59.0,64.0) rotate(-90)"><rect x="-7" y="-3" width="14" height="4" fill="white"/><text x="0" y="0" font-size="2.7" text-anchor="middle" font-weight="normal" fill="#182a36" stroke="none">17.37</text></g><path d="M68.0,128.75 L58.5,128.75" fill="none" stroke="#263b48" stroke-width="0.18"/><path d="M68.0,137.25 L58.5,137.25" fill="none" stroke="#263b48" stroke-width="0.18"/><path d="M60.0,128.75 L60.0,137.25" fill="none" stroke="#263b48" stroke-width="0.18"/><path d="M60.0,128.75 l-0.65,2 l1.3,0 Z" fill="#263b48"/><path d="M60.0,137.25 l-0.65,-2 l1.3,0 Z" fill="#263b48"/><g transform="translate(59.0,133.0) rotate(-90)"><rect x="-7" y="-3" width="14" height="4" fill="white"/><text x="0" y="0" font-size="2.7" text-anchor="middle" font-weight="normal" fill="#182a36" stroke="none">4.25</text></g><path d="M76.0,63.373171442171724 L109,47.2" fill="none" stroke="#263b48" stroke-width="0.18"/><circle cx="76.0" cy="63.373171442171724" r=".55" fill="#263b48"/><rect x="110" y="45" width="21" height="4" fill="white"/><text x="111" y="48" font-size="2.6" text-anchor="start" font-weight="normal" fill="#182a36" stroke="none">Ø2.4</text></svg>

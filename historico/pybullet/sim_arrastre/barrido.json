@@ -1,0 +1,5475 @@
+[
+ {
+  "invertida": false,
+  "centro": -80,
+  "amp": 10,
+  "rodilla": 0,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": 0.0,
+  "lateral_cm": 0.0,
+  "giro_deg": 0.0,
+  "cabeceo_final": 9.3,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -80,
+  "amp": 10,
+  "rodilla": 0,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": 0.01,
+  "lateral_cm": 0.0,
+  "giro_deg": 0.0,
+  "cabeceo_final": -0.2,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -80,
+  "amp": 10,
+  "rodilla": 0,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.1,
+  "lateral_cm": 0.9,
+  "giro_deg": -1.8,
+  "cabeceo_final": 3.0,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -80,
+  "amp": 10,
+  "rodilla": 0,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.14,
+  "lateral_cm": -0.2,
+  "giro_deg": 2.4,
+  "cabeceo_final": 0.7,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -80,
+  "amp": 10,
+  "rodilla": 20,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.0,
+  "lateral_cm": -0.0,
+  "giro_deg": -0.1,
+  "cabeceo_final": 10.1,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -80,
+  "amp": 10,
+  "rodilla": 20,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.09,
+  "lateral_cm": 0.1,
+  "giro_deg": 0.1,
+  "cabeceo_final": -0.2,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -80,
+  "amp": 10,
+  "rodilla": 20,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.13,
+  "lateral_cm": 1.0,
+  "giro_deg": -2.1,
+  "cabeceo_final": 3.3,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_right",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -80,
+  "amp": 10,
+  "rodilla": 20,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.34,
+  "lateral_cm": -0.1,
+  "giro_deg": 2.3,
+  "cabeceo_final": 1.2,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -80,
+  "amp": 10,
+  "rodilla": 40,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.17,
+  "lateral_cm": 0.1,
+  "giro_deg": 0.2,
+  "cabeceo_final": 10.9,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -80,
+  "amp": 10,
+  "rodilla": 40,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.23,
+  "lateral_cm": 0.1,
+  "giro_deg": 0.2,
+  "cabeceo_final": -0.2,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -80,
+  "amp": 10,
+  "rodilla": 40,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.17,
+  "lateral_cm": 1.2,
+  "giro_deg": -2.1,
+  "cabeceo_final": 3.5,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -80,
+  "amp": 10,
+  "rodilla": 40,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -1.21,
+  "lateral_cm": -0.2,
+  "giro_deg": 2.1,
+  "cabeceo_final": 1.6,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -80,
+  "amp": 20,
+  "rodilla": 0,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": 0.0,
+  "lateral_cm": 0.0,
+  "giro_deg": 0.1,
+  "cabeceo_final": 15.4,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -80,
+  "amp": 20,
+  "rodilla": 0,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.06,
+  "lateral_cm": 0.0,
+  "giro_deg": 0.1,
+  "cabeceo_final": -0.2,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -80,
+  "amp": 20,
+  "rodilla": 0,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.38,
+  "lateral_cm": 2.2,
+  "giro_deg": -3.9,
+  "cabeceo_final": 3.6,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -80,
+  "amp": 20,
+  "rodilla": 0,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.38,
+  "lateral_cm": -0.4,
+  "giro_deg": 3.9,
+  "cabeceo_final": 0.2,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -80,
+  "amp": 20,
+  "rodilla": 20,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": 0.14,
+  "lateral_cm": 0.0,
+  "giro_deg": 0.0,
+  "cabeceo_final": 16.2,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -80,
+  "amp": 20,
+  "rodilla": 20,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.27,
+  "lateral_cm": 0.0,
+  "giro_deg": 0.0,
+  "cabeceo_final": -0.2,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -80,
+  "amp": 20,
+  "rodilla": 20,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": 0.45,
+  "lateral_cm": 2.3,
+  "giro_deg": -4.6,
+  "cabeceo_final": 3.9,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -80,
+  "amp": 20,
+  "rodilla": 20,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -1.62,
+  "lateral_cm": -0.9,
+  "giro_deg": 5.4,
+  "cabeceo_final": 0.2,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -80,
+  "amp": 20,
+  "rodilla": 40,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": 0.11,
+  "lateral_cm": 0.0,
+  "giro_deg": 0.1,
+  "cabeceo_final": 17.0,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -80,
+  "amp": 20,
+  "rodilla": 40,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.42,
+  "lateral_cm": 0.2,
+  "giro_deg": 0.4,
+  "cabeceo_final": -0.2,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -80,
+  "amp": 20,
+  "rodilla": 40,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": 2.57,
+  "lateral_cm": 2.2,
+  "giro_deg": -5.3,
+  "cabeceo_final": 4.2,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_right",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -80,
+  "amp": 20,
+  "rodilla": 40,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -3.59,
+  "lateral_cm": -2.2,
+  "giro_deg": 7.4,
+  "cabeceo_final": 0.2,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -80,
+  "amp": 30,
+  "rodilla": 0,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.0,
+  "lateral_cm": 0.0,
+  "giro_deg": 0.1,
+  "cabeceo_final": 21.6,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -80,
+  "amp": 30,
+  "rodilla": 0,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.13,
+  "lateral_cm": 0.1,
+  "giro_deg": 0.2,
+  "cabeceo_final": -0.2,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -80,
+  "amp": 30,
+  "rodilla": 0,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -1.77,
+  "lateral_cm": 3.2,
+  "giro_deg": -6.7,
+  "cabeceo_final": 4.8,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -80,
+  "amp": 30,
+  "rodilla": 0,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": 0.64,
+  "lateral_cm": -0.5,
+  "giro_deg": 4.7,
+  "cabeceo_final": 0.1,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -80,
+  "amp": 30,
+  "rodilla": 20,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": 0.2,
+  "lateral_cm": 0.1,
+  "giro_deg": 0.2,
+  "cabeceo_final": 22.5,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -80,
+  "amp": 30,
+  "rodilla": 20,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.38,
+  "lateral_cm": 0.0,
+  "giro_deg": 0.0,
+  "cabeceo_final": -0.2,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -80,
+  "amp": 30,
+  "rodilla": 20,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.13,
+  "lateral_cm": 3.6,
+  "giro_deg": -7.6,
+  "cabeceo_final": 5.0,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -80,
+  "amp": 30,
+  "rodilla": 20,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -1.05,
+  "lateral_cm": -0.9,
+  "giro_deg": 5.2,
+  "cabeceo_final": 0.1,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_right",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -80,
+  "amp": 30,
+  "rodilla": 40,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": 0.34,
+  "lateral_cm": 0.0,
+  "giro_deg": 0.1,
+  "cabeceo_final": 23.3,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -80,
+  "amp": 30,
+  "rodilla": 40,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.67,
+  "lateral_cm": -0.3,
+  "giro_deg": -0.9,
+  "cabeceo_final": -0.2,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -80,
+  "amp": 30,
+  "rodilla": 40,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": 1.62,
+  "lateral_cm": 3.6,
+  "giro_deg": -8.3,
+  "cabeceo_final": 5.3,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -80,
+  "amp": 30,
+  "rodilla": 40,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -3.69,
+  "lateral_cm": -2.3,
+  "giro_deg": 6.3,
+  "cabeceo_final": 0.1,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -80,
+  "amp": 40,
+  "rodilla": 0,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.02,
+  "lateral_cm": -0.0,
+  "giro_deg": -0.0,
+  "cabeceo_final": 28.0,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -80,
+  "amp": 40,
+  "rodilla": 0,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.22,
+  "lateral_cm": -0.0,
+  "giro_deg": 0.0,
+  "cabeceo_final": -0.2,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -80,
+  "amp": 40,
+  "rodilla": 0,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -2.61,
+  "lateral_cm": 4.4,
+  "giro_deg": -10.8,
+  "cabeceo_final": 5.6,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -80,
+  "amp": 40,
+  "rodilla": 0,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": 1.81,
+  "lateral_cm": -0.9,
+  "giro_deg": 2.9,
+  "cabeceo_final": 0.0,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -80,
+  "amp": 40,
+  "rodilla": 20,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": 0.21,
+  "lateral_cm": -0.0,
+  "giro_deg": -0.1,
+  "cabeceo_final": 28.8,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -80,
+  "amp": 40,
+  "rodilla": 20,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.5,
+  "lateral_cm": 0.0,
+  "giro_deg": 0.2,
+  "cabeceo_final": -0.2,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -80,
+  "amp": 40,
+  "rodilla": 20,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -1.06,
+  "lateral_cm": 4.9,
+  "giro_deg": -11.5,
+  "cabeceo_final": 5.8,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_right",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -80,
+  "amp": 40,
+  "rodilla": 20,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -1.19,
+  "lateral_cm": -2.2,
+  "giro_deg": -0.1,
+  "cabeceo_final": -0.0,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -80,
+  "amp": 40,
+  "rodilla": 40,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": 0.52,
+  "lateral_cm": 0.0,
+  "giro_deg": 0.1,
+  "cabeceo_final": 29.7,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -80,
+  "amp": 40,
+  "rodilla": 40,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -1.1,
+  "lateral_cm": -0.6,
+  "giro_deg": -1.8,
+  "cabeceo_final": -0.2,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -80,
+  "amp": 40,
+  "rodilla": 40,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": 0.36,
+  "lateral_cm": 4.9,
+  "giro_deg": -12.2,
+  "cabeceo_final": 6.1,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -80,
+  "amp": 40,
+  "rodilla": 40,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -3.65,
+  "lateral_cm": -3.6,
+  "giro_deg": 4.0,
+  "cabeceo_final": -0.0,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -60,
+  "amp": 10,
+  "rodilla": 0,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": 0.04,
+  "lateral_cm": -0.0,
+  "giro_deg": -0.2,
+  "cabeceo_final": 21.8,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -60,
+  "amp": 10,
+  "rodilla": 0,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.01,
+  "lateral_cm": 0.1,
+  "giro_deg": 0.2,
+  "cabeceo_final": 9.5,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_right",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -60,
+  "amp": 10,
+  "rodilla": 0,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": 0.11,
+  "lateral_cm": 1.5,
+  "giro_deg": -5.0,
+  "cabeceo_final": 15.0,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -60,
+  "amp": 10,
+  "rodilla": 0,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.4,
+  "lateral_cm": -1.0,
+  "giro_deg": 4.6,
+  "cabeceo_final": 12.6,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -60,
+  "amp": 10,
+  "rodilla": 20,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": 0.01,
+  "lateral_cm": -0.0,
+  "giro_deg": -0.1,
+  "cabeceo_final": 22.6,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -60,
+  "amp": 10,
+  "rodilla": 20,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.1,
+  "lateral_cm": 0.0,
+  "giro_deg": 0.1,
+  "cabeceo_final": 10.3,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -60,
+  "amp": 10,
+  "rodilla": 20,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": 0.8,
+  "lateral_cm": 1.6,
+  "giro_deg": -5.7,
+  "cabeceo_final": 15.2,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -60,
+  "amp": 10,
+  "rodilla": 20,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -1.1,
+  "lateral_cm": -1.0,
+  "giro_deg": 4.2,
+  "cabeceo_final": 13.2,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -60,
+  "amp": 10,
+  "rodilla": 40,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.2,
+  "lateral_cm": -0.0,
+  "giro_deg": -0.1,
+  "cabeceo_final": 23.5,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -60,
+  "amp": 10,
+  "rodilla": 40,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.11,
+  "lateral_cm": 0.2,
+  "giro_deg": 0.5,
+  "cabeceo_final": 11.0,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -60,
+  "amp": 10,
+  "rodilla": 40,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": 0.72,
+  "lateral_cm": 1.8,
+  "giro_deg": -6.4,
+  "cabeceo_final": 15.4,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -60,
+  "amp": 10,
+  "rodilla": 40,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -1.51,
+  "lateral_cm": -0.9,
+  "giro_deg": 3.8,
+  "cabeceo_final": 13.7,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -60,
+  "amp": 20,
+  "rodilla": 0,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": 0.01,
+  "lateral_cm": 0.0,
+  "giro_deg": 0.1,
+  "cabeceo_final": 28.2,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -60,
+  "amp": 20,
+  "rodilla": 0,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.1,
+  "lateral_cm": 0.1,
+  "giro_deg": 0.3,
+  "cabeceo_final": 3.2,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -60,
+  "amp": 20,
+  "rodilla": 0,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.37,
+  "lateral_cm": 3.5,
+  "giro_deg": -11.0,
+  "cabeceo_final": 13.7,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -60,
+  "amp": 20,
+  "rodilla": 0,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.8,
+  "lateral_cm": -1.3,
+  "giro_deg": 9.5,
+  "cabeceo_final": 9.2,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -60,
+  "amp": 20,
+  "rodilla": 20,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.04,
+  "lateral_cm": 0.0,
+  "giro_deg": 0.0,
+  "cabeceo_final": 29.0,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -60,
+  "amp": 20,
+  "rodilla": 20,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.12,
+  "lateral_cm": 0.1,
+  "giro_deg": 0.4,
+  "cabeceo_final": 4.0,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -60,
+  "amp": 20,
+  "rodilla": 20,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": 0.16,
+  "lateral_cm": 3.6,
+  "giro_deg": -12.2,
+  "cabeceo_final": 13.8,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -60,
+  "amp": 20,
+  "rodilla": 20,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -1.43,
+  "lateral_cm": -1.4,
+  "giro_deg": 9.4,
+  "cabeceo_final": 9.8,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -60,
+  "amp": 20,
+  "rodilla": 40,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.39,
+  "lateral_cm": 0.1,
+  "giro_deg": 0.5,
+  "cabeceo_final": 29.8,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -60,
+  "amp": 20,
+  "rodilla": 40,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.34,
+  "lateral_cm": -0.6,
+  "giro_deg": -1.6,
+  "cabeceo_final": 4.8,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -60,
+  "amp": 20,
+  "rodilla": 40,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": 0.69,
+  "lateral_cm": 3.6,
+  "giro_deg": -12.8,
+  "cabeceo_final": 14.0,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -60,
+  "amp": 20,
+  "rodilla": 40,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -1.95,
+  "lateral_cm": -1.4,
+  "giro_deg": 9.2,
+  "cabeceo_final": 10.3,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -60,
+  "amp": 30,
+  "rodilla": 0,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.06,
+  "lateral_cm": -0.0,
+  "giro_deg": -0.1,
+  "cabeceo_final": 34.7,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -60,
+  "amp": 30,
+  "rodilla": 0,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.3,
+  "lateral_cm": 0.0,
+  "giro_deg": 0.2,
+  "cabeceo_final": -0.2,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -60,
+  "amp": 30,
+  "rodilla": 0,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": 2.16,
+  "lateral_cm": 5.1,
+  "giro_deg": -14.0,
+  "cabeceo_final": 12.1,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -60,
+  "amp": 30,
+  "rodilla": 0,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -4.0,
+  "lateral_cm": -4.6,
+  "giro_deg": 19.5,
+  "cabeceo_final": 7.8,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -60,
+  "amp": 30,
+  "rodilla": 20,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.11,
+  "lateral_cm": -0.1,
+  "giro_deg": -0.3,
+  "cabeceo_final": 35.5,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -60,
+  "amp": 30,
+  "rodilla": 20,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.47,
+  "lateral_cm": 0.0,
+  "giro_deg": 0.1,
+  "cabeceo_final": -0.2,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -60,
+  "amp": 30,
+  "rodilla": 20,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": 1.66,
+  "lateral_cm": 5.2,
+  "giro_deg": -14.4,
+  "cabeceo_final": 12.3,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -60,
+  "amp": 30,
+  "rodilla": 20,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -3.84,
+  "lateral_cm": -3.8,
+  "giro_deg": 17.2,
+  "cabeceo_final": 7.8,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -60,
+  "amp": 30,
+  "rodilla": 40,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.53,
+  "lateral_cm": -0.5,
+  "giro_deg": -1.7,
+  "cabeceo_final": 36.4,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -60,
+  "amp": 30,
+  "rodilla": 40,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.94,
+  "lateral_cm": 0.9,
+  "giro_deg": 2.7,
+  "cabeceo_final": -0.3,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -60,
+  "amp": 30,
+  "rodilla": 40,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": 2.36,
+  "lateral_cm": 5.0,
+  "giro_deg": -15.0,
+  "cabeceo_final": 12.5,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -60,
+  "amp": 30,
+  "rodilla": 40,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -4.96,
+  "lateral_cm": -4.5,
+  "giro_deg": 18.3,
+  "cabeceo_final": 7.8,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -60,
+  "amp": 40,
+  "rodilla": 0,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.76,
+  "lateral_cm": -0.1,
+  "giro_deg": -0.5,
+  "cabeceo_final": 41.4,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -60,
+  "amp": 40,
+  "rodilla": 0,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -1.46,
+  "lateral_cm": 0.4,
+  "giro_deg": 1.5,
+  "cabeceo_final": -0.2,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -60,
+  "amp": 40,
+  "rodilla": 0,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": 2.59,
+  "lateral_cm": 6.2,
+  "giro_deg": -16.4,
+  "cabeceo_final": 12.2,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -60,
+  "amp": 40,
+  "rodilla": 0,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -5.42,
+  "lateral_cm": -7.9,
+  "giro_deg": 24.5,
+  "cabeceo_final": 7.0,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -60,
+  "amp": 40,
+  "rodilla": 20,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.71,
+  "lateral_cm": 0.1,
+  "giro_deg": 0.3,
+  "cabeceo_final": 42.2,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -60,
+  "amp": 40,
+  "rodilla": 20,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -1.73,
+  "lateral_cm": 0.9,
+  "giro_deg": 3.0,
+  "cabeceo_final": -0.2,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -60,
+  "amp": 40,
+  "rodilla": 20,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": 1.85,
+  "lateral_cm": 6.5,
+  "giro_deg": -16.0,
+  "cabeceo_final": 12.3,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -60,
+  "amp": 40,
+  "rodilla": 20,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -5.34,
+  "lateral_cm": -6.0,
+  "giro_deg": 26.6,
+  "cabeceo_final": 7.0,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -60,
+  "amp": 40,
+  "rodilla": 40,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -1.06,
+  "lateral_cm": 0.0,
+  "giro_deg": -0.2,
+  "cabeceo_final": 43.1,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -60,
+  "amp": 40,
+  "rodilla": 40,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -2.02,
+  "lateral_cm": 0.1,
+  "giro_deg": 0.4,
+  "cabeceo_final": -0.2,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -60,
+  "amp": 40,
+  "rodilla": 40,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": 2.38,
+  "lateral_cm": 6.4,
+  "giro_deg": -15.8,
+  "cabeceo_final": 12.4,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -60,
+  "amp": 40,
+  "rodilla": 40,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -6.3,
+  "lateral_cm": -7.6,
+  "giro_deg": 30.2,
+  "cabeceo_final": 7.0,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -40,
+  "amp": 10,
+  "rodilla": 0,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": 0.06,
+  "lateral_cm": 0.0,
+  "giro_deg": 0.2,
+  "cabeceo_final": 34.8,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -40,
+  "amp": 10,
+  "rodilla": 0,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": 0.05,
+  "lateral_cm": -0.1,
+  "giro_deg": -0.4,
+  "cabeceo_final": 22.0,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -40,
+  "amp": 10,
+  "rodilla": 0,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": 0.04,
+  "lateral_cm": 2.1,
+  "giro_deg": -7.9,
+  "cabeceo_final": 27.4,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -40,
+  "amp": 10,
+  "rodilla": 0,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.47,
+  "lateral_cm": -1.4,
+  "giro_deg": 8.0,
+  "cabeceo_final": 24.9,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -40,
+  "amp": 10,
+  "rodilla": 20,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.12,
+  "lateral_cm": 0.0,
+  "giro_deg": 0.0,
+  "cabeceo_final": 35.7,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -40,
+  "amp": 10,
+  "rodilla": 20,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.16,
+  "lateral_cm": -0.1,
+  "giro_deg": -0.2,
+  "cabeceo_final": 22.8,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -40,
+  "amp": 10,
+  "rodilla": 20,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": 0.77,
+  "lateral_cm": 2.2,
+  "giro_deg": -8.7,
+  "cabeceo_final": 27.5,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -40,
+  "amp": 10,
+  "rodilla": 20,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -1.24,
+  "lateral_cm": -1.3,
+  "giro_deg": 7.4,
+  "cabeceo_final": 25.5,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -40,
+  "amp": 10,
+  "rodilla": 40,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.54,
+  "lateral_cm": -0.0,
+  "giro_deg": 0.1,
+  "cabeceo_final": 36.6,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -40,
+  "amp": 10,
+  "rodilla": 40,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.88,
+  "lateral_cm": -0.3,
+  "giro_deg": -1.0,
+  "cabeceo_final": 23.6,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -40,
+  "amp": 10,
+  "rodilla": 40,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": 0.77,
+  "lateral_cm": 2.5,
+  "giro_deg": -9.2,
+  "cabeceo_final": 27.7,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -40,
+  "amp": 10,
+  "rodilla": 40,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -1.52,
+  "lateral_cm": -1.2,
+  "giro_deg": 6.7,
+  "cabeceo_final": 26.1,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -40,
+  "amp": 20,
+  "rodilla": 0,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.58,
+  "lateral_cm": -0.0,
+  "giro_deg": -0.1,
+  "cabeceo_final": 41.5,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -40,
+  "amp": 20,
+  "rodilla": 0,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.83,
+  "lateral_cm": 0.0,
+  "giro_deg": 0.2,
+  "cabeceo_final": 15.8,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -40,
+  "amp": 20,
+  "rodilla": 0,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.4,
+  "lateral_cm": 4.5,
+  "giro_deg": -17.5,
+  "cabeceo_final": 25.1,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -40,
+  "amp": 20,
+  "rodilla": 0,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.89,
+  "lateral_cm": -2.4,
+  "giro_deg": 13.8,
+  "cabeceo_final": 20.5,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -40,
+  "amp": 20,
+  "rodilla": 20,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -1.05,
+  "lateral_cm": 0.0,
+  "giro_deg": -0.1,
+  "cabeceo_final": 42.4,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -40,
+  "amp": 20,
+  "rodilla": 20,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -1.18,
+  "lateral_cm": -0.3,
+  "giro_deg": -1.0,
+  "cabeceo_final": 16.6,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -40,
+  "amp": 20,
+  "rodilla": 20,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": 0.25,
+  "lateral_cm": 4.6,
+  "giro_deg": -18.4,
+  "cabeceo_final": 25.2,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -40,
+  "amp": 20,
+  "rodilla": 20,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -1.73,
+  "lateral_cm": -2.4,
+  "giro_deg": 13.3,
+  "cabeceo_final": 21.2,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -40,
+  "amp": 20,
+  "rodilla": 40,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -1.67,
+  "lateral_cm": 0.1,
+  "giro_deg": 0.4,
+  "cabeceo_final": 43.3,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -40,
+  "amp": 20,
+  "rodilla": 40,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -1.91,
+  "lateral_cm": 0.1,
+  "giro_deg": 0.4,
+  "cabeceo_final": 17.4,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -40,
+  "amp": 20,
+  "rodilla": 40,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": 0.75,
+  "lateral_cm": 4.7,
+  "giro_deg": -19.6,
+  "cabeceo_final": 25.3,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -40,
+  "amp": 20,
+  "rodilla": 40,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -2.43,
+  "lateral_cm": -2.2,
+  "giro_deg": 12.9,
+  "cabeceo_final": 21.8,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -40,
+  "amp": 30,
+  "rodilla": 0,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -3.43,
+  "lateral_cm": 0.3,
+  "giro_deg": -0.7,
+  "cabeceo_final": 48.5,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -40,
+  "amp": 30,
+  "rodilla": 0,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -3.06,
+  "lateral_cm": -0.1,
+  "giro_deg": 0.8,
+  "cabeceo_final": 9.6,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -40,
+  "amp": 30,
+  "rodilla": 0,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.92,
+  "lateral_cm": 6.4,
+  "giro_deg": -23.3,
+  "cabeceo_final": 22.4,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -40,
+  "amp": 30,
+  "rodilla": 0,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -1.13,
+  "lateral_cm": -3.2,
+  "giro_deg": 15.4,
+  "cabeceo_final": 16.1,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -40,
+  "amp": 30,
+  "rodilla": 20,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -3.84,
+  "lateral_cm": 0.1,
+  "giro_deg": -1.1,
+  "cabeceo_final": 49.4,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -40,
+  "amp": 30,
+  "rodilla": 20,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -3.23,
+  "lateral_cm": -0.3,
+  "giro_deg": -1.0,
+  "cabeceo_final": 10.4,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -40,
+  "amp": 30,
+  "rodilla": 20,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.6,
+  "lateral_cm": 6.5,
+  "giro_deg": -24.3,
+  "cabeceo_final": 22.4,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -40,
+  "amp": 30,
+  "rodilla": 20,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -1.63,
+  "lateral_cm": -3.1,
+  "giro_deg": 15.5,
+  "cabeceo_final": 16.7,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -40,
+  "amp": 30,
+  "rodilla": 40,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -4.61,
+  "lateral_cm": 0.4,
+  "giro_deg": -1.1,
+  "cabeceo_final": 50.4,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -40,
+  "amp": 30,
+  "rodilla": 40,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -3.84,
+  "lateral_cm": 0.1,
+  "giro_deg": 1.3,
+  "cabeceo_final": 11.2,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -40,
+  "amp": 30,
+  "rodilla": 40,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": 0.05,
+  "lateral_cm": 6.3,
+  "giro_deg": -25.1,
+  "cabeceo_final": 22.5,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -40,
+  "amp": 30,
+  "rodilla": 40,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -2.82,
+  "lateral_cm": -3.0,
+  "giro_deg": 15.2,
+  "cabeceo_final": 17.3,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -40,
+  "amp": 40,
+  "rodilla": 0,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -5.72,
+  "lateral_cm": 0.5,
+  "giro_deg": -1.2,
+  "cabeceo_final": 55.8,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -40,
+  "amp": 40,
+  "rodilla": 0,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -6.38,
+  "lateral_cm": 0.4,
+  "giro_deg": -0.5,
+  "cabeceo_final": 3.4,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -40,
+  "amp": 40,
+  "rodilla": 0,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": 0.04,
+  "lateral_cm": 7.8,
+  "giro_deg": -23.9,
+  "cabeceo_final": 19.7,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -40,
+  "amp": 40,
+  "rodilla": 0,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -3.68,
+  "lateral_cm": -2.3,
+  "giro_deg": 28.9,
+  "cabeceo_final": 13.4,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -40,
+  "amp": 40,
+  "rodilla": 20,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -6.36,
+  "lateral_cm": 0.2,
+  "giro_deg": -1.2,
+  "cabeceo_final": 56.8,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -40,
+  "amp": 40,
+  "rodilla": 20,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -6.38,
+  "lateral_cm": 0.3,
+  "giro_deg": 0.0,
+  "cabeceo_final": 4.2,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -40,
+  "amp": 40,
+  "rodilla": 20,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.0,
+  "lateral_cm": 7.6,
+  "giro_deg": -24.7,
+  "cabeceo_final": 19.7,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -40,
+  "amp": 40,
+  "rodilla": 20,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -3.54,
+  "lateral_cm": -2.6,
+  "giro_deg": 27.6,
+  "cabeceo_final": 13.4,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -40,
+  "amp": 40,
+  "rodilla": 40,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -7.34,
+  "lateral_cm": 0.8,
+  "giro_deg": -2.1,
+  "cabeceo_final": 57.8,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -40,
+  "amp": 40,
+  "rodilla": 40,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -6.52,
+  "lateral_cm": -0.4,
+  "giro_deg": 1.2,
+  "cabeceo_final": 5.0,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -40,
+  "amp": 40,
+  "rodilla": 40,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": 0.05,
+  "lateral_cm": 7.5,
+  "giro_deg": -25.2,
+  "cabeceo_final": 19.7,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -40,
+  "amp": 40,
+  "rodilla": 40,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -5.01,
+  "lateral_cm": -4.4,
+  "giro_deg": 26.1,
+  "cabeceo_final": 13.4,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -20,
+  "amp": 10,
+  "rodilla": 0,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -1.82,
+  "lateral_cm": 0.0,
+  "giro_deg": -0.7,
+  "cabeceo_final": 48.7,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -20,
+  "amp": 10,
+  "rodilla": 0,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -1.61,
+  "lateral_cm": 0.1,
+  "giro_deg": 0.4,
+  "cabeceo_final": 35.0,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -20,
+  "amp": 10,
+  "rodilla": 0,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.28,
+  "lateral_cm": 2.5,
+  "giro_deg": -10.8,
+  "cabeceo_final": 40.3,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -20,
+  "amp": 10,
+  "rodilla": 0,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.41,
+  "lateral_cm": -1.5,
+  "giro_deg": 12.3,
+  "cabeceo_final": 37.7,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -20,
+  "amp": 10,
+  "rodilla": 20,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -2.23,
+  "lateral_cm": -0.1,
+  "giro_deg": -1.2,
+  "cabeceo_final": 49.6,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -20,
+  "amp": 10,
+  "rodilla": 20,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -1.88,
+  "lateral_cm": -0.2,
+  "giro_deg": 0.4,
+  "cabeceo_final": 35.9,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -20,
+  "amp": 10,
+  "rodilla": 20,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.1,
+  "lateral_cm": 2.7,
+  "giro_deg": -11.5,
+  "cabeceo_final": 40.4,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -20,
+  "amp": 10,
+  "rodilla": 20,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.83,
+  "lateral_cm": -1.4,
+  "giro_deg": 11.6,
+  "cabeceo_final": 38.4,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -20,
+  "amp": 10,
+  "rodilla": 40,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -3.21,
+  "lateral_cm": 0.2,
+  "giro_deg": -0.7,
+  "cabeceo_final": 50.5,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -20,
+  "amp": 10,
+  "rodilla": 40,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -2.74,
+  "lateral_cm": -0.2,
+  "giro_deg": 0.5,
+  "cabeceo_final": 36.8,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -20,
+  "amp": 10,
+  "rodilla": 40,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.44,
+  "lateral_cm": 2.5,
+  "giro_deg": -9.2,
+  "cabeceo_final": 40.5,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -20,
+  "amp": 10,
+  "rodilla": 40,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -1.27,
+  "lateral_cm": -1.2,
+  "giro_deg": 10.5,
+  "cabeceo_final": 39.1,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -20,
+  "amp": 20,
+  "rodilla": 0,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -3.79,
+  "lateral_cm": 0.1,
+  "giro_deg": -1.5,
+  "cabeceo_final": 56.0,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -20,
+  "amp": 20,
+  "rodilla": 0,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -3.6,
+  "lateral_cm": -0.4,
+  "giro_deg": -0.3,
+  "cabeceo_final": 28.5,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -20,
+  "amp": 20,
+  "rodilla": 0,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.76,
+  "lateral_cm": 5.3,
+  "giro_deg": -22.5,
+  "cabeceo_final": 37.1,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -20,
+  "amp": 20,
+  "rodilla": 0,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.98,
+  "lateral_cm": -2.9,
+  "giro_deg": 20.5,
+  "cabeceo_final": 32.3,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -20,
+  "amp": 20,
+  "rodilla": 20,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -4.21,
+  "lateral_cm": 0.1,
+  "giro_deg": -1.6,
+  "cabeceo_final": 57.0,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -20,
+  "amp": 20,
+  "rodilla": 20,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -3.74,
+  "lateral_cm": -0.4,
+  "giro_deg": 0.2,
+  "cabeceo_final": 29.4,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -20,
+  "amp": 20,
+  "rodilla": 20,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.62,
+  "lateral_cm": 5.4,
+  "giro_deg": -23.3,
+  "cabeceo_final": 37.1,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -20,
+  "amp": 20,
+  "rodilla": 20,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -1.62,
+  "lateral_cm": -2.8,
+  "giro_deg": 20.0,
+  "cabeceo_final": 33.0,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -20,
+  "amp": 20,
+  "rodilla": 40,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -4.86,
+  "lateral_cm": 0.3,
+  "giro_deg": -0.9,
+  "cabeceo_final": 58.0,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -20,
+  "amp": 20,
+  "rodilla": 40,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -4.37,
+  "lateral_cm": 0.4,
+  "giro_deg": 0.5,
+  "cabeceo_final": 30.2,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -20,
+  "amp": 20,
+  "rodilla": 40,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -1.12,
+  "lateral_cm": 5.6,
+  "giro_deg": -23.5,
+  "cabeceo_final": 37.1,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -20,
+  "amp": 20,
+  "rodilla": 40,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -2.05,
+  "lateral_cm": -2.7,
+  "giro_deg": 19.3,
+  "cabeceo_final": 33.7,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -20,
+  "amp": 30,
+  "rodilla": 0,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -5.76,
+  "lateral_cm": 0.4,
+  "giro_deg": 0.8,
+  "cabeceo_final": 63.8,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -20,
+  "amp": 30,
+  "rodilla": 0,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -5.5,
+  "lateral_cm": 0.4,
+  "giro_deg": -0.1,
+  "cabeceo_final": 22.2,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -20,
+  "amp": 30,
+  "rodilla": 0,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -1.12,
+  "lateral_cm": 7.5,
+  "giro_deg": -35.6,
+  "cabeceo_final": 33.4,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -20,
+  "amp": 30,
+  "rodilla": 0,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -1.44,
+  "lateral_cm": -3.8,
+  "giro_deg": 22.8,
+  "cabeceo_final": 26.8,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -20,
+  "amp": 30,
+  "rodilla": 20,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -6.22,
+  "lateral_cm": 0.4,
+  "giro_deg": 1.1,
+  "cabeceo_final": 64.9,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -20,
+  "amp": 30,
+  "rodilla": 20,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -5.57,
+  "lateral_cm": 0.3,
+  "giro_deg": 0.6,
+  "cabeceo_final": 23.0,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -20,
+  "amp": 30,
+  "rodilla": 20,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -1.09,
+  "lateral_cm": 7.5,
+  "giro_deg": -35.5,
+  "cabeceo_final": 33.4,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -20,
+  "amp": 30,
+  "rodilla": 20,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -1.81,
+  "lateral_cm": -3.7,
+  "giro_deg": 22.5,
+  "cabeceo_final": 27.4,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -20,
+  "amp": 30,
+  "rodilla": 40,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -6.66,
+  "lateral_cm": 0.0,
+  "giro_deg": -0.4,
+  "cabeceo_final": 65.9,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -20,
+  "amp": 30,
+  "rodilla": 40,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -5.99,
+  "lateral_cm": 0.0,
+  "giro_deg": -0.1,
+  "cabeceo_final": 23.8,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -20,
+  "amp": 30,
+  "rodilla": 40,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -1.77,
+  "lateral_cm": 8.1,
+  "giro_deg": -40.2,
+  "cabeceo_final": 33.4,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -20,
+  "amp": 30,
+  "rodilla": 40,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -2.54,
+  "lateral_cm": -3.5,
+  "giro_deg": 22.2,
+  "cabeceo_final": 28.1,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -20,
+  "amp": 40,
+  "rodilla": 0,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -5.42,
+  "lateral_cm": -0.1,
+  "giro_deg": -179.8,
+  "cabeceo_final": -0.0,
+  "volcado": true,
+  "apoyos": [
+   "base",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -20,
+  "amp": 40,
+  "rodilla": 0,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -7.14,
+  "lateral_cm": -0.5,
+  "giro_deg": -1.1,
+  "cabeceo_final": 15.9,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -20,
+  "amp": 40,
+  "rodilla": 0,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -3.6,
+  "lateral_cm": -14.3,
+  "giro_deg": -103.9,
+  "cabeceo_final": -0.0,
+  "volcado": true,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -20,
+  "amp": 40,
+  "rodilla": 0,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -1.87,
+  "lateral_cm": -4.2,
+  "giro_deg": 22.4,
+  "cabeceo_final": 21.7,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -20,
+  "amp": 40,
+  "rodilla": 20,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -5.43,
+  "lateral_cm": -0.1,
+  "giro_deg": -179.8,
+  "cabeceo_final": -0.0,
+  "volcado": true,
+  "apoyos": [
+   "base",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -20,
+  "amp": 40,
+  "rodilla": 20,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -7.23,
+  "lateral_cm": -0.6,
+  "giro_deg": -1.3,
+  "cabeceo_final": 16.7,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -20,
+  "amp": 40,
+  "rodilla": 20,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -3.61,
+  "lateral_cm": -14.4,
+  "giro_deg": -103.8,
+  "cabeceo_final": -0.0,
+  "volcado": true,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -20,
+  "amp": 40,
+  "rodilla": 20,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -2.11,
+  "lateral_cm": -4.0,
+  "giro_deg": 22.1,
+  "cabeceo_final": 22.3,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -20,
+  "amp": 40,
+  "rodilla": 40,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -5.42,
+  "lateral_cm": -0.1,
+  "giro_deg": -179.8,
+  "cabeceo_final": -0.0,
+  "volcado": true,
+  "apoyos": [
+   "base",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -20,
+  "amp": 40,
+  "rodilla": 40,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -7.68,
+  "lateral_cm": -0.6,
+  "giro_deg": -1.3,
+  "cabeceo_final": 17.5,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": -20,
+  "amp": 40,
+  "rodilla": 40,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -3.63,
+  "lateral_cm": -14.4,
+  "giro_deg": -103.8,
+  "cabeceo_final": -0.0,
+  "volcado": true,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": -20,
+  "amp": 40,
+  "rodilla": 40,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -2.99,
+  "lateral_cm": -3.3,
+  "giro_deg": 21.3,
+  "cabeceo_final": 22.9,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": 0,
+  "amp": 10,
+  "rodilla": 0,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.38,
+  "lateral_cm": 0.1,
+  "giro_deg": -0.1,
+  "cabeceo_final": 64.0,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": 0,
+  "amp": 10,
+  "rodilla": 0,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.12,
+  "lateral_cm": 0.1,
+  "giro_deg": 0.2,
+  "cabeceo_final": 48.9,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": 0,
+  "amp": 10,
+  "rodilla": 0,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.69,
+  "lateral_cm": 2.7,
+  "giro_deg": -15.9,
+  "cabeceo_final": 54.2,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": 0,
+  "amp": 10,
+  "rodilla": 0,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.25,
+  "lateral_cm": -1.5,
+  "giro_deg": 18.8,
+  "cabeceo_final": 51.4,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": 0,
+  "amp": 10,
+  "rodilla": 20,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -1.38,
+  "lateral_cm": 0.1,
+  "giro_deg": -0.2,
+  "cabeceo_final": 65.1,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": 0,
+  "amp": 10,
+  "rodilla": 20,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.21,
+  "lateral_cm": 0.0,
+  "giro_deg": 0.4,
+  "cabeceo_final": 49.8,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": 0,
+  "amp": 10,
+  "rodilla": 20,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.78,
+  "lateral_cm": 2.8,
+  "giro_deg": -17.2,
+  "cabeceo_final": 54.3,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": 0,
+  "amp": 10,
+  "rodilla": 20,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.53,
+  "lateral_cm": -1.5,
+  "giro_deg": 18.1,
+  "cabeceo_final": 52.2,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": 0,
+  "amp": 10,
+  "rodilla": 40,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -2.97,
+  "lateral_cm": 0.1,
+  "giro_deg": -0.0,
+  "cabeceo_final": 66.1,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": 0,
+  "amp": 10,
+  "rodilla": 40,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.99,
+  "lateral_cm": -0.0,
+  "giro_deg": 0.3,
+  "cabeceo_final": 50.7,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": 0,
+  "amp": 10,
+  "rodilla": 40,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -1.42,
+  "lateral_cm": 2.3,
+  "giro_deg": -12.7,
+  "cabeceo_final": 54.3,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": 0,
+  "amp": 10,
+  "rodilla": 40,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -1.06,
+  "lateral_cm": -1.3,
+  "giro_deg": 16.2,
+  "cabeceo_final": 53.0,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": 0,
+  "amp": 20,
+  "rodilla": 0,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": 0.3,
+  "lateral_cm": 0.0,
+  "giro_deg": 0.1,
+  "cabeceo_final": -51.4,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": 0,
+  "amp": 20,
+  "rodilla": 0,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.38,
+  "lateral_cm": -0.0,
+  "giro_deg": 0.0,
+  "cabeceo_final": 41.9,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": 0,
+  "amp": 20,
+  "rodilla": 0,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": 0.32,
+  "lateral_cm": -3.7,
+  "giro_deg": -41.1,
+  "cabeceo_final": -53.3,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": 0,
+  "amp": 20,
+  "rodilla": 0,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.66,
+  "lateral_cm": -3.0,
+  "giro_deg": 29.6,
+  "cabeceo_final": 44.7,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": 0,
+  "amp": 20,
+  "rodilla": 20,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": 0.42,
+  "lateral_cm": 0.1,
+  "giro_deg": 0.7,
+  "cabeceo_final": -50.4,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": 0,
+  "amp": 20,
+  "rodilla": 20,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.41,
+  "lateral_cm": -0.0,
+  "giro_deg": 0.2,
+  "cabeceo_final": 42.8,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": 0,
+  "amp": 20,
+  "rodilla": 20,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": 0.67,
+  "lateral_cm": -3.9,
+  "giro_deg": -40.6,
+  "cabeceo_final": -52.3,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": 0,
+  "amp": 20,
+  "rodilla": 20,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.91,
+  "lateral_cm": -2.9,
+  "giro_deg": 29.6,
+  "cabeceo_final": 45.6,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": 0,
+  "amp": 20,
+  "rodilla": 40,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -3.37,
+  "lateral_cm": 0.0,
+  "giro_deg": -1.5,
+  "cabeceo_final": -49.4,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "front_leg",
+   "shin_left",
+   "shin_right",
+   "thigh_left",
+   "thigh_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": 0,
+  "amp": 20,
+  "rodilla": 40,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -1.14,
+  "lateral_cm": 0.0,
+  "giro_deg": -0.1,
+  "cabeceo_final": 43.7,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": 0,
+  "amp": 20,
+  "rodilla": 40,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": 0.41,
+  "lateral_cm": -4.1,
+  "giro_deg": -41.7,
+  "cabeceo_final": -51.2,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "front_leg",
+   "shin_left",
+   "shin_right",
+   "thigh_left",
+   "thigh_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": 0,
+  "amp": 20,
+  "rodilla": 40,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -1.28,
+  "lateral_cm": -2.7,
+  "giro_deg": 28.1,
+  "cabeceo_final": 46.5,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": 0,
+  "amp": 30,
+  "rodilla": 0,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": 0.87,
+  "lateral_cm": 0.1,
+  "giro_deg": 0.7,
+  "cabeceo_final": -43.6,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": 0,
+  "amp": 30,
+  "rodilla": 0,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -3.23,
+  "lateral_cm": -0.3,
+  "giro_deg": -0.2,
+  "cabeceo_final": 35.2,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": 0,
+  "amp": 30,
+  "rodilla": 0,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -3.62,
+  "lateral_cm": -15.9,
+  "giro_deg": -98.0,
+  "cabeceo_final": -0.0,
+  "volcado": true,
+  "apoyos": [
+   "base",
+   "motor_knee_left",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": 0,
+  "amp": 30,
+  "rodilla": 0,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -1.14,
+  "lateral_cm": -4.2,
+  "giro_deg": 32.2,
+  "cabeceo_final": 38.0,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": 0,
+  "amp": 30,
+  "rodilla": 20,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": 0.91,
+  "lateral_cm": 0.1,
+  "giro_deg": 1.2,
+  "cabeceo_final": -42.6,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": 0,
+  "amp": 30,
+  "rodilla": 20,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -3.29,
+  "lateral_cm": -0.3,
+  "giro_deg": -0.1,
+  "cabeceo_final": 36.1,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": 0,
+  "amp": 30,
+  "rodilla": 20,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -3.65,
+  "lateral_cm": -15.9,
+  "giro_deg": -98.8,
+  "cabeceo_final": -0.0,
+  "volcado": true,
+  "apoyos": [
+   "base",
+   "motor_knee_left",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": 0,
+  "amp": 30,
+  "rodilla": 20,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -1.42,
+  "lateral_cm": -4.1,
+  "giro_deg": 32.2,
+  "cabeceo_final": 38.8,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": 0,
+  "amp": 30,
+  "rodilla": 40,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -4.39,
+  "lateral_cm": -0.2,
+  "giro_deg": 1.1,
+  "cabeceo_final": -41.6,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "front_leg",
+   "shin_left",
+   "shin_right",
+   "thigh_left",
+   "thigh_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": 0,
+  "amp": 30,
+  "rodilla": 40,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -3.97,
+  "lateral_cm": 0.3,
+  "giro_deg": 0.4,
+  "cabeceo_final": 36.9,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": 0,
+  "amp": 30,
+  "rodilla": 40,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -3.63,
+  "lateral_cm": -15.9,
+  "giro_deg": -99.3,
+  "cabeceo_final": -0.0,
+  "volcado": true,
+  "apoyos": [
+   "base",
+   "motor_knee_left",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": 0,
+  "amp": 30,
+  "rodilla": 40,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -1.84,
+  "lateral_cm": -4.1,
+  "giro_deg": 31.6,
+  "cabeceo_final": 39.6,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": 0,
+  "amp": 40,
+  "rodilla": 0,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": 1.08,
+  "lateral_cm": 0.2,
+  "giro_deg": 1.3,
+  "cabeceo_final": -36.0,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": 0,
+  "amp": 40,
+  "rodilla": 0,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -6.02,
+  "lateral_cm": 0.0,
+  "giro_deg": 0.7,
+  "cabeceo_final": 28.7,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": 0,
+  "amp": 40,
+  "rodilla": 0,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -4.01,
+  "lateral_cm": -16.0,
+  "giro_deg": -102.7,
+  "cabeceo_final": 0.0,
+  "volcado": true,
+  "apoyos": [
+   "base",
+   "motor_knee_left",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": 0,
+  "amp": 40,
+  "rodilla": 0,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -2.17,
+  "lateral_cm": -4.5,
+  "giro_deg": 31.2,
+  "cabeceo_final": 32.0,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": 0,
+  "amp": 40,
+  "rodilla": 20,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -1.2,
+  "lateral_cm": 0.1,
+  "giro_deg": 1.9,
+  "cabeceo_final": -35.1,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "front_leg",
+   "shin_left",
+   "shin_right",
+   "thigh_left",
+   "thigh_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": 0,
+  "amp": 40,
+  "rodilla": 20,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -6.06,
+  "lateral_cm": -0.5,
+  "giro_deg": -0.3,
+  "cabeceo_final": 29.5,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": 0,
+  "amp": 40,
+  "rodilla": 20,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -4.03,
+  "lateral_cm": -16.0,
+  "giro_deg": -102.7,
+  "cabeceo_final": -0.0,
+  "volcado": true,
+  "apoyos": [
+   "base",
+   "motor_knee_left",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": 0,
+  "amp": 40,
+  "rodilla": 20,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -2.36,
+  "lateral_cm": -4.0,
+  "giro_deg": 29.6,
+  "cabeceo_final": 32.7,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": 0,
+  "amp": 40,
+  "rodilla": 40,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -6.09,
+  "lateral_cm": -0.5,
+  "giro_deg": 4.1,
+  "cabeceo_final": -34.1,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "front_leg",
+   "shin_left",
+   "shin_right",
+   "thigh_left",
+   "thigh_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": 0,
+  "amp": 40,
+  "rodilla": 40,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -6.48,
+  "lateral_cm": 0.0,
+  "giro_deg": 0.8,
+  "cabeceo_final": 30.4,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": 0,
+  "amp": 40,
+  "rodilla": 40,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -4.04,
+  "lateral_cm": -16.0,
+  "giro_deg": -103.4,
+  "cabeceo_final": -0.0,
+  "volcado": true,
+  "apoyos": [
+   "base",
+   "motor_knee_left",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": 0,
+  "amp": 40,
+  "rodilla": 40,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -2.67,
+  "lateral_cm": -3.4,
+  "giro_deg": 27.3,
+  "cabeceo_final": 33.4,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": 20,
+  "amp": 10,
+  "rodilla": 0,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": 0.07,
+  "lateral_cm": -0.0,
+  "giro_deg": 0.0,
+  "cabeceo_final": -43.4,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": 20,
+  "amp": 10,
+  "rodilla": 0,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.16,
+  "lateral_cm": 0.0,
+  "giro_deg": -0.1,
+  "cabeceo_final": 64.2,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": 20,
+  "amp": 10,
+  "rodilla": 0,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": 0.04,
+  "lateral_cm": -2.1,
+  "giro_deg": -15.5,
+  "cabeceo_final": -46.4,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": 20,
+  "amp": 10,
+  "rodilla": 0,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.34,
+  "lateral_cm": -1.8,
+  "giro_deg": 30.6,
+  "cabeceo_final": 66.3,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": 20,
+  "amp": 10,
+  "rodilla": 20,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -1.56,
+  "lateral_cm": -0.0,
+  "giro_deg": 0.1,
+  "cabeceo_final": -42.4,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "front_leg",
+   "shin_left",
+   "shin_right",
+   "thigh_left",
+   "thigh_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": 20,
+  "amp": 10,
+  "rodilla": 20,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.33,
+  "lateral_cm": 0.0,
+  "giro_deg": 0.0,
+  "cabeceo_final": 65.3,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": 20,
+  "amp": 10,
+  "rodilla": 20,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": 0.37,
+  "lateral_cm": -2.4,
+  "giro_deg": -16.4,
+  "cabeceo_final": -45.6,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "front_leg",
+   "shin_left",
+   "shin_right",
+   "thigh_left",
+   "thigh_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": 20,
+  "amp": 10,
+  "rodilla": 20,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.49,
+  "lateral_cm": -0.5,
+  "giro_deg": 23.1,
+  "cabeceo_final": 72.5,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": 20,
+  "amp": 10,
+  "rodilla": 40,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -2.4,
+  "lateral_cm": -0.0,
+  "giro_deg": -0.2,
+  "cabeceo_final": -41.3,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "front_leg",
+   "shin_left",
+   "shin_right",
+   "thigh_left",
+   "thigh_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": 20,
+  "amp": 10,
+  "rodilla": 40,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -1.1,
+  "lateral_cm": 0.1,
+  "giro_deg": 0.2,
+  "cabeceo_final": 66.4,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": 20,
+  "amp": 10,
+  "rodilla": 40,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": 0.94,
+  "lateral_cm": -2.6,
+  "giro_deg": -17.5,
+  "cabeceo_final": -44.5,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "front_leg",
+   "shin_left",
+   "shin_right",
+   "thigh_left",
+   "thigh_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": 20,
+  "amp": 10,
+  "rodilla": 40,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -1.09,
+  "lateral_cm": -1.0,
+  "giro_deg": 26.0,
+  "cabeceo_final": 70.7,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": 20,
+  "amp": 20,
+  "rodilla": 0,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": 0.15,
+  "lateral_cm": -0.0,
+  "giro_deg": 0.1,
+  "cabeceo_final": -35.8,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": 20,
+  "amp": 20,
+  "rodilla": 0,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.65,
+  "lateral_cm": 0.0,
+  "giro_deg": -0.2,
+  "cabeceo_final": 56.4,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": 20,
+  "amp": 20,
+  "rodilla": 0,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": 0.25,
+  "lateral_cm": -4.1,
+  "giro_deg": -25.5,
+  "cabeceo_final": -39.7,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": 20,
+  "amp": 20,
+  "rodilla": 0,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.8,
+  "lateral_cm": -2.8,
+  "giro_deg": 44.8,
+  "cabeceo_final": 57.8,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": 20,
+  "amp": 20,
+  "rodilla": 20,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -3.05,
+  "lateral_cm": -0.0,
+  "giro_deg": 0.0,
+  "cabeceo_final": -34.9,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "front_leg",
+   "shin_left",
+   "shin_right",
+   "thigh_left",
+   "thigh_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": 20,
+  "amp": 20,
+  "rodilla": 20,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.75,
+  "lateral_cm": -0.0,
+  "giro_deg": -0.1,
+  "cabeceo_final": 57.4,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": 20,
+  "amp": 20,
+  "rodilla": 20,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": 0.85,
+  "lateral_cm": -4.2,
+  "giro_deg": -25.7,
+  "cabeceo_final": -38.9,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "front_leg",
+   "shin_left",
+   "shin_right",
+   "thigh_left",
+   "thigh_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": 20,
+  "amp": 20,
+  "rodilla": 20,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -1.34,
+  "lateral_cm": -2.5,
+  "giro_deg": 45.8,
+  "cabeceo_final": 58.5,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": 20,
+  "amp": 20,
+  "rodilla": 40,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -4.79,
+  "lateral_cm": -0.1,
+  "giro_deg": 0.9,
+  "cabeceo_final": -33.8,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "front_leg",
+   "shin_left",
+   "shin_right",
+   "thigh_left",
+   "thigh_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": 20,
+  "amp": 20,
+  "rodilla": 40,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -1.62,
+  "lateral_cm": 0.1,
+  "giro_deg": 0.1,
+  "cabeceo_final": 58.4,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": 20,
+  "amp": 20,
+  "rodilla": 40,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": 0.09,
+  "lateral_cm": -4.3,
+  "giro_deg": -26.0,
+  "cabeceo_final": -37.7,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "front_leg",
+   "shin_left",
+   "shin_right",
+   "thigh_left",
+   "thigh_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": 20,
+  "amp": 20,
+  "rodilla": 40,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -2.11,
+  "lateral_cm": -1.3,
+  "giro_deg": 39.2,
+  "cabeceo_final": 63.4,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": 20,
+  "amp": 30,
+  "rodilla": 0,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": 0.34,
+  "lateral_cm": -0.0,
+  "giro_deg": -0.0,
+  "cabeceo_final": -28.7,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "front_leg",
+   "shin_left",
+   "shin_right",
+   "thigh_left",
+   "thigh_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": 20,
+  "amp": 30,
+  "rodilla": 0,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -1.07,
+  "lateral_cm": -0.0,
+  "giro_deg": 0.4,
+  "cabeceo_final": 49.1,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": 20,
+  "amp": 30,
+  "rodilla": 0,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": 0.89,
+  "lateral_cm": -5.1,
+  "giro_deg": -30.4,
+  "cabeceo_final": -33.0,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": 20,
+  "amp": 30,
+  "rodilla": 0,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -1.63,
+  "lateral_cm": -4.1,
+  "giro_deg": 46.5,
+  "cabeceo_final": 49.9,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": 20,
+  "amp": 30,
+  "rodilla": 20,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -4.04,
+  "lateral_cm": -0.1,
+  "giro_deg": 2.1,
+  "cabeceo_final": -28.7,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "front_leg",
+   "shin_left",
+   "shin_right",
+   "thigh_left",
+   "thigh_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": 20,
+  "amp": 30,
+  "rodilla": 20,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -1.12,
+  "lateral_cm": 0.0,
+  "giro_deg": -0.5,
+  "cabeceo_final": 50.0,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": 20,
+  "amp": 30,
+  "rodilla": 20,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": 0.8,
+  "lateral_cm": -5.1,
+  "giro_deg": -32.1,
+  "cabeceo_final": -32.3,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "front_leg",
+   "shin_left",
+   "shin_right",
+   "thigh_left",
+   "thigh_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": 20,
+  "amp": 30,
+  "rodilla": 20,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -2.21,
+  "lateral_cm": -4.0,
+  "giro_deg": 46.6,
+  "cabeceo_final": 50.7,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": 20,
+  "amp": 30,
+  "rodilla": 40,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -6.44,
+  "lateral_cm": -0.2,
+  "giro_deg": 1.0,
+  "cabeceo_final": -28.9,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "front_leg",
+   "shin_left",
+   "shin_right",
+   "thigh_left",
+   "thigh_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": 20,
+  "amp": 30,
+  "rodilla": 40,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -2.01,
+  "lateral_cm": -0.0,
+  "giro_deg": 0.4,
+  "cabeceo_final": 50.9,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": 20,
+  "amp": 30,
+  "rodilla": 40,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -0.61,
+  "lateral_cm": -5.1,
+  "giro_deg": -33.1,
+  "cabeceo_final": -32.0,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "front_leg",
+   "shin_left",
+   "shin_right",
+   "thigh_left",
+   "thigh_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": 20,
+  "amp": 30,
+  "rodilla": 40,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -3.63,
+  "lateral_cm": -2.1,
+  "giro_deg": 44.7,
+  "cabeceo_final": 55.9,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": 20,
+  "amp": 40,
+  "rodilla": 0,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": 0.99,
+  "lateral_cm": 0.0,
+  "giro_deg": 0.4,
+  "cabeceo_final": -23.9,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "front_leg",
+   "shin_left",
+   "shin_right",
+   "thigh_left",
+   "thigh_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": 20,
+  "amp": 40,
+  "rodilla": 0,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -2.36,
+  "lateral_cm": -0.1,
+  "giro_deg": 0.9,
+  "cabeceo_final": 42.1,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": 20,
+  "amp": 40,
+  "rodilla": 0,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": 3.4,
+  "lateral_cm": -7.9,
+  "giro_deg": -48.2,
+  "cabeceo_final": -28.2,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "front_leg",
+   "motor_knee_left",
+   "motor_knee_right",
+   "shin_left",
+   "shin_right",
+   "thigh_left",
+   "thigh_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": 20,
+  "amp": 40,
+  "rodilla": 0,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -2.36,
+  "lateral_cm": -4.7,
+  "giro_deg": 43.9,
+  "cabeceo_final": 43.2,
+  "volcado": true,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": 20,
+  "amp": 40,
+  "rodilla": 20,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -3.31,
+  "lateral_cm": -0.1,
+  "giro_deg": 2.2,
+  "cabeceo_final": -23.9,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "front_leg",
+   "shin_left",
+   "shin_right",
+   "thigh_left",
+   "thigh_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": 20,
+  "amp": 40,
+  "rodilla": 20,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -3.86,
+  "lateral_cm": -0.2,
+  "giro_deg": 1.0,
+  "cabeceo_final": 43.0,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": 20,
+  "amp": 40,
+  "rodilla": 20,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": 3.14,
+  "lateral_cm": -9.4,
+  "giro_deg": -61.3,
+  "cabeceo_final": -28.2,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "front_leg",
+   "motor_knee_left",
+   "motor_knee_right",
+   "shin_left",
+   "shin_right",
+   "thigh_left",
+   "thigh_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": 20,
+  "amp": 40,
+  "rodilla": 20,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -3.08,
+  "lateral_cm": -4.6,
+  "giro_deg": 43.9,
+  "cabeceo_final": 43.6,
+  "volcado": true,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": 20,
+  "amp": 40,
+  "rodilla": 40,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -6.1,
+  "lateral_cm": -0.8,
+  "giro_deg": 5.5,
+  "cabeceo_final": -19.8,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "front_leg",
+   "shin_left",
+   "shin_right",
+   "thigh_left",
+   "thigh_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": 20,
+  "amp": 40,
+  "rodilla": 40,
+  "parejas": true,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": 5.12,
+  "lateral_cm": 0.1,
+  "giro_deg": -180.1,
+  "cabeceo_final": -0.0,
+  "volcado": true,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "invertida": false,
+  "centro": 20,
+  "amp": 40,
+  "rodilla": 40,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": 4.17,
+  "lateral_cm": -15.9,
+  "giro_deg": -67.1,
+  "cabeceo_final": -28.2,
+  "volcado": false,
+  "apoyos": [
+   "base",
+   "front_leg",
+   "motor_knee_left",
+   "motor_knee_right",
+   "shin_left",
+   "shin_right",
+   "thigh_left",
+   "thigh_right"
+  ]
+ },
+ {
+  "invertida": true,
+  "centro": 20,
+  "amp": 40,
+  "rodilla": 40,
+  "parejas": false,
+  "inicio": "de_pie",
+  "avance_cm_ciclo": -3.93,
+  "lateral_cm": -3.5,
+  "giro_deg": 43.4,
+  "cabeceo_final": 44.1,
+  "volcado": true,
+  "apoyos": [
+   "base",
+   "shin_left",
+   "shin_right"
+  ]
+ }
+]

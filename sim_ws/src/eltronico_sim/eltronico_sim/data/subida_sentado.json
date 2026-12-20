@@ -1,0 +1,47 @@
+{
+ "nombre": "subida_sentado",
+ "fecha": "2026-12-19",
+ "nota": "Tras COLOCAR (bolas en la huella, retráctil recogida): empujón lento, sentarse con los pies al pie de la contrahuella y empujar (≤15 °/s). Gazebo 19/12: no vuelca, termina apoyado a ~-50°; aún no sube entero.",
+ "checkpoints": [
+  {
+   "0": -15,
+   "1": -15,
+   "2": 0,
+   "3": 0,
+   "4": 90,
+   "v": 10
+  },
+  {
+   "0": -80,
+   "1": -80,
+   "2": 91,
+   "3": 91,
+   "4": 90,
+   "v": 15
+  },
+  {
+   "0": -125,
+   "1": -125,
+   "2": 143,
+   "3": 143,
+   "4": 90,
+   "v": 15
+  },
+  {
+   "0": -190,
+   "1": -190,
+   "2": 143,
+   "3": 143,
+   "4": 90,
+   "v": 10
+  },
+  {
+   "0": -240,
+   "1": -240,
+   "2": 143,
+   "3": 143,
+   "4": 90,
+   "v": 10
+  }
+ ]
+}

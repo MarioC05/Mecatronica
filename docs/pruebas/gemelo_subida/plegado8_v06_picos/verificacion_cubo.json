@@ -1,0 +1,73 @@
+{
+ "registro": "/home/manza/Desktop/Mecatronica_loca/pruebas_12-12/gemelo_subida/plegado8_v06_picos/registro.jsonl",
+ "posturas": 585,
+ "lado_mm": 250.0,
+ "tam_max_mm": [
+  241.895,
+  249.0,
+  243.818
+ ],
+ "margen_min_mm": 1.0,
+ "posturas_fuera": [],
+ "cabe_siempre": true,
+ "peor_postura": 0,
+ "desacuerdo_max_mm": 0.0006,
+ "reproduce_registro": true,
+ "modelo_igual": true,
+ "archivos_distintos": [],
+ "resumen_escrito": {
+  "tipo": "resumen",
+  "posturas": 585,
+  "tam_max_mm": [
+   241.895,
+   249.0,
+   243.818
+  ],
+  "posturas_fuera": 0,
+  "cabe_siempre": true,
+  "peor_postura": 0,
+  "simulacion": {
+   "modo": "lift_clean_knee_rev",
+   "velocidad": 0.6,
+   "picos_encoder": true,
+   "fallo_pca0": false,
+   "completado": true,
+   "mensaje_final": "Plegar patas limpio, rodillas al otro lado completado.",
+   "duracion_s": 35.06,
+   "fases": [
+    [
+     "RETRACT_FRONT",
+     0.02
+    ],
+    [
+     "LIFT_CLEAN",
+     8.98
+    ]
+   ],
+   "pulsado_N": false,
+   "inversiones": {
+    "LIFT_CLEAN/PCA0": 1,
+    "LIFT_CLEAN/PCA1": 1
+   },
+   "inversiones_por_waypoint_lift": 0.03,
+   "asimetria_max_deg": {
+    "LIFT_CLEAN": 1.53
+   },
+   "mando_max": {
+    "RETRACT_FRONT": 0.0,
+    "LIFT_CLEAN": 0.33,
+    "None": 0.0
+   },
+   "error_seguimiento_max_deg": 8.64,
+   "error_seguimiento_final_deg": 0.0,
+   "postura_final_deg": {
+    "hip_left": -89.2,
+    "hip_right": -89.0,
+    "knee_left": -178.6,
+    "knee_right": -178.7,
+    "front_pitch": 89.8
+   }
+  }
+ },
+ "stl": "/home/manza/Desktop/Mecatronica_loca/pruebas_12-12/gemelo_subida/plegado8_v06_picos/peor"
+}

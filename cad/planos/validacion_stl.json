@@ -1,0 +1,6 @@
+{
+  "alcance": "50 STL individuales: 24 vertices muestreados por archivo, registro rigido por permutaciones de ejes y distancia a las caras nativas. No es una comprobacion exhaustiva de todas las caras.",
+  "archivos": 50,
+  "maxima_distancia_muestreada_mm": 0.0004188462660512565,
+  "maximo_error_relativo_volumen": 0.0008379953482194197
+}

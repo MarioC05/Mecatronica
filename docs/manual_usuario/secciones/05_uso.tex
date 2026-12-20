@@ -1,0 +1,110 @@
+\section{Uso}
+
+\subsection{La TUI}
+La TUI se maneja solo con teclado. \textbf{TAB} cambia de pestaña, \textbf{Z} va a CERO, \textbf{V} va a LIFECYCLE y \textbf{Q} sale. \textbf{ESPACIO} o \textbf{Esc} paran en cualquier pestaña.
+
+\begin{table}[H]
+\centering\small
+\begin{tabularx}{\linewidth}{@{}l X@{}}
+\toprule
+Pestaña & Para qué sirve y teclas \\
+\midrule
+SERVOS & Mover cada motor a mano. \textbf{1–4} eligen motor, \textbf{B/E} pareja 1-2 normal/espejo, \textbf{R/F} rodillas 3-4, \textbf{T} todos; \textbf{A} habilita; \textbf{W/S} velocidad ±5 \%; \textbf{J/L} neutro ±5 µs (sin A); \textbf{S} guarda; \textbf{Espacio} para \\
+MICROSERVO & Mover el apoyo delantero (PCA4) de 0 a 180° \\
+NEOPIXEL & Probar el anillo de LED \\
+IMU & Ver giros y aceleraciones \\
+DISTANCIA & Ver la lectura del ultrasonidos \\
+CERO & Comprobar o guardar la postura de referencia (apartado~\ref{sec:cero}) \\
+LIFECYCLE & Modos automáticos de marcha y subida (apartado~\ref{sec:modos}) \\
+GRABAR & Grabar un movimiento por puntos: \textbf{1–4} motor, \textbf{5} motores 1+2, \textbf{6} motores 3+4, flechas mueven, \textbf{INTRO} guarda el punto, \textbf{RETROCESO} borra el último, \textbf{S} guarda el archivo, \textbf{N} empieza una lista nueva \\
+REPETIR & Reproducir un movimiento grabado: \textbf{↑/↓} eligen, \textbf{W/INTRO} repiten, \textbf{C} continúa tras un fallo, \textbf{+/−} velocidad \\
+IR & Arrancar y parar con el mando (apartado~\ref{sec:mando}) \\
+ANDAR & Marcha «rueda», paso a paso y esquivar (apartado~\ref{sec:andar}) \\
+\bottomrule
+\end{tabularx}
+\caption{Pestañas de la TUI (\texttt{tui -{}-walk-real}).}
+\end{table}
+
+\subsection{Postura de referencia (cero)}
+\label{sec:cero}
+Todos los modos automáticos necesitan el cero \textbf{activo}.
+\begin{enumerate}
+  \item Pulsa \textbf{Z}. Si al arrancar la postura no ha cambiado, pulsa \textbf{R} para recuperar el cero guardado.
+  \item Para tomar un cero nuevo: coloca las patas rectas hacia abajo, elige cada motor con \textbf{1–4}, ajústalo con las flechas (\textbf{−/+} cambian la velocidad) y pulsa \textbf{G} para guardar.
+  \item \textbf{0} vuelve las cuatro articulaciones al cero. \textbf{O} cambia la orientación y \textbf{[ ]} cambian el sector de 120° si una articulación aparece desplazada una vuelta de motor.
+\end{enumerate}
+
+\subsection{Modos automáticos (LIFECYCLE)}
+\label{sec:modos}
+Elige con \textbf{↑/↓} o \textbf{1–7} y arranca con \textbf{W} o \textbf{Intro}. \textbf{+/−} ajustan la velocidad. \textbf{C} continúa tras un fallo. \textbf{N} pasa del avance a la subida.
+
+\begin{table}[H]
+\centering\small
+\begin{tabularx}{\linewidth}{@{}c l X@{}}
+\toprule
+Tecla & Modo & Qué hace \\
+\midrule
+1 & \texttt{walk} & Marcha con el ciclo del controlador C++ (\texttt{walk\_cycle.json}) \\
+2 & \texttt{paired} & Marcha con las dos patas emparejadas \\
+3 & \texttt{retract} & Recoge el apoyo delantero\textsuperscript{*} \\
+4 & \texttt{extend} & Extiende el apoyo delantero\textsuperscript{*} \\
+5 & \texttt{climb} & 2 ciclos de aproximación y después la subida grabada \\
+6 & \texttt{stair} & Solo la subida grabada (\texttt{subida\_escalon.json}) \\
+7 & \texttt{climb\_n} & 2 ciclos de aproximación, recoge el apoyo (180°), avanza hasta que pulsas \textbf{N} y sube \\
+\bottomrule
+\end{tabularx}
+\caption{Modos de LIFECYCLE. \textsuperscript{*}Solo si \texttt{front\_extended\_deg} y \texttt{front\_retracted\_deg} están calibrados en \texttt{posicion.yaml}; si no, la fase se omite.}
+\end{table}
+
+\textbf{Modo subida (recomendado: 7).} Coloca el robot a unos 20 cm del escalón, mirando a la contrahuella. Arranca el modo 7. Cuando las bolas del torso estén sobre la huella, pulsa \textbf{N}. Si algo no va como se espera, consulta el apartado~\ref{sec:problemas}.
+
+\subsection{Mando IR (botón físico)}
+\label{sec:mando}
+\begin{enumerate}
+  \item En la pestaña \textbf{IR}, pulsa \textbf{I} para activarla (requiere el cero activo).
+  \item En el mando, pulsa \textbf{0} y después \textbf{PLAY/PAUSE}. También puedes confirmar con \textbf{Intro} en la TUI. Arranca el modo 7.
+  \item Durante la marcha: \textbf{PLAY/PAUSE} para, \textbf{N} (tecla de la TUI) empieza la subida y \textbf{C} continúa tras un fallo.
+\end{enumerate}
+Al salir de la pestaña o perder la conexión, el modo IR se desactiva. Es una protección para que una pulsación suelta no mueva el robot.
+
+\textbf{Calibración con el mando} (servidor arrancado con \texttt{-{}-ir-zero}): \textbf{CH} entra y sale de la calibración, \textbf{1–4} eligen la articulación, \textbf{<<} / \textbf{>>} la mueven, \textbf{EQ} guarda el cero, \textbf{0} mantenido vuelve al cero y \textbf{5} o \textbf{PLAY} paran.
+
+\subsection{Modo manual y autónomo (ANDAR)}
+\label{sec:andar}
+\begin{table}[H]
+\centering\small
+\begin{tabularx}{\linewidth}{@{}c l X@{}}
+\toprule
+Tecla & Modo & Uso \\
+\midrule
+1 & Rueda adelante & Caderas fijas a 120°, rodillas giran sin parar \\
+2 & Rueda atrás & Caderas a 240°; es el modo más rápido (9,7 cm/s en simulación) \\
+3 & Rueda caderas 180° & Caderas verticales \\
+4 & Paso a paso con IMU (adelante) & Una vuelta de una rodilla cada vez; elige la que mantiene el rumbo \\
+5 & Paso a paso con IMU (atrás) & Igual, hacia atrás \\
+6 & Esquivar obstáculo hasta el escalón & Autónomo: rodea un obstáculo a menos de 16 cm y para a 8 cm del escalón \\
+\bottomrule
+\end{tabularx}
+\caption{Modos de la pestaña ANDAR (\texttt{rueda.py}).}
+\end{table}
+Teclas: \textbf{P} lleva a la pose inicial, \textbf{W/INTRO} empiezan, \textbf{+/−} cambian la velocidad o las vueltas, \textbf{A} el ángulo de rodeo, \textbf{I} activa el rumbo con la IMU, \textbf{D} invierte la corrección, \textbf{L} cambia el lado del rodeo y \textbf{ESPACIO} para. En los modos paso a paso no hay pose: coloca el robot a mano y pulsa \textbf{W}.
+
+\subsection{Uso en simulación}
+Con \texttt{simulacion.launch.py} y \texttt{panel\_andar} abiertos (apartado de puesta en marcha), el panel imita el mando:
+\begin{table}[H]
+\centering\small
+\begin{tabular}{@{}ll@{}}
+\toprule
+Mando o panel & Acción \\
+\midrule
+1 & TELEOP: 2/8/4/6 (o flechas) = adelante, atrás, izquierda, derecha \\
+3 & ANDAR \\
+9 & ESQUIVAR \\
+0 y después PLAY (espacio en el panel) & Subir \\
+PLAY o 5 & Parar \\
+h / q & Ayuda / salir del panel \\
+\bottomrule
+\end{tabular}
+\caption{Botones en la simulación (\texttt{nodo\_modos} y \texttt{panel\_andar}).}
+\end{table}
+

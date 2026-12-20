@@ -1,0 +1,616 @@
+{
+  "fecha": "2026-11-10",
+  "origen": "control_work/9nov",
+  "modelo": "eltronico(2).urdf + FreeCAD eltronico_patas(1).FCStd",
+  "urdf_igual_al_9nov": true,
+  "mallas_visual_renovadas": 101,
+  "mallas": {
+    "pybullet_meshes/cad_actual/Eje_retractil.stl": {
+      "sha256_9nov": "0fe1062a2ef9144c42c6f1091f46fcb794bf83af1c0ad7a1bdc326df7472fd3a",
+      "sha256_10nov": "708e167be24a2bde93e8fea76cd8a8cf14b4f868fa8a91cb6b9eb11a149a418f",
+      "triangulos_10nov": 152,
+      "delta_envolvente_max_mm": 0.0017
+    },
+    "pybullet_meshes/cad_actual/Engranaje_inferior.stl": {
+      "sha256_9nov": "d66179ef9eee5aefb80d19786a4f9112dbacdf9c6f59cf18e4ea3f7e3d20f336",
+      "sha256_10nov": "1d7df4c54b45c789bb61c7b0c7e914c2834072f1a642e27dc9eab30c2ebff70b",
+      "triangulos_10nov": 3620,
+      "delta_envolvente_max_mm": 0.0
+    },
+    "pybullet_meshes/cad_actual/Engranaje_superior.stl": {
+      "sha256_9nov": "06b3424c882ad7aada3351eae7d6f6f8bece5890ab92d03abaec0f4dee29be3d",
+      "sha256_10nov": "57f3b2b5c8ac4cf0d68ea1be41bd99d621ca5f5890d617370c8a2c8abb1d9bc5",
+      "triangulos_10nov": 4064,
+      "delta_envolvente_max_mm": 0.0
+    },
+    "pybullet_meshes/cad_actual/FrontStrut.stl": {
+      "sha256_9nov": "57a1f365873ad3d0eda2f68a28413ee446eeb00cd986c6124d5d21d6301c1e0d",
+      "sha256_10nov": "c35545bff7a84c189325eb2adfa44f447a6343c29c3bb86e1a2ae6af3e5cb7ae",
+      "triangulos_10nov": 460,
+      "delta_envolvente_max_mm": 0.0015
+    },
+    "pybullet_meshes/cad_actual/HipLeftBoss.stl": {
+      "sha256_9nov": "5ae815c0df138527fb3d76c806cf41876eaf4c8c0eb2bb6d156259c6024210cc",
+      "sha256_10nov": "0e09bdeba22977689d121912ac10bd8547311d4c631be62f251ed294b76598ca",
+      "triangulos_10nov": 200,
+      "delta_envolvente_max_mm": 0.0036
+    },
+    "pybullet_meshes/cad_actual/HipLeftCableExit.stl": {
+      "sha256_9nov": "8aadb01b1b7f83f11f41552c343312fc38f561e12af2159fd7386efb4d952e91",
+      "sha256_10nov": "1cfffbfca19e97cd1f932c746563e5d2a6814e703b891b0f6d8657948f5863a0",
+      "triangulos_10nov": 12,
+      "delta_envolvente_max_mm": 0.0
+    },
+    "pybullet_meshes/cad_actual/HipLeftCase.stl": {
+      "sha256_9nov": "0f0da61b8fd7c1f5f1499ec7c123072ee4545250cc982a6a182894956b8b431b",
+      "sha256_10nov": "d3b59e34d528591113c21e8b6bdfad9781ccaa0591835ca6e983dddadc5bc518",
+      "triangulos_10nov": 12,
+      "delta_envolvente_max_mm": 0.0
+    },
+    "pybullet_meshes/cad_actual/HipLeftMountEars.stl": {
+      "sha256_9nov": "852c2b3fbcec53ef1ff246f3b408c651f4701eb115bdc5b73b92ccecae80a445",
+      "sha256_10nov": "e3a4dc7c6cd03698a5e370848c1e302243d98b8523e1834f1e5b51953be887f4",
+      "triangulos_10nov": 856,
+      "delta_envolvente_max_mm": 0.0
+    },
+    "pybullet_meshes/cad_actual/HipLeftSpline25T.stl": {
+      "sha256_9nov": "8cdc708d94104ec93ecdb0e47422efbeee10adc64fda3c4740a48aa5c172206d",
+      "sha256_10nov": "945d62b33dff811c796834347a1519f7eb37f34177c6e0ef55373ece15cc1452",
+      "triangulos_10nov": 604,
+      "delta_envolvente_max_mm": 0.0
+    },
+    "pybullet_meshes/cad_actual/HipRightBoss.stl": {
+      "sha256_9nov": "6439ebbb45d5ffda41590e275840c1dcf36f7a2858f1261c6c69e50536329824",
+      "sha256_10nov": "784a3f551647326f6b4e260205f981fb128df3bf88af1a2bb94190211263c103",
+      "triangulos_10nov": 200,
+      "delta_envolvente_max_mm": 0.0036
+    },
+    "pybullet_meshes/cad_actual/HipRightCableExit.stl": {
+      "sha256_9nov": "cc3107ba0fb61ea296cf730ae296019dbba2e07306a19f30b6364ff0b3b7ab40",
+      "sha256_10nov": "01d71d9b1fe4f2c8423fa1f242d26e966e51beda0b21cdc80465ae2045c00445",
+      "triangulos_10nov": 12,
+      "delta_envolvente_max_mm": 0.0
+    },
+    "pybullet_meshes/cad_actual/HipRightCase.stl": {
+      "sha256_9nov": "098a0587378728a18ab2f4cb2582a27fc89f99e5bb9e19096019014bfcd93f40",
+      "sha256_10nov": "268cafcabc30451cb16ff426ecadb25eba0aa713a1a7b0c8ea613e3f22534d4c",
+      "triangulos_10nov": 12,
+      "delta_envolvente_max_mm": 0.0
+    },
+    "pybullet_meshes/cad_actual/HipRightMountEars.stl": {
+      "sha256_9nov": "abd4f8aaf10aab1c66605c4aba9d36bded7ffb887ec82311a68d9b3179968bde",
+      "sha256_10nov": "c40b949f3d87285aa0e5a952fc36be2f47b840dd936d38e8ac70886fc8a7857d",
+      "triangulos_10nov": 856,
+      "delta_envolvente_max_mm": 0.0
+    },
+    "pybullet_meshes/cad_actual/HipRightSpline25T.stl": {
+      "sha256_9nov": "b0868dd6205de1d5ec9c2ef592cb7b47a0d8e7bf74abf7aa7a5fcf4f9321c026",
+      "sha256_10nov": "f6c91094dc44775e8c8888400faaed1c8efac6e8fc242bdcdb08c3b9ee3687a1",
+      "triangulos_10nov": 604,
+      "delta_envolvente_max_mm": 0.0
+    },
+    "pybullet_meshes/cad_actual/MPU6050MountBossV23_1.stl": {
+      "sha256_9nov": "2ebdbff0716e342f44021caa91cc9e21b1374ddef7c3251004a5298bb688d135",
+      "sha256_10nov": "bfe7d1487648996fb4350c22cc0fdbd5529d74904c91f2ce8cb220da729b4a27",
+      "triangulos_10nov": 408,
+      "delta_envolvente_max_mm": 0.0014
+    },
+    "pybullet_meshes/cad_actual/MPU6050MountBossV23_2.stl": {
+      "sha256_9nov": "64c292835e815fa4198d5170f005036f27a6a27df8b4857b9212f05c06c3f919",
+      "sha256_10nov": "7a7af3635f06de292b54278f3979fcc65fc0a0fbcebb4c5e350c8f92df34e3af",
+      "triangulos_10nov": 408,
+      "delta_envolvente_max_mm": 0.0014
+    },
+    "pybullet_meshes/cad_actual/NeoPixelTabV23_1.stl": {
+      "sha256_9nov": "08682777660f1cd368704b895dcdbe696d67a55f2998a01ffcce06b15384efc0",
+      "sha256_10nov": "f34ecb51807d3a0522f5d74a482fdab0d5757f38ec25721ee339dc84f833415c",
+      "triangulos_10nov": 236,
+      "delta_envolvente_max_mm": 0.0
+    },
+    "pybullet_meshes/cad_actual/NeoPixelTabV23_2.stl": {
+      "sha256_9nov": "0c4397d1ed1f2f989581c94a406015c3810f2a4072e2e2cdf4832b7de5bb05ba",
+      "sha256_10nov": "0a599af0487f3a6fdfd779d3a600286130ba12ced9d75c04cefeb2d20f4f24ef",
+      "triangulos_10nov": 236,
+      "delta_envolvente_max_mm": 0.0
+    },
+    "pybullet_meshes/cad_actual/NeoPixelTabV23_3.stl": {
+      "sha256_9nov": "dfe32a25312bdcd2ef9ae33279c581508f3edc6d0377b72be1fadd6601008dc6",
+      "sha256_10nov": "96004db384edb7b4da5cd720a0ee188dee961027027a6be9a8780f7ec46d1c95",
+      "triangulos_10nov": 236,
+      "delta_envolvente_max_mm": 0.0
+    },
+    "pybullet_meshes/cad_actual/PCA9685BasePostV25_1.stl": {
+      "sha256_9nov": "8bff2a95fdb2f4b13d889656f90fb6ff5aadb5197a3a38e62dab679701a28aae",
+      "sha256_10nov": "f480c209733365fdb03c55b2ba052a027af8ab5da2efe799bff00723c844125c",
+      "triangulos_10nov": 408,
+      "delta_envolvente_max_mm": 0.0016
+    },
+    "pybullet_meshes/cad_actual/PCA9685BasePostV25_2.stl": {
+      "sha256_9nov": "b19d597208273926fda6f73cf077a2bfa985c5d33d253696f6c58086926b22e4",
+      "sha256_10nov": "78fcc2381d66fac20d59c4104ac38eec0d630b1885f33df0afb59068bd1fe3f6",
+      "triangulos_10nov": 408,
+      "delta_envolvente_max_mm": 0.0016
+    },
+    "pybullet_meshes/cad_actual/PCA9685BasePostV25_3.stl": {
+      "sha256_9nov": "e196f8a1e11072056f9f40db861ba41cf5d691d53c7a5dbe31f039a5ddecc0a8",
+      "sha256_10nov": "d866c893b5f4829e9755d74c4f53a71f6c7988204ebe6e246e762c0bf1391338",
+      "triangulos_10nov": 408,
+      "delta_envolvente_max_mm": 0.0016
+    },
+    "pybullet_meshes/cad_actual/PCA9685BasePostV25_4.stl": {
+      "sha256_9nov": "1ce136dfcc5c07de9fc0e1ddef0649338b1a58d81cb88182552850c9d67a0d08",
+      "sha256_10nov": "54fefe2483dae061207aa776b2786d61776a5f5642d7cfffd9f001529cf62067",
+      "triangulos_10nov": 408,
+      "delta_envolvente_max_mm": 0.0016
+    },
+    "pybullet_meshes/cad_actual/PiCameraCarrierV27.stl": {
+      "sha256_9nov": "5a64bcb63166d6b8df3b7d54d71e1f281591af9e9d68eac9ed1402a3e1ce1ad0",
+      "sha256_10nov": "bbce759d6d9abee6d21b2ff0eae401bcc56ce9ac53b27704a0728b9bf76128dc",
+      "triangulos_10nov": 1696,
+      "delta_envolvente_max_mm": 0.0001
+    },
+    "pybullet_meshes/cad_actual/PiCaseLid.stl": {
+      "sha256_9nov": "811e97055f133e9df49e3fcbafd04dbb7f6673f485d1fa7a17f85cd1c03112b7",
+      "sha256_10nov": "c3c6467f6d463a33c5e1bbb05f1da9b5a4a667389d641897e8644dc4cc603eec",
+      "triangulos_10nov": 1056,
+      "delta_envolvente_max_mm": 0.0
+    },
+    "pybullet_meshes/cad_actual/Pololu1405MountV23_1.stl": {
+      "sha256_9nov": "5ae70033fc2bfe8d534566d55d3df801e4c7e2977aa0ef5b0e3131ea95c1809b",
+      "sha256_10nov": "0d28901c6b926bdc040026688d1ffe9f8db1966667d193aafcd6246b7bb2ae3a",
+      "triangulos_10nov": 436,
+      "delta_envolvente_max_mm": 0.0
+    },
+    "pybullet_meshes/cad_actual/Pololu1405WallSpacerV26.stl": {
+      "sha256_9nov": "221899bc7cde8fd158ce3e3006d80a6e21732f24c2b9b1fad4a1e756cfd81356",
+      "sha256_10nov": "f326323078fc247465caaa573ce22a28a8c6dea1f3fa03df2e87e4f7808a7889",
+      "triangulos_10nov": 12,
+      "delta_envolvente_max_mm": 0.0
+    },
+    "pybullet_meshes/cad_actual/ServoBECCradleV26_1.stl": {
+      "sha256_9nov": "b71a32942547dec2bb7a7482395e5966623eebb37ee6ba84a69b2361ac54d144",
+      "sha256_10nov": "7ace5361d9447c6c26646a818d5b6d9ea2df0bd3266cb08ff32591c307a12682",
+      "triangulos_10nov": 20,
+      "delta_envolvente_max_mm": 0.0
+    },
+    "pybullet_meshes/cad_actual/ServoBECCradleV26_2.stl": {
+      "sha256_9nov": "caaa80a57351e53035e040121b5b2873f441e5c8329e7c4b59e279164b2f83a3",
+      "sha256_10nov": "4b0d7badef4bf42823e9d49cf05a1212a3a7bd3a308ab0bd7b4de409330471e2",
+      "triangulos_10nov": 12,
+      "delta_envolvente_max_mm": 0.0
+    },
+    "pybullet_meshes/cad_actual/ServoBECCradleV26_3.stl": {
+      "sha256_9nov": "4d21ed6a56210ea297e4be71a7f934f55d1c7e21152eb62b5219497e6a3d0bf8",
+      "sha256_10nov": "853e4b8dc0b5efdc51639cada5454f3bff5da59841afaed4a787456b1a0c7c1d",
+      "triangulos_10nov": 36,
+      "delta_envolvente_max_mm": 0.0
+    },
+    "pybullet_meshes/cad_actual/ServoBECCradleV26_4.stl": {
+      "sha256_9nov": "95ea05f7055f0f3cb3298a4c43fcda66a5a0669ed5e9c2d5929c04fa8749f6cf",
+      "sha256_10nov": "576a5b8ae0c316f3e85985e916fb3dd86d21d4d1e999bc5ffb0d4f9f5975688e",
+      "triangulos_10nov": 12,
+      "delta_envolvente_max_mm": 0.0
+    },
+    "pybullet_meshes/cad_actual/SpeakerCradleV23.stl": {
+      "sha256_9nov": "f6c1ef16487a3e3a0cfab26bae5f0f5051213a79c60477303e63cec65ec2bf4f",
+      "sha256_10nov": "01a31772c559b6d617275f00a50cb738d484b20cd170dc6565aba569370aa4e1",
+      "triangulos_10nov": 408,
+      "delta_envolvente_max_mm": 0.0101
+    },
+    "pybullet_meshes/cad_actual/SpeakerLidPostV23_1.stl": {
+      "sha256_9nov": "0554a39d9ba4cee6f0618dc9258684f0adc4229910efef0578f24e9b8da8a499",
+      "sha256_10nov": "14c2075d96889fd4644e704e9856eca30b8b4a31126bb29dcdafa2c4a7305c0d",
+      "triangulos_10nov": 218,
+      "delta_envolvente_max_mm": 0.0
+    },
+    "pybullet_meshes/cad_actual/SpeakerLidPostV23_2.stl": {
+      "sha256_9nov": "5e3984bf1064cc46a312faa373a76325e664e5da0c1a3bbb901b8f2f26cf36e0",
+      "sha256_10nov": "c76817307095885575143891d6a8eda18d57d649268a1ae83619060e84791897",
+      "triangulos_10nov": 218,
+      "delta_envolvente_max_mm": 0.0
+    },
+    "pybullet_meshes/cad_actual/SpeakerLidPostV23_3.stl": {
+      "sha256_9nov": "1e4995503925fd08ad0b758f7080d9d8a7bae0c418d17c35f817fd8f0b532e46",
+      "sha256_10nov": "458219426e706e779c4d130544d62fe612a90be2d35269ff0302f535427decc1",
+      "triangulos_10nov": 218,
+      "delta_envolvente_max_mm": 0.0
+    },
+    "pybullet_meshes/cad_actual/Tornillo_engranaje_servo.stl": {
+      "sha256_9nov": "50095eb4b51342fd788305e1c80ffc930fd023c4b8384285b665950183bdd51f",
+      "sha256_10nov": "80536c921e36db9e8614161d47c3a4a25c44dbc3185036bf97b7befe000ff320",
+      "triangulos_10nov": 404,
+      "delta_envolvente_max_mm": 0.0012
+    },
+    "pybullet_meshes/cad_actual/V50_AdafruitPCA9685_815_STEP_V23.stl": {
+      "sha256_9nov": "6898c28e06f39fe50fa43cc8db4e261db9419cd061279248ddd7b386f73824bb",
+      "sha256_10nov": "2bdbe2e5a708550c16ce03b5574b63d9ea656277dc7f12fb714a861462607634",
+      "triangulos_10nov": 52971,
+      "delta_envolvente_max_mm": 0.0
+    },
+    "pybullet_meshes/cad_actual/V50_FrontMicroBoss.stl": {
+      "sha256_9nov": "8135067545380d0bed9cccb45ae072cc2c6297a2d79fc9213ef96f1fec66694d",
+      "sha256_10nov": "7c1c454811740eaebb451d433b6c6fcd5738f0076f504d73ce18aaa8db33819d",
+      "triangulos_10nov": 200,
+      "delta_envolvente_max_mm": 0.0016
+    },
+    "pybullet_meshes/cad_actual/V50_FrontMicroCase.stl": {
+      "sha256_9nov": "b502571e90b795cd575c9e79d27387295232f491a54354d79ea913d02cd667ab",
+      "sha256_10nov": "847ac052d53f113409cebf271067d85eb38bf19cf1ac9c5f41c574d06749be5e",
+      "triangulos_10nov": 12,
+      "delta_envolvente_max_mm": 0.0
+    },
+    "pybullet_meshes/cad_actual/V50_FrontMicroEar1.stl": {
+      "sha256_9nov": "fb2ce65f288b358aa4ae85bf927173133c2adc3a5579f350c2d8fbefc6571411",
+      "sha256_10nov": "a5e3b6dd031da59fb554171bdf05630661fb825add2d5c31b442fb987bbb937d",
+      "triangulos_10nov": 220,
+      "delta_envolvente_max_mm": 0.0
+    },
+    "pybullet_meshes/cad_actual/V50_FrontMicroEar_1.stl": {
+      "sha256_9nov": "2805f2049967547670305f84de7b124eb3c7eba0e132f5144a284bc9eaf20f06",
+      "sha256_10nov": "0419643a93ec8716644f167949e9d61d1eba3053521905d9821ae086bd91c4c1",
+      "triangulos_10nov": 220,
+      "delta_envolvente_max_mm": 0.0
+    },
+    "pybullet_meshes/cad_actual/V50_FrontMicroHornArm.stl": {
+      "sha256_9nov": "b46d97d43020829f5c24af55cc2bbdf92978840051323768a05d1798ba28aada",
+      "sha256_10nov": "fb617e54a476cd63fcafd1247db4d789120183b4913f8fae4efeacf9e4b83341",
+      "triangulos_10nov": 428,
+      "delta_envolvente_max_mm": 0.0
+    },
+    "pybullet_meshes/cad_actual/V50_FrontMicroHornHub.stl": {
+      "sha256_9nov": "5a88f2bfb3c8083c5ec7770a4c94a798815ec5c65243e97cc06536cf0fc5eb74",
+      "sha256_10nov": "dd2234bbedad186f45ce5eddacecdbfc77c3372ec3536068a3858eeedd3d909d",
+      "triangulos_10nov": 200,
+      "delta_envolvente_max_mm": 0.0029
+    },
+    "pybullet_meshes/cad_actual/V50_FrontMicroLid.stl": {
+      "sha256_9nov": "19607c7c0b190a0e1df43ebf9c28f3f66ef354a10183dab8a4cda49672b61351",
+      "sha256_10nov": "259e308aaca4c2fb5e8d4c7c1cd22ea551390d5e3ebac1b29376a572d85264e9",
+      "triangulos_10nov": 12,
+      "delta_envolvente_max_mm": 0.0
+    },
+    "pybullet_meshes/cad_actual/V50_FrontMicroSpline.stl": {
+      "sha256_9nov": "f051d164910be51adf9114ea497ae9db24468d436f3807d1381d20360cf14549",
+      "sha256_10nov": "8704c84738be07b36e6fa99f9beea2c95c20ec187dce70c8a4c773eb715a0cbc",
+      "triangulos_10nov": 200,
+      "delta_envolvente_max_mm": 0.0012
+    },
+    "pybullet_meshes/cad_actual/V50_HipMotorPinionLeft.stl": {
+      "sha256_9nov": "955df52025436873985d469e4b80e9f3416b020e9ada01f361981c81bf05e398",
+      "sha256_10nov": "ffb3debd26ff9f8db9018a29ae0d1aff3cf080eb3792f14a3e6d3302587aaf37",
+      "triangulos_10nov": 1864,
+      "delta_envolvente_max_mm": 0.0
+    },
+    "pybullet_meshes/cad_actual/V50_HipMotorPinionRight.stl": {
+      "sha256_9nov": "eaaae9c32a7e90d6f1c491fc7823eba58d92cdfede7c93acdb38249e81e1a8ca",
+      "sha256_10nov": "aa0ed186ee2433708a9db83b6ced6c93b6cf88eb07044cf76f33ff4ed2122d00",
+      "triangulos_10nov": 1864,
+      "delta_envolvente_max_mm": 0.0
+    },
+    "pybullet_meshes/cad_actual/V50_HipServoLeftOutputLink.stl": {
+      "sha256_9nov": "f0d52402d3e6066e2e82df7af8fb4c72f61586998db4b2679e34f99dd8b47b12",
+      "sha256_10nov": "6740991ae6875412f057575f85160be44a6aecbd697b3c984ee8c60ea9997ca7",
+      "triangulos_10nov": 5762,
+      "delta_envolvente_max_mm": 0.0
+    },
+    "pybullet_meshes/cad_actual/V50_HipServoRightOutputLink.stl": {
+      "sha256_9nov": "8f3b178db0b952ef214257a6388b67713cf3c0f8091b94942aa45b22918190cf",
+      "sha256_10nov": "262b28773a7fe7ad480ca26e2ba0b33742183d5983b0c7d13650f9eb905b5562",
+      "triangulos_10nov": 6200,
+      "delta_envolvente_max_mm": 0.0
+    },
+    "pybullet_meshes/cad_actual/V50_MPU6050BoardV23.stl": {
+      "sha256_9nov": "2d9287e47d7ca19a4fb7b5ecb2f82cbaab99757b58c3067b197da53195c447c7",
+      "sha256_10nov": "a0dbe8c8b437212e043fc960b840ed236911c2a757cf223a029f2db2b2f075c5",
+      "triangulos_10nov": 428,
+      "delta_envolvente_max_mm": 0.0
+    },
+    "pybullet_meshes/cad_actual/V50_PCA9685ServoPlugHipRight.stl": {
+      "sha256_9nov": "f92149d2075f7afe58931407907aa59231b02a3d4348161e44be661455854f3a",
+      "sha256_10nov": "1f232b11053ffdd56657eb86213e18fb62a087ce6adce53edd9b267a01eb58f8",
+      "triangulos_10nov": 12,
+      "delta_envolvente_max_mm": 0.0
+    },
+    "pybullet_meshes/cad_actual/V50_PiCameraBoardV24.stl": {
+      "sha256_9nov": "751edeb193aef904ab20bf0b5e009ab34420f4b5011b1c00b2ad3c3c82dc6463",
+      "sha256_10nov": "f31527cc7369cfcfe6836d53c6a733a438e42086f715dddf8769be3f98240132",
+      "triangulos_10nov": 12,
+      "delta_envolvente_max_mm": 0.0
+    },
+    "pybullet_meshes/cad_actual/V50_PiCameraLensV24.stl": {
+      "sha256_9nov": "986581344a25fe76fd0fb8971f1f11f8a1b3470d2f106d08ac01ee2e4073d1c4",
+      "sha256_10nov": "c3cbbc1883256f9c00bdea0d959b4517341fcc423583e1cc1ccc9cc4fab90361",
+      "triangulos_10nov": 404,
+      "delta_envolvente_max_mm": 0.0026
+    },
+    "pybullet_meshes/cad_actual/V50_Pololu951RetractV24.stl": {
+      "sha256_9nov": "8d61986aa87d9670e0006ac011c42caa2b256371a075b27974a90732c4e01aab",
+      "sha256_10nov": "62f9ec82c458d7cd355ec322755d381a16fbc5a317f40454dd138541bb85d42d",
+      "triangulos_10nov": 6114,
+      "delta_envolvente_max_mm": 0.002
+    },
+    "pybullet_meshes/cad_actual/V50_RaspberryPi4B_STEP_V23.stl": {
+      "sha256_9nov": "9d977a50d99f77a84257190bc855e29b8f3d946e74ccc8c4a74e43f98331a551",
+      "sha256_10nov": "f85ea46a5cec2f9f91494f433b3b49c1e89787a496e1d769e4423e33c1d407e8",
+      "triangulos_10nov": 22236,
+      "delta_envolvente_max_mm": 0.0
+    },
+    "pybullet_meshes/cad_actual/V50_Speaker1890V23.stl": {
+      "sha256_9nov": "b6b6ab263eb30aeff5ad7ef6368efe819b244331be43c700d99152594e8009dd",
+      "sha256_10nov": "61d7acfe6ee6cd5aaf8ae591adc40d06d838738dee8fae53e2aae2d8be2a3f12",
+      "triangulos_10nov": 222,
+      "delta_envolvente_max_mm": 0.0093
+    },
+    "pybullet_meshes/cad_actual/bateria_lipo_1100.stl": {
+      "sha256_9nov": "1d3a56f5d36335b62eb41c999ddad8f5b494bb3411f0526081d61ccd4f8e0030",
+      "sha256_10nov": "58e6f90268eb65ad19b5af72f4aa676136f0a03d9e16fae93159bed0aa7507ed",
+      "triangulos_10nov": 12,
+      "delta_envolvente_max_mm": 0.0
+    },
+    "pybullet_meshes/cad_actual/bola_0.stl": {
+      "sha256_9nov": "719c805f2a34ff987dcc5fb7c0798323d0de8299600993af59d3aceb513928f5",
+      "sha256_10nov": "9d8fef67cf22301321bafdd4296e7d1ab27ead08786f0d73be05ac94a19f095b",
+      "triangulos_10nov": 1260,
+      "delta_envolvente_max_mm": 0.007
+    },
+    "pybullet_meshes/cad_actual/bola_1.stl": {
+      "sha256_9nov": "808612a5020880a8976199b9ee52565d7ab49c3e50a915eaf1b06fb1bcf85e1c",
+      "sha256_10nov": "cdd4b4d69227f188d2d002e27b2e2b95425cdb0a27d5289bd9dbf77b240e2d3f",
+      "triangulos_10nov": 1260,
+      "delta_envolvente_max_mm": 0.007
+    },
+    "pybullet_meshes/cad_actual/chasis_r3.stl": {
+      "sha256_9nov": "0b412e82935a73aff6c2e6c2f6d820ec12dddb85b43ffaa3b5336ee277335b39",
+      "sha256_10nov": "e790c34b23d76a67aa58e9816ecec0865783dfb2c88f9012fcd9704db3bef8dd",
+      "triangulos_10nov": 19420,
+      "delta_envolvente_max_mm": 0.0
+    },
+    "pybullet_meshes/cad_actual/derecha_KneeRightBoss.stl": {
+      "sha256_9nov": "c47af5667ce575241114ac5b464d429fab3b4d115c4e5bc6bf8308444022006b",
+      "sha256_10nov": "92278d4eb998443d15a60e6af47584b982d1a7ef822347d3c1af15861968a4ad",
+      "triangulos_10nov": 200,
+      "delta_envolvente_max_mm": 0.0036
+    },
+    "pybullet_meshes/cad_actual/derecha_KneeRightCableExit.stl": {
+      "sha256_9nov": "41b535f2bb08948cc47e0a43391fc0ce223bbda549c9c0b0a4122603bc16cbde",
+      "sha256_10nov": "b287c65f9210e5ac5d79241db718ab25d607fd0334d1f989a81e0a825f51356d",
+      "triangulos_10nov": 12,
+      "delta_envolvente_max_mm": 0.0
+    },
+    "pybullet_meshes/cad_actual/derecha_KneeRightCase.stl": {
+      "sha256_9nov": "76a0cd3e0542f9ba88905db649e4a006e0d94bb3e876befd19deaf7b7e89224f",
+      "sha256_10nov": "00f28b31585424f710cc7b71a3bf95338c1149c2a2278ee1e8abf6435dee318f",
+      "triangulos_10nov": 12,
+      "delta_envolvente_max_mm": 0.0
+    },
+    "pybullet_meshes/cad_actual/derecha_KneeRightMountEars.stl": {
+      "sha256_9nov": "7b1879224fd76edbabed40ce7341196daa1b01ac287b73e395a2129ce514059b",
+      "sha256_10nov": "80308d971610d185279bb1f8d327236c2606c04c19545a8cbeaa4fb5f9b50600",
+      "triangulos_10nov": 856,
+      "delta_envolvente_max_mm": 0.0
+    },
+    "pybullet_meshes/cad_actual/derecha_KneeRightSpline25T.stl": {
+      "sha256_9nov": "497e4490a7ff2fba774269139be30bd1b9aba4852bd8d78c333100f215e5cb41",
+      "sha256_10nov": "390b9c6462b05bcf819f1de2dcf90c935226c1e5f6e4ba7a0209a06dff8a1287",
+      "triangulos_10nov": 604,
+      "delta_envolvente_max_mm": 0.0
+    },
+    "pybullet_meshes/cad_actual/derecha_arandela_engranaje.stl": {
+      "sha256_9nov": "08f59322e4d93515ffc16afa1e44f3f9aa5cf2dde65093aa3b92c6fcff1d2796",
+      "sha256_10nov": "48b992a0588ff72271e516dc2818a71d768776bb5f806710bc875183d6827e94",
+      "triangulos_10nov": 228,
+      "delta_envolvente_max_mm": 0.0063
+    },
+    "pybullet_meshes/cad_actual/derecha_casquillo_exterior.stl": {
+      "sha256_9nov": "99eae73f1e3b2346e79269287056461c15d2358e5d3160313448902a788c4d75",
+      "sha256_10nov": "e8c5fdc3fc5f61a391934dcdc59000264b6b7ad840adeee908bee16b70955a2f",
+      "triangulos_10nov": 432,
+      "delta_envolvente_max_mm": 0.0057
+    },
+    "pybullet_meshes/cad_actual/derecha_casquillo_interior.stl": {
+      "sha256_9nov": "3473ddd18de4d32fa63d35908996f2956ed65d7f73fbdf064dd1379700ee8bcc",
+      "sha256_10nov": "654bfa5e7a3254d0d0d853d3f9473a717228eac15666a59ed73d739532628797",
+      "triangulos_10nov": 432,
+      "delta_envolvente_max_mm": 0.0057
+    },
+    "pybullet_meshes/cad_actual/derecha_eje.stl": {
+      "sha256_9nov": "56656ae2b5feed3ae705787264ec376020fb5677728d6e93128a6e6388ed664f",
+      "sha256_10nov": "22d5cafb16c555e42ba6fd6c4c5b21ed04a3cad318fb95f6b80ddadd6cda5d32",
+      "triangulos_10nov": 452,
+      "delta_envolvente_max_mm": 0.0
+    },
+    "pybullet_meshes/cad_actual/derecha_engranaje.stl": {
+      "sha256_9nov": "ba5ce3502bb016927ba45b5ac86421c37ceb3366b0f62b8e4c33e7009fbc5885",
+      "sha256_10nov": "a0fc0a841aba73ac79603057904f9db5f42722dd25bdff84305b772504752f5d",
+      "triangulos_10nov": 6936,
+      "delta_envolvente_max_mm": 0.0
+    },
+    "pybullet_meshes/cad_actual/derecha_pie.stl": {
+      "sha256_9nov": "f9c262974dc27fcb75d14d927b8562ce64979bfc7c743f611a2f6bad0d55c170",
+      "sha256_10nov": "52653d443f36edfb4c005daf159d75fb1fd6931f2e696b653a91705fe75a20eb",
+      "triangulos_10nov": 1748,
+      "delta_envolvente_max_mm": 1.8835
+    },
+    "pybullet_meshes/cad_actual/derecha_pierna_inferior.stl": {
+      "sha256_9nov": "0648fff986c329b9abb7b5f4d26de8154fa8be1ee9ef93f59a1539a00c580ab9",
+      "sha256_10nov": "e6e0654217e7b2d9efbb9afd7eee65a56c690038fc20388a2ae1b576d9a86171",
+      "triangulos_10nov": 1264,
+      "delta_envolvente_max_mm": 2.5396
+    },
+    "pybullet_meshes/cad_actual/derecha_pierna_superior.stl": {
+      "sha256_9nov": "bc8a92596049db476913b6a79191b242b4476101566ec9d548996eac21de6d46",
+      "sha256_10nov": "4c87f59d29f5ade255ce911e034f6051196916bf694c37db710db6c8f404779d",
+      "triangulos_10nov": 10378,
+      "delta_envolvente_max_mm": 0.01
+    },
+    "pybullet_meshes/cad_actual/derecha_pinon_motor.stl": {
+      "sha256_9nov": "0fa8a6990ce8076e871a6a28012d1e2ef271d303a4efb4a84a5d81fe822c2918",
+      "sha256_10nov": "fbd6870a9d8c9e7a3c19c290e8b0197b63e29a1096250161694033e02a95212a",
+      "triangulos_10nov": 2390,
+      "delta_envolvente_max_mm": 0.0
+    },
+    "pybullet_meshes/cad_actual/derecha_retencion_eje.stl": {
+      "sha256_9nov": "1c6f88ae2d6247926664444353d897aa5c4772aacf9b0db1d035e1bc66a434bc",
+      "sha256_10nov": "2ac88870fdac944309609eae48b09ccd4617138ff8f0f5e9ffcde16cd2b647b4",
+      "triangulos_10nov": 408,
+      "delta_envolvente_max_mm": 0.0047
+    },
+    "pybullet_meshes/cad_actual/derecha_suela.stl": {
+      "sha256_9nov": "88cd2290b25b79d8368422265cba95e0abc0e9e23b41bbbbbee9bbb5e9cd2134",
+      "sha256_10nov": "034e2d64c3cd341b744fa269cbb7fe3fe8e97801cf4b85949f5c3a0840e9d29f",
+      "triangulos_10nov": 1480,
+      "delta_envolvente_max_mm": 0.0
+    },
+    "pybullet_meshes/cad_actual/derecha_tapa_pinon.stl": {
+      "sha256_9nov": "b9ccfd70f5f74a139658254a37ad5a0198b685687b35f0eedb861906080d5011",
+      "sha256_10nov": "210d302c0751eb69025d42bcffdbf78981c99003ade21fcea3343855bc53085d",
+      "triangulos_10nov": 2760,
+      "delta_envolvente_max_mm": 0.0
+    },
+    "pybullet_meshes/cad_actual/geometria_soporte_eje_exterior.stl": {
+      "sha256_9nov": "e06efdedaaa4e67f8876ef9ed8bd83b428abb8d338befc70e3380ceee6f7ac80",
+      "sha256_10nov": "d4214abe3cae553975f944da1b53e29f08fd2f23515f037e1765f4ab01641912",
+      "triangulos_10nov": 956,
+      "delta_envolvente_max_mm": 0.0
+    },
+    "pybullet_meshes/cad_actual/geometria_soporte_eje_interior.stl": {
+      "sha256_9nov": "05d35fd5c6aaabae9c939c7803a4c9d412605ec51416d67eba5b92b4d616e023",
+      "sha256_10nov": "699563b7340bd1ee59d0e6af48bc3ee7c1447f0e34a9dfa35cec3f9e7a3074ba",
+      "triangulos_10nov": 1792,
+      "delta_envolvente_max_mm": 0.0
+    },
+    "pybullet_meshes/cad_actual/izquierda_KneeLeftBoss.stl": {
+      "sha256_9nov": "1f43ad4f461fce4f7193bf6da9175bb60ff659293b8b23133d1f7898717bb7c2",
+      "sha256_10nov": "1b3fc91e81793e38e50ef34de02afeefb044bdcc47ed6213fa185afdc1bc7022",
+      "triangulos_10nov": 200,
+      "delta_envolvente_max_mm": 0.0036
+    },
+    "pybullet_meshes/cad_actual/izquierda_KneeLeftCableExit.stl": {
+      "sha256_9nov": "c011b45b0e2fd135e5d01c89ab025bc2b123362925a85efe2967b1f6de5df079",
+      "sha256_10nov": "788929377c327590ed2d1e25f1f05dbfad495e6991d00ab8fe3c4e068b3d1638",
+      "triangulos_10nov": 12,
+      "delta_envolvente_max_mm": 0.0
+    },
+    "pybullet_meshes/cad_actual/izquierda_KneeLeftCase.stl": {
+      "sha256_9nov": "a48f7187506082e657549b0f691016b57bcd85a9a12a231d06c91f3eb82d65d7",
+      "sha256_10nov": "885fb1d09515ed205921fc840c2b6eedbaf03387f1cab72bfbac1ca9743524ee",
+      "triangulos_10nov": 12,
+      "delta_envolvente_max_mm": 0.0
+    },
+    "pybullet_meshes/cad_actual/izquierda_KneeLeftMountEars.stl": {
+      "sha256_9nov": "64f7ad9ec5741cb95df25af17c256bc18b3551bf60e5920ab519b2ad2e38f496",
+      "sha256_10nov": "3422c68f51cfad08cafe6ba6bd5e273e9a52a25886f459173583978ce066552b",
+      "triangulos_10nov": 856,
+      "delta_envolvente_max_mm": 0.0
+    },
+    "pybullet_meshes/cad_actual/izquierda_KneeLeftSpline25T.stl": {
+      "sha256_9nov": "efa13211c26189f69e36907c4252e4309d9cd46dd050e1c1c9dd2a4c56ab37da",
+      "sha256_10nov": "9785f1fb374df0bb2d4b4d86aaf2f714460b9949df7ac2c2d2dffd65a007922c",
+      "triangulos_10nov": 604,
+      "delta_envolvente_max_mm": 0.0
+    },
+    "pybullet_meshes/cad_actual/izquierda_arandela_engranaje.stl": {
+      "sha256_9nov": "38fed19dc79bbae1bbd8c58a0e576b1282d3d7a85f842ec4a7a9aaf22e78eae8",
+      "sha256_10nov": "b8db4780280ab2adf1d018e518cb62664494b7005ea2a0596d313a1f3c544b83",
+      "triangulos_10nov": 228,
+      "delta_envolvente_max_mm": 0.0063
+    },
+    "pybullet_meshes/cad_actual/izquierda_casquillo_exterior.stl": {
+      "sha256_9nov": "1fc7d106598a48ecfd7d100ff9b8e6b6dcbea6b288688963437bf0f59e6c5696",
+      "sha256_10nov": "4a1a75f2cc0fe9580140c9399f55e7d0a4a2cadc24f4e7453144dc8558c0dd8f",
+      "triangulos_10nov": 432,
+      "delta_envolvente_max_mm": 0.0057
+    },
+    "pybullet_meshes/cad_actual/izquierda_casquillo_interior.stl": {
+      "sha256_9nov": "f2bb34b500a701a7d5b579b083d5321dd67bc6ffaf503cab0ed47e7db11927ce",
+      "sha256_10nov": "6c48ccacba0b12702b7d1fc80d9f0c435c9fc74443d7d05d3a2f80f96e73c6c0",
+      "triangulos_10nov": 432,
+      "delta_envolvente_max_mm": 0.0057
+    },
+    "pybullet_meshes/cad_actual/izquierda_eje.stl": {
+      "sha256_9nov": "95f5b5b8134d9dcd7b8b60ae01414ab4aad89f997922a9db4cb3220140b783db",
+      "sha256_10nov": "7ba2ecdbe92241a2df2b29bc42e27b85a3bb52b77ffa05a2fbd84ee1cf981578",
+      "triangulos_10nov": 452,
+      "delta_envolvente_max_mm": 0.0
+    },
+    "pybullet_meshes/cad_actual/izquierda_engranaje.stl": {
+      "sha256_9nov": "9567b4a39d2aa2c91561ced72caa00298fdcc3b4519be918232a0dea86730939",
+      "sha256_10nov": "66948b7c8d99d9219be2369da654c9ba55045045fa2312c4362278e221d39110",
+      "triangulos_10nov": 6936,
+      "delta_envolvente_max_mm": 0.0
+    },
+    "pybullet_meshes/cad_actual/izquierda_pie.stl": {
+      "sha256_9nov": "a0b424fe52d7eaf6aad7a8158fd51586f48b364b10edda6d8912bfa8cc8dc7ac",
+      "sha256_10nov": "4f43d7b6ce2b52bc75deacdcf21142e0d72386fbc4e9198d6de2f56948b60d76",
+      "triangulos_10nov": 1748,
+      "delta_envolvente_max_mm": 1.8835
+    },
+    "pybullet_meshes/cad_actual/izquierda_pierna_inferior.stl": {
+      "sha256_9nov": "dd57ac5cbf9fe35a4b47ab02bb84ca061840f11683525680026f194db3faf137",
+      "sha256_10nov": "53d3781060bdfc3c7c51248c0fdbe633490c9c397d51c40d4ba0c000bd559a5d",
+      "triangulos_10nov": 1264,
+      "delta_envolvente_max_mm": 2.5396
+    },
+    "pybullet_meshes/cad_actual/izquierda_pierna_superior.stl": {
+      "sha256_9nov": "80cf2f15963515b7d931d8ff7adb1d42663ab2b03b88d60ac9070c7c99d44614",
+      "sha256_10nov": "968e8df12a7e98243e4920a832d63e98dcafa5803e13dc168be234cf0214e6a0",
+      "triangulos_10nov": 10324,
+      "delta_envolvente_max_mm": 0.01
+    },
+    "pybullet_meshes/cad_actual/izquierda_pinon_motor.stl": {
+      "sha256_9nov": "1b98e18ed618eb50ebd48b16b5590cea82f80e6df18632c2311dfaa6e789b2e7",
+      "sha256_10nov": "f858721e3d5444442db136ad6af2da456469ef480a5e6fdc33c7005dfa2128f9",
+      "triangulos_10nov": 2390,
+      "delta_envolvente_max_mm": 0.0
+    },
+    "pybullet_meshes/cad_actual/izquierda_retencion_eje.stl": {
+      "sha256_9nov": "9ef53f724a31cb9fedae6ed28fb111332ee08673236c54f0365978c9a9b1803a",
+      "sha256_10nov": "7f3291f971aa3150ef46b16a486dd1509d6f4c5c243f0f17dc53c9916a4093b2",
+      "triangulos_10nov": 408,
+      "delta_envolvente_max_mm": 0.0047
+    },
+    "pybullet_meshes/cad_actual/izquierda_suela.stl": {
+      "sha256_9nov": "ee73bbc07c70e79d0b3ee4308451f7e98f015b7307626bf006ab0b9ba63ceb50",
+      "sha256_10nov": "65fea329833f2f0f3199adc716087df7d7780f251252d80d9371fe69c2360deb",
+      "triangulos_10nov": 1480,
+      "delta_envolvente_max_mm": 0.0
+    },
+    "pybullet_meshes/cad_actual/izquierda_tapa_pinon.stl": {
+      "sha256_9nov": "46abcd490f3952a3c8427b898306feaf6239bac204ab825b91598238c0c22781",
+      "sha256_10nov": "95c2e3ad8483be09917e98e781f3be86a7094621369e475eec153cd42494be84",
+      "triangulos_10nov": 2760,
+      "delta_envolvente_max_mm": 0.0
+    },
+    "pybullet_meshes/cad_actual/llave_cadera_derecha.stl": {
+      "sha256_9nov": "107fe81521a3f8ad0753df2905e56e26c1c5ac50f091104f7151c99eeba5970d",
+      "sha256_10nov": "16e7f29ca996ab947275dc66f9de4f7b449e1c1cb3a936de32e20263eb7c4ea3",
+      "triangulos_10nov": 156,
+      "delta_envolvente_max_mm": 0.0
+    },
+    "pybullet_meshes/cad_actual/llave_cadera_izquierda.stl": {
+      "sha256_9nov": "72f866bff339f0c3616333062f1e04f2d36b34d64536dd92bf238478cacccc04",
+      "sha256_10nov": "ad512e92511b29fb53082e5a9484a0cf3166219ad166ca61e29beb4985fe7bcb",
+      "triangulos_10nov": 156,
+      "delta_envolvente_max_mm": 0.0
+    },
+    "pybullet_meshes/cad_actual/soporte_nuevo_derecho.stl": {
+      "sha256_9nov": "22162254f6dcf8ae830e7de8bcc39b7b8acf3f8a70493112348052acdf63467b",
+      "sha256_10nov": "f0d0afbfe10e8374d031ae8fe761425e7c78ae73d92902b576d0de86a23e6348",
+      "triangulos_10nov": 488,
+      "delta_envolvente_max_mm": 0.0
+    },
+    "pybullet_meshes/cad_actual/soporte_nuevo_izquierdo.stl": {
+      "sha256_9nov": "5f671327ae8a1d5d727a856b13916cbe9180ce59cadeda1d187bb22625d2013d",
+      "sha256_10nov": "23920616be8bbcae33f63e97582db1ae75f5408099f755f4a8741597b7516e4d",
+      "triangulos_10nov": 444,
+      "delta_envolvente_max_mm": 0.0
+    },
+    "pybullet_meshes/cad_actual/soporte_pi_bateria.stl": {
+      "sha256_9nov": "e745bdb675b4820dba28712966b4553c27e78127004f53173eca66f391018a0f",
+      "sha256_10nov": "9257bbdf3b938e0c06ee359139c2b8ad223dda25f669a601771efccf58874399",
+      "triangulos_10nov": 2798,
+      "delta_envolvente_max_mm": 0.0
+    }
+  },
+  "observacion": "Los hashes son diferentes también por la regeneración del mallado. No representan automáticamente 101 cambios mecánicos."
+}

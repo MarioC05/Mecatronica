@@ -1,0 +1,302 @@
+[
+  {
+    "id": "ELT-001",
+    "max_surface_distance_mm": 1.7147461996466868e-06,
+    "p95_surface_distance_mm": 1.5399006951941911e-06,
+    "volume_error": 0.00018321014256609774
+  },
+  {
+    "id": "ELT-002",
+    "max_surface_distance_mm": 3.574968645202695e-06,
+    "p95_surface_distance_mm": 3.023607043671785e-06,
+    "volume_error": 0.0002319416982502554
+  },
+  {
+    "id": "ELT-003",
+    "max_surface_distance_mm": 2.153948789316583e-06,
+    "p95_surface_distance_mm": 1.562737149517065e-06,
+    "volume_error": 0.00026218049209594617
+  },
+  {
+    "id": "ELT-004",
+    "max_surface_distance_mm": 3.626309686634795e-06,
+    "p95_surface_distance_mm": 2.5005550435997577e-06,
+    "volume_error": 0.00020459925191868873
+  },
+  {
+    "id": "ELT-005",
+    "max_surface_distance_mm": 2.1539486773880352e-06,
+    "p95_surface_distance_mm": 1.5160859092897465e-06,
+    "volume_error": 0.00022929483049841822
+  },
+  {
+    "id": "ELT-006",
+    "max_surface_distance_mm": 2.83224101787579e-06,
+    "p95_surface_distance_mm": 2.1907411772856117e-06,
+    "volume_error": 0.00023000867196865734
+  },
+  {
+    "id": "ELT-007",
+    "max_surface_distance_mm": 1.6733519296116863e-06,
+    "p95_surface_distance_mm": 1.5723351186568038e-06,
+    "volume_error": 0.0002645702159349931
+  },
+  {
+    "id": "ELT-008",
+    "max_surface_distance_mm": 2.19768543857896e-06,
+    "p95_surface_distance_mm": 1.650215024720234e-06,
+    "volume_error": 0.00020893435940775657
+  },
+  {
+    "id": "ELT-009",
+    "max_surface_distance_mm": 1.9276814561584196e-06,
+    "p95_surface_distance_mm": 1.4049906901653933e-06,
+    "volume_error": 0.0002390286756437796
+  },
+  {
+    "id": "ELT-010",
+    "max_surface_distance_mm": 5.466918497491787e-06,
+    "p95_surface_distance_mm": 5.390837433179042e-06,
+    "volume_error": 0.00011482658594647446
+  },
+  {
+    "id": "ELT-011",
+    "max_surface_distance_mm": 2.3115435959574484e-06,
+    "p95_surface_distance_mm": 1.3156030324585673e-06,
+    "volume_error": 6.976982443466147e-05
+  },
+  {
+    "id": "ELT-012",
+    "max_surface_distance_mm": 3.548241377668562e-06,
+    "p95_surface_distance_mm": 3.4228770449359774e-06,
+    "volume_error": 1.4879868669448143e-05
+  },
+  {
+    "id": "ELT-013",
+    "max_surface_distance_mm": 9.34406183267381e-07,
+    "p95_surface_distance_mm": 5.225321302219925e-07,
+    "volume_error": 2.2246627285251917e-06
+  },
+  {
+    "id": "ELT-014",
+    "max_surface_distance_mm": 2.2250705193955515e-07,
+    "p95_surface_distance_mm": 2.1079829421408209e-07,
+    "volume_error": 1.2406548333569945e-05
+  },
+  {
+    "id": "ELT-015",
+    "max_surface_distance_mm": 9.217400384018814e-08,
+    "p95_surface_distance_mm": 7.734464998415124e-08,
+    "volume_error": 2.3997104563268577e-05
+  },
+  {
+    "id": "ELT-016",
+    "max_surface_distance_mm": 6.992753628386273e-07,
+    "p95_surface_distance_mm": 6.21733369762181e-07,
+    "volume_error": 0.0008374344706341531
+  },
+  {
+    "id": "ELT-017",
+    "max_surface_distance_mm": 6.992753637499521e-07,
+    "p95_surface_distance_mm": 5.912625503120923e-07,
+    "volume_error": 0.0008366479790635675
+  },
+  {
+    "id": "ELT-018",
+    "max_surface_distance_mm": 8.654555837237879e-07,
+    "p95_surface_distance_mm": 8.145716303804007e-07,
+    "volume_error": 5.813604819473687e-06
+  },
+  {
+    "id": "ELT-019",
+    "max_surface_distance_mm": 1.26016449114703e-06,
+    "p95_surface_distance_mm": 1.0791032615569655e-06,
+    "volume_error": 0.00035317413622310603
+  },
+  {
+    "id": "ELT-020",
+    "max_surface_distance_mm": 5.76171273920773e-07,
+    "p95_surface_distance_mm": 4.5027452249344546e-07,
+    "volume_error": 0.00011256702758225904
+  },
+  {
+    "id": "ELT-021",
+    "max_surface_distance_mm": 6.992753637499521e-07,
+    "p95_surface_distance_mm": 6.217333697265046e-07,
+    "volume_error": 0.0008338468549940678
+  },
+  {
+    "id": "ELT-022",
+    "max_surface_distance_mm": 6.992753628386273e-07,
+    "p95_surface_distance_mm": 5.912625503440624e-07,
+    "volume_error": 0.0008379953482194197
+  },
+  {
+    "id": "ELT-023",
+    "max_surface_distance_mm": 8.215795024427428e-07,
+    "p95_surface_distance_mm": 7.688345126315772e-07,
+    "volume_error": 4.538293823101494e-06
+  },
+  {
+    "id": "ELT-024",
+    "max_surface_distance_mm": 1.2963828830274818e-06,
+    "p95_surface_distance_mm": 7.163578384819226e-07,
+    "volume_error": 0.00035521808191277477
+  },
+  {
+    "id": "ELT-025",
+    "max_surface_distance_mm": 5.947621048373009e-07,
+    "p95_surface_distance_mm": 5.455381775366079e-07,
+    "volume_error": 0.00011234252506729673
+  },
+  {
+    "id": "ELT-026",
+    "max_surface_distance_mm": 8.28365941423147e-07,
+    "p95_surface_distance_mm": 6.449326383829944e-07,
+    "volume_error": 0.000660769079491758
+  },
+  {
+    "id": "ELT-027",
+    "max_surface_distance_mm": 7.683265113344124e-07,
+    "p95_surface_distance_mm": 6.974489465960687e-07,
+    "volume_error": 6.0841128577375535e-05
+  },
+  {
+    "id": "ELT-028",
+    "max_surface_distance_mm": 3.5543439400332343e-06,
+    "p95_surface_distance_mm": 2.570790435749047e-06,
+    "volume_error": 5.750129268754521e-05
+  },
+  {
+    "id": "ELT-029",
+    "max_surface_distance_mm": 3.0251521705712803e-06,
+    "p95_surface_distance_mm": 2.3624502898228436e-06,
+    "volume_error": 5.3829671209565795e-05
+  },
+  {
+    "id": "ELT-030",
+    "max_surface_distance_mm": 4.1701030132754953e-07,
+    "p95_surface_distance_mm": 3.6481305201778785e-07,
+    "volume_error": 0.00041775369496715184
+  },
+  {
+    "id": "ELT-031",
+    "max_surface_distance_mm": 4.4113800608733583e-07,
+    "p95_surface_distance_mm": 3.5796032147644657e-07,
+    "volume_error": 0.00014453660615739962
+  },
+  {
+    "id": "ELT-032",
+    "max_surface_distance_mm": 4.542283477876316e-07,
+    "p95_surface_distance_mm": 4.0363948882017684e-07,
+    "volume_error": 0.00016863914383804095
+  },
+  {
+    "id": "ELT-033",
+    "max_surface_distance_mm": 8.28365941423147e-07,
+    "p95_surface_distance_mm": 6.449326383829944e-07,
+    "volume_error": 0.0006606617838796079
+  },
+  {
+    "id": "ELT-034",
+    "max_surface_distance_mm": 7.751774156957811e-07,
+    "p95_surface_distance_mm": 6.905168071198814e-07,
+    "volume_error": 6.714255961555468e-05
+  },
+  {
+    "id": "ELT-035",
+    "max_surface_distance_mm": 4.8822626079937994e-06,
+    "p95_surface_distance_mm": 2.766010796943495e-06,
+    "volume_error": 5.573147264237946e-05
+  },
+  {
+    "id": "ELT-036",
+    "max_surface_distance_mm": 5.192641848878971e-06,
+    "p95_surface_distance_mm": 4.700081845813121e-06,
+    "volume_error": 2.9298004895285037e-05
+  },
+  {
+    "id": "ELT-037",
+    "max_surface_distance_mm": 4.1701030132754953e-07,
+    "p95_surface_distance_mm": 3.6481305201778785e-07,
+    "volume_error": 0.0004173696475262001
+  },
+  {
+    "id": "ELT-038",
+    "max_surface_distance_mm": 5.565385413149166e-07,
+    "p95_surface_distance_mm": 4.2879003958889865e-07,
+    "volume_error": 0.00014224230348153133
+  },
+  {
+    "id": "ELT-039",
+    "max_surface_distance_mm": 4.976719568240058e-07,
+    "p95_surface_distance_mm": 4.802019555032425e-07,
+    "volume_error": 0.0001738892835723189
+  },
+  {
+    "id": "ELT-040",
+    "max_surface_distance_mm": 5.18805871461114e-07,
+    "p95_surface_distance_mm": 3.8346390783348604e-07,
+    "volume_error": 2.8569855671430453e-05
+  },
+  {
+    "id": "ELT-041",
+    "max_surface_distance_mm": 4.1155436769963234e-07,
+    "p95_surface_distance_mm": 3.165323444537303e-07,
+    "volume_error": 0.0004636562627213842
+  },
+  {
+    "id": "ELT-042",
+    "max_surface_distance_mm": 3.275818610749144e-07,
+    "p95_surface_distance_mm": 3.0616901302608413e-07,
+    "volume_error": 0.00046328919940060267
+  },
+  {
+    "id": "ELT-043",
+    "max_surface_distance_mm": 5.426626374383836e-07,
+    "p95_surface_distance_mm": 4.5993152493467316e-07,
+    "volume_error": 0.000472515821676165
+  },
+  {
+    "id": "ELT-044",
+    "max_surface_distance_mm": 7.852500615517822e-07,
+    "p95_surface_distance_mm": 5.513364827389606e-07,
+    "volume_error": 0.00048222436288011263
+  },
+  {
+    "id": "ELT-045",
+    "max_surface_distance_mm": 6.900752047485247e-07,
+    "p95_surface_distance_mm": 6.003955777664203e-07,
+    "volume_error": 0.0004755159865865499
+  },
+  {
+    "id": "ELT-046",
+    "max_surface_distance_mm": 6.966338604299236e-07,
+    "p95_surface_distance_mm": 6.079327817341293e-07,
+    "volume_error": 0.0004746433892349541
+  },
+  {
+    "id": "ELT-047",
+    "max_surface_distance_mm": 0.0004188462660512565,
+    "p95_surface_distance_mm": 0.0003008022713741311,
+    "volume_error": 0.0002975171974089609
+  },
+  {
+    "id": "ELT-048",
+    "max_surface_distance_mm": 1.743649853024247e-06,
+    "p95_surface_distance_mm": 7.772409860836605e-07,
+    "volume_error": 1.7931529113421636e-06
+  },
+  {
+    "id": "ELT-049",
+    "max_surface_distance_mm": 9.1597862279122e-07,
+    "p95_surface_distance_mm": 7.336736433691948e-07,
+    "volume_error": 1.8309793296770002e-06
+  },
+  {
+    "id": "ELT-050",
+    "max_surface_distance_mm": 4.800161834010418e-07,
+    "p95_surface_distance_mm": 3.2013771454192096e-07,
+    "volume_error": 5.933832345158433e-07
+  }
+]

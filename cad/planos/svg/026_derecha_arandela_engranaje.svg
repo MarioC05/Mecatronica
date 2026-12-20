@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 297 210"><rect width="297" height="210" fill="white"/><g font-family="DejaVu Sans, sans-serif"><rect x="7" y="7" width="283" height="196" fill="none" stroke="#263b48" stroke-width="0.35"/><text x="12" y="15" font-size="3.3" text-anchor="start" font-weight="bold" fill="#182a36" stroke="none">ELTRONICO / DESPIECE Y REPUESTOS</text><text x="285" y="15" font-size="3.8" text-anchor="end" font-weight="bold" fill="#182a36" stroke="none">ELT-026</text><text x="12" y="22" font-size="3.7" text-anchor="start" font-weight="bold" fill="#182a36" stroke="none">derecha arandela engranaje</text><path d="M7,26 L290,26" fill="none" stroke="#263b48" stroke-width="0.18"/><text x="12" y="31" font-size="2.5" text-anchor="start" font-weight="normal" fill="#182a36" stroke="none">Repuesto catalogado</text><text x="86" y="37" font-size="2.5" text-anchor="middle" font-weight="normal" fill="#182a36" stroke="none">PLANTA</text><text x="86" y="106" font-size="2.5" text-anchor="middle" font-weight="normal" fill="#182a36" stroke="none">ALZADO</text><text x="225" y="37" font-size="2.5" text-anchor="middle" font-weight="normal" fill="#182a36" stroke="none">PERFIL</text><text x="225" y="106" font-size="2.5" text-anchor="middle" font-weight="normal" fill="#182a36" stroke="none">ISOMETRICA</text><path d="M7,164 L290,164" fill="none" stroke="#263b48" stroke-width="0.18"/><text x="12" y="170" font-size="2.3" text-anchor="start" font-weight="normal" fill="#182a36" stroke="none">Unidades: mm  |  Cotas nominales del CAD, sin tolerancias asignadas  |  Proyeccion: tercer diedro</text><text x="12" y="175" font-size="2.3" text-anchor="start" font-weight="normal" fill="#182a36" stroke="none">Envolvente local: 19 x 19 x 0.4 mm. Los diametros marcados corresponden a aristas visibles.</text><text x="12" y="180" font-size="2.4" text-anchor="start" font-weight="normal" fill="#182a36" stroke="none">Material: PETG  |  Escala: 2:1  |  A4 horizontal  |  19/12/2026</text><text x="12" y="185" font-size="2.0" text-anchor="start" font-weight="normal" fill="#182a36" stroke="none">Fuente: entrega/cad/ensamble/eltronico_patas.FCStd :: derecha_arandela_engranaje</text><text x="12" y="195" font-size="1.85" text-anchor="start" font-weight="normal" fill="#182a36" stroke="none">STL: patas/PETG/derecha_arandela_engranaje.stl</text><text x="12" y="200" font-size="2.1" text-anchor="start" font-weight="normal" fill="#182a36" stroke="none">Geometria y acotacion editables en FreeCAD / TechDraw. No deducir roscas ni ajustes de los modelos comerciales.</text></g><g transform="translate(86,64)"><g   fill="none"
+   stroke="rgb(0, 0, 0)"
+   stroke-linecap="butt"
+   stroke-linejoin="miter"
+   stroke-width="0.22"
+   transform="scale(1, -1)"
+  >
+<circle cx ="0" cy ="0" r ="19" /><path id= "2" d=" M 6.37321 -11.0387 L 12.7464 -3.55271e-15 " />
+<path id= "3" d=" M 12.7464 1.42109e-14 L 6.37321 11.0387 " />
+<path id= "4" d=" M 6.37321 11.0387 L -6.37321 11.0387 " />
+<path id= "5" d=" M -6.37321 11.0387 L -12.7464 -2.22045e-15 " />
+<path id= "6" d=" M -12.7464 -5.32907e-15 L -6.37321 -11.0387 " />
+<path id= "7" d=" M -6.37321 -11.0387 L 6.37321 -11.0387 " />
+</g>
+</g><g transform="translate(86,133)"><g   fill="none"
+   stroke="rgb(0, 0, 0)"
+   stroke-linecap="butt"
+   stroke-linejoin="miter"
+   stroke-width="0.22"
+   transform="scale(1, -1)"
+  >
+<path d="M19, 0.4 L18.5236, 0.4  L17.1184, 0.4  L14.8548, 0.4  L11.8463, 0.4  L8.24379, 0.4  L4.2279, 0.4  L2.66454e-15, 0.4  L-4.2279, 0.4  L-8.24379, 0.4  L-11.8463, 0.4  L-14.8548, 0.4  L-17.1184, 0.4  L-18.5236, 0.4  L-19, 0.4 " /><path d="M19, -0.4 L18.5236, -0.4  L17.1184, -0.4  L14.8548, -0.4  L11.8463, -0.4  L8.24379, -0.4  L4.2279, -0.4  L2.66454e-15, -0.4  L-4.2279, -0.4  L-8.24379, -0.4  L-11.8463, -0.4  L-14.8548, -0.4  L-17.1184, -0.4  L-18.5236, -0.4  L-19, -0.4 " /><path id= "3" d=" M -19 -0.4 L -19 0.4 " />
+<path id= "4" d=" M 19 -0.4 L 19 0.4 " />
+</g>
+</g><g transform="translate(225,64)"><g   fill="none"
+   stroke="rgb(0, 0, 0)"
+   stroke-linecap="butt"
+   stroke-linejoin="miter"
+   stroke-width="0.22"
+   transform="scale(1, -1)"
+  >
+<path d="M19, 0.4 L18.5236, 0.4  L17.1184, 0.4  L14.8548, 0.4  L11.8463, 0.4  L8.24379, 0.4  L4.2279, 0.4  L0, 0.4  L-4.2279, 0.4  L-8.24379, 0.4  L-11.8463, 0.4  L-14.8548, 0.4  L-17.1184, 0.4  L-18.5236, 0.4  L-19, 0.4 " /><path id= "2" d=" M 19 -0.4 L 19 0.4 " />
+<path d="M19, -0.4 L18.5236, -0.4  L17.1184, -0.4  L14.8548, -0.4  L11.8463, -0.4  L8.24379, -0.4  L4.2279, -0.4  L0, -0.4  L-4.2279, -0.4  L-8.24379, -0.4  L-11.8463, -0.4  L-14.8548, -0.4  L-17.1184, -0.4  L-18.5236, -0.4  L-19, -0.4 " /><path id= "4" d=" M -19 -0.4 L -19 0.4 " />
+</g>
+</g><g transform="translate(225,133)"><g   fill="none"
+   stroke="rgb(0, 0, 0)"
+   stroke-linecap="butt"
+   stroke-linejoin="miter"
+   stroke-width="0.22"
+   transform="scale(1, -1)"
+  >
+<path d="M19 0.326599 A19 10.9697 180 0 1 -19 0.326599" />
+<path d="M13.435 -8.08332 A19 10.9697 180 0 1 19 -0.326599" />
+<path d="M19 -0.326599 A19 10.9697 180 0 1 -19 -0.326599" />
+<path d="M-19 -0.326599 A19 10.9697 180 0 1 13.435 -8.08332" />
+<path id= "5" d=" M -12.073 1.71612 L -9.01307 -4.8771 " />
+<path id= "6" d=" M -9.01307 -4.8771 L 3.29901 -6.78179 " />
+<path id= "7" d=" M 3.29901 -6.78179 L 12.073 -1.71612 " />
+<path id= "8" d=" M 12.3121 -2.23129 L 9.01307 4.8771 " />
+<path id= "9" d=" M 9.01307 4.8771 L -3.29901 6.78179 " />
+<path id= "10" d=" M -3.29901 6.78179 L -12.3121 1.57809 " />
+<path id= "11" d=" M -12.3121 1.57809 L -9.01307 -5.5303 " />
+<path id= "12" d=" M -9.01307 -5.5303 L 3.29901 -7.43499 " />
+<path id= "13" d=" M 3.29901 -7.43499 L 12.3121 -2.23129 " />
+<path id= "14" d=" M -9.01307 -5.5303 L -9.01307 -4.8771 " />
+<path id= "15" d=" M 3.29901 -7.43499 L 3.29901 -6.78179 " />
+<path id= "16" d=" M -19 -0.326599 L -19 0.326599 " />
+<path id= "17" d=" M 19 -0.326599 L 19 0.326599 " />
+</g>
+</g><path d="M67.0,83.0 L67.0,92.5" fill="none" stroke="#263b48" stroke-width="0.18"/><path d="M105.0,83.0 L105.0,92.5" fill="none" stroke="#263b48" stroke-width="0.18"/><path d="M67.0,91.0 L105.0,91.0" fill="none" stroke="#263b48" stroke-width="0.18"/><path d="M67.0,91.0 l2,-0.65 l0,1.3 Z" fill="#263b48"/><path d="M105.0,91.0 l-2,-0.65 l0,1.3 Z" fill="#263b48"/><rect x="79.0" y="87.5" width="14" height="3.6" fill="white"/><text x="86.0" y="90.3" font-size="2.7" text-anchor="middle" font-weight="normal" fill="#182a36" stroke="none">19</text><path d="M67.0,45.0 L57.5,45.0" fill="none" stroke="#263b48" stroke-width="0.18"/><path d="M67.0,83.0 L57.5,83.0" fill="none" stroke="#263b48" stroke-width="0.18"/><path d="M59.0,45.0 L59.0,83.0" fill="none" stroke="#263b48" stroke-width="0.18"/><path d="M59.0,45.0 l-0.65,2 l1.3,0 Z" fill="#263b48"/><path d="M59.0,83.0 l-0.65,-2 l1.3,0 Z" fill="#263b48"/><g transform="translate(58.0,64.0) rotate(-90)"><rect x="-7" y="-3" width="14" height="4" fill="white"/><text x="0" y="0" font-size="2.7" text-anchor="middle" font-weight="normal" fill="#182a36" stroke="none">19</text></g><path d="M67.0,132.6 L57.5,132.6" fill="none" stroke="#263b48" stroke-width="0.18"/><path d="M67.0,133.4 L57.5,133.4" fill="none" stroke="#263b48" stroke-width="0.18"/><path d="M59.0,132.6 L59.0,133.4" fill="none" stroke="#263b48" stroke-width="0.18"/><path d="M59.0,132.6 l-0.65,2 l1.3,0 Z" fill="#263b48"/><path d="M59.0,133.4 l-0.65,-2 l1.3,0 Z" fill="#263b48"/><g transform="translate(58.0,133.0) rotate(-90)"><rect x="-7" y="-3" width="14" height="4" fill="white"/><text x="0" y="0" font-size="2.7" text-anchor="middle" font-weight="normal" fill="#182a36" stroke="none">0.4</text></g><path d="M86.0,64.0 L109,47.2" fill="none" stroke="#263b48" stroke-width="0.18"/><circle cx="86.0" cy="64.0" r=".55" fill="#263b48"/><rect x="110" y="45" width="21" height="4" fill="white"/><text x="111" y="48" font-size="2.6" text-anchor="start" font-weight="normal" fill="#182a36" stroke="none">Ø19</text></svg>

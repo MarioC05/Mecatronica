@@ -1,0 +1,27 @@
+# Nodo /eltronico_esquivar: esquivar andando por arrastre en Gazebo (escaleras_obstaculos.launch.py).
+# Valores de partida de la simulación PyBullet (pruebas del 17/12); ángulos en grados, rodillas en rad/s.
+eltronico_esquivar:
+  ros__parameters:
+    rate: 50.0
+    hip_deg: 120.0
+    knee_speed: -2.0
+    knee_offset_deg: 180.0
+    turn_knee_speed: 2.0
+    turn_sign: 1.0
+    front_deg: 90.0
+    near_m: 0.20
+    clear_m: 0.40
+    self_echo_m: 0.15
+    echo_window_s: 1.6
+    settle_s: 3.0
+    calibrate_s: 5.0
+    stuck_s: 6.0
+    unstick_s: 4.0
+    clear_margin_deg: 20.0
+    shift_deg: 70.0
+    shift_s: 10.0
+    extra_shifts: 1
+    wide_turn_deg: 90.0
+    kp: 2.0
+    ki: 0.4
+    steer_limit_deg: 15.0

@@ -1,0 +1,35 @@
+# Nodo /eltronico_esquivar arrastrando (marcha:=arrastre): retráctil recogida, caído de morro como la rueda,
+# pero sin vueltas de rodilla: cada pierna empuja un arco corto alrededor de 120° cargando su pie
+# con la rodilla; el otro pie resbala hacia delante. ≤30°/s y parada si un motor se frena.
+# Valores de partida: POR AJUSTAR en Gazebo (velocidad, signos de giro y de corrección). Sin prueba física.
+eltronico_esquivar:
+  ros__parameters:
+    rate: 50.0
+    gait: stride
+    front_deg: 90.0
+    stride_hip_deg: 12.0
+    stride_center_deg: 120.0
+    stride_knee_deg: -25.0
+    stride_stance: 0.5
+    stride_knee_in_stance: true
+    stride_period_s: 2.0
+    stride_steer: 0.35
+    max_joint_speed_deg: 30.0
+    stall_deg: 15.0
+    stall_s: 1.0
+    turn_sign: 1.0
+    steer_sign: 1.0
+    near_m: 0.20
+    clear_m: 0.40
+    self_echo_m: 0.15
+    echo_window_s: 1.6
+    settle_s: 3.0
+    calibrate_s: 5.0
+    clear_margin_deg: 20.0
+    shift_deg: 70.0
+    shift_s: 10.0
+    extra_shifts: 1
+    wide_turn_deg: 90.0
+    kp: 2.0
+    ki: 0.4
+    steer_limit_deg: 15.0

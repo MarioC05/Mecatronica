@@ -1,0 +1,23 @@
+# Nodo /eltronico_posicion en Gazebo (control:=velocity). SÓLO SIMULACIÓN.
+# Igual que posicion.yaml salvo los límites, ampliados para que WALK y CLIMB no se recorten.
+# Estos límites NO están validados para el robot real: no copiarlos a posicion.yaml.
+eltronico_posicion:
+  ros__parameters:
+    use_sim_time: true
+    rate: 20.0
+    command_topic: /forward_position_controller/commands
+    servos: [2, 4, 1, 3]
+    gear_ratio: [-3.0, -3.0, -3.0, -3.0]
+    motor_sign: [1, 1, 1, 1]
+    auto_zero: true
+    initial_position_deg: [0.0, 0.0, 0.0, 0.0]
+    # Orden: hip_left, knee_left, hip_right, knee_right. CLIMB pide caderas -90° y rodillas +180°.
+    lower_limit_deg: [-100.0, -45.0, -100.0, -45.0]
+    upper_limit_deg: [45.0, 190.0, 45.0, 190.0]
+    ramp_deg_s: 10.0
+    kp: 0.5
+    max_speed: 0.1
+    tolerance_deg: 1.0
+    limit_margin_deg: 3.0
+    max_error_deg: 15.0
+    max_state_age_s: 0.3

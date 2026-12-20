@@ -1,0 +1,72 @@
+\section{Partes y especificaciones}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.48\linewidth]{robot_nov.jpeg}\hfill
+  \includegraphics[width=0.48\linewidth]{eltronico-lateral.png}
+  \caption{Robot real y vista lateral del CAD.}
+\end{figure}
+
+\begin{table}[H]
+\centering\small
+\begin{tabularx}{\linewidth}{@{}l X@{}}
+\toprule
+Parte & Descripción \\
+\midrule
+Chasis & Caja impresa con tapa magnética; dentro van la Raspberry Pi 4B, el PCA9685, la batería y la IMU \\
+Patas (2) & Cadera y rodilla con un motor Parallax Feedback 360 y engranajes 3:1 cada una \\
+Apoyo delantero & Brazo con rueda loca, servo MG90S; extendido o recogido (0–180°) \\
+Bolas del torso & Dos bolas locas en el frente del chasis, para apoyarse en la huella \\
+Sensores & IMU MPU6050, ultrasonidos HC-SR04 frontal, encoders Hall de los 4 motores \\
+Indicador & Anillo NeoPixel de 12 LED \\
+Botón físico & Receptor IR + mando NEC de 21 botones \\
+Alimentación & LiPo 2S 7,4 V 1100 mAh (XT60), interruptor general, reguladores de 5 V y 6 V \\
+\bottomrule
+\end{tabularx}
+\caption{Partes del robot.}
+\end{table}
+
+\begin{table}[H]
+\centering\small
+\begin{tabular}{@{}ll@{}}
+\toprule
+Especificación & Valor \\
+\midrule
+Dimensiones en reposo & 230 × 249 × 244 mm \\
+Masa & 642 g \\
+Articulaciones & 4 (2 caderas, 2 rodillas), 360°, reducción 3:1 \\
+Velocidad de la articulación en vacío & 46,7 rpm (cálculo) \\
+Batería & LiPo 2S, 7,4 V nominal, 8,4 V cargada, 1100 mAh, 8,1 Wh \\
+Autonomía & 17 min a 20 W (estimación) \\
+Escalón objetivo & 180 mm de contrahuella, 300 mm de huella \\
+Ordenador & Raspberry Pi 4B, ROS~2 Jazzy en Docker \\
+\bottomrule
+\end{tabular}
+\caption{Especificaciones.}
+\end{table}
+
+\begin{table}[H]
+\centering\small
+\begin{tabular}{@{}ll@{}}
+\toprule
+Color del NeoPixel & Significado \\
+\midrule
+Cian & WALK (marcha) \\
+Azul & Aproximación al escalón (APPROACH\_STEP) \\
+Naranja & Retraer o extender el apoyo delantero \\
+Verde fijo & Avance (ADVANCE) o movimiento completado (DONE) \\
+Morado & Plegado de patas o subida (LIFT, STAIR) \\
+Turquesa & Repetir un movimiento grabado \\
+Rojo & Parada; intermitente: fallo, esperando reintento o \textbf{C} \\
+\bottomrule
+\end{tabular}
+\caption{Colores del NeoPixel en los modos de LIFECYCLE (\texttt{servos\_ros2.py}).}
+\end{table}
+
+\subsection{Localizar la electrónica}
+\begin{figure}[H]
+\centering\includegraphics[height=7cm,width=.8\linewidth,keepaspectratio]{montaje_interior_rpy.jpeg}
+\caption{Interior del robot: Raspberry Pi, soporte y cableado. La fotografía es una referencia de ubicación, no un esquema para recablear.}
+\end{figure}
+Para identificar canales de motor, alimentación y señales de sensores, consulta la guía visual de conexiones del manual de mantenimiento. Usa su mapa de la configuración entregada; el esquema Fritzing anterior conserva una asignación distinta.
+

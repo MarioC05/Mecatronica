@@ -1,0 +1,48 @@
+\documentclass[11pt,a4paper]{article}
+
+\makeatletter\def\input@path{{./}{../}{informe/}}\makeatother
+\input{comun/preambulo}
+\input{comun/catalogo_piezas}
+
+% Estilo visual del informe (no modifica los manuales)
+\usepackage{colortbl}
+\definecolor{CabeceraInforme}{HTML}{41454B}
+\definecolor{FilaInforme}{HTML}{F0F1F2}
+\newcommand{\cabecerainforme}[1]{\textcolor{white}{\textbf{#1}}}
+\captionsetup[figure]{format=plain,labelfont=bf,labelsep=newline,font=small,justification=centering,singlelinecheck=false}
+\captionsetup[table]{format=plain,labelfont=bf,labelsep=newline,font=small,justification=centering,singlelinecheck=false}
+% Línea discreta bajo los títulos de primer nivel
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\Large\bfseries}{\thesection.}{0.8em}{}[\vspace{0.1ex}{\color{CabeceraInforme}\titlerule[0.4pt]}]
+\titlespacing*{\section}{0pt}{2.6ex plus .5ex minus .2ex}{1.5ex plus .2ex}
+
+
+\title{Eltronico: robot sube-escaleras}
+\author{Adrián Manzanares Romera, Claudia Élez Mencía, Mario Casero Sández, Rebeca Castilla Puerta}
+
+\begin{document}
+
+\pagenumbering{roman}
+\portada{Eltronico: robot sube-escaleras}{Informe técnico}
+
+\tableofcontents
+\clearpage
+
+\pagenumbering{arabic}
+\label{inicioCuerpo}
+\input{informe/secciones/01_introduccion}
+\input{informe/secciones/02_requisitos}
+\input{informe/secciones/03_alternativas}
+\input{informe/secciones/04_mecanica}
+\input{informe/secciones/05_electronica}
+\input{informe/secciones/06_software}
+\input{informe/secciones/07_fabricacion}
+\input{informe/secciones/08_pruebas}
+\input{informe/secciones/09_planificacion}
+\input{informe/secciones/10_presupuesto}
+\label{finCuerpo}
+
+% Los anexos se compilan por separado desde informe/anexos_main.tex.
+
+\end{document}
+

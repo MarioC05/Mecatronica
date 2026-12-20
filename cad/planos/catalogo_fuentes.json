@@ -1,0 +1,1204 @@
+[
+  {
+    "name": "cadera_banda_mas050_derecho",
+    "source": "entrega_2/impresion/ajustes_de_prueba/caderas_reforzadas/cadera_derecha_banda_mas050.FCStd",
+    "obj": "derecho",
+    "stl": "cad/stl/chasis_y_complementos/caderas_reforzadas/cadera_banda_mas050_derecho.stl",
+    "material": "Por confirmar",
+    "status": "Variante: montaje real por confirmar",
+    "volume_error": 0.00018321014256609774,
+    "id": "ELT-001",
+    "filename": "001_cadera_banda_mas050_derecho"
+  },
+  {
+    "name": "cadera_monopieza_derecho",
+    "source": "entrega_2/impresion/ajustes_de_prueba/caderas_reforzadas/caderas_monopieza.FCStd",
+    "obj": "derecho",
+    "stl": "cad/stl/chasis_y_complementos/caderas_reforzadas/cadera_monopieza_derecho.stl",
+    "material": "Por confirmar",
+    "status": "Variante: montaje real por confirmar",
+    "volume_error": 0.0002319416982502554,
+    "id": "ELT-002",
+    "filename": "002_cadera_monopieza_derecho"
+  },
+  {
+    "name": "cadera_monopieza_izquierdo",
+    "source": "entrega_2/impresion/ajustes_de_prueba/caderas_reforzadas/caderas_monopieza.FCStd",
+    "obj": "izquierdo",
+    "stl": "cad/stl/chasis_y_complementos/caderas_reforzadas/cadera_monopieza_izquierdo.stl",
+    "material": "Por confirmar",
+    "status": "Variante: montaje real por confirmar",
+    "volume_error": 0.00026218049209594617,
+    "id": "ELT-003",
+    "filename": "003_cadera_monopieza_izquierdo"
+  },
+  {
+    "name": "cadera_reborde_mas020_derecho",
+    "source": "entrega_2/impresion/ajustes_de_prueba/caderas_reforzadas/caderas_reborde_mas020.FCStd",
+    "obj": "derecho",
+    "stl": "cad/stl/chasis_y_complementos/caderas_reforzadas/cadera_reborde_mas020_derecho.stl",
+    "material": "Por confirmar",
+    "status": "Variante: montaje real por confirmar",
+    "volume_error": 0.00020459925191868873,
+    "id": "ELT-004",
+    "filename": "004_cadera_reborde_mas020_derecho"
+  },
+  {
+    "name": "cadera_reborde_mas020_izquierdo",
+    "source": "entrega_2/impresion/ajustes_de_prueba/caderas_reforzadas/caderas_reborde_mas020.FCStd",
+    "obj": "izquierdo",
+    "stl": "cad/stl/chasis_y_complementos/caderas_reforzadas/cadera_reborde_mas020_izquierdo.stl",
+    "material": "Por confirmar",
+    "status": "Variante: montaje real por confirmar",
+    "volume_error": 0.00022929483049841822,
+    "id": "ELT-005",
+    "filename": "005_cadera_reborde_mas020_izquierdo"
+  },
+  {
+    "name": "cadera_sin_ranura_derecho",
+    "source": "entrega_2/impresion/ajustes_de_prueba/caderas_reforzadas/caderas_sin_ranura.FCStd",
+    "obj": "derecho",
+    "stl": "cad/stl/chasis_y_complementos/caderas_reforzadas/cadera_sin_ranura_derecho.stl",
+    "material": "Por confirmar",
+    "status": "Variante: montaje real por confirmar",
+    "volume_error": 0.00023000867196865734,
+    "id": "ELT-006",
+    "filename": "006_cadera_sin_ranura_derecho"
+  },
+  {
+    "name": "cadera_sin_ranura_izquierdo",
+    "source": "entrega_2/impresion/ajustes_de_prueba/caderas_reforzadas/caderas_sin_ranura.FCStd",
+    "obj": "izquierdo",
+    "stl": "cad/stl/chasis_y_complementos/caderas_reforzadas/cadera_sin_ranura_izquierdo.stl",
+    "material": "Por confirmar",
+    "status": "Variante: montaje real por confirmar",
+    "volume_error": 0.0002645702159349931,
+    "id": "ELT-007",
+    "filename": "007_cadera_sin_ranura_izquierdo"
+  },
+  {
+    "name": "cadera_union_completa_derecho",
+    "source": "entrega_2/impresion/ajustes_de_prueba/caderas_reforzadas/caderas_union_completa.FCStd",
+    "obj": "derecho",
+    "stl": "cad/stl/chasis_y_complementos/caderas_reforzadas/cadera_union_completa_derecho.stl",
+    "material": "Por confirmar",
+    "status": "Variante: montaje real por confirmar",
+    "volume_error": 0.00020893435940775657,
+    "id": "ELT-008",
+    "filename": "008_cadera_union_completa_derecho"
+  },
+  {
+    "name": "cadera_union_completa_izquierdo",
+    "source": "entrega_2/impresion/ajustes_de_prueba/caderas_reforzadas/caderas_union_completa.FCStd",
+    "obj": "izquierdo",
+    "stl": "cad/stl/chasis_y_complementos/caderas_reforzadas/cadera_union_completa_izquierdo.stl",
+    "material": "Por confirmar",
+    "status": "Variante: montaje real por confirmar",
+    "volume_error": 0.0002390286756437796,
+    "id": "ELT-009",
+    "filename": "009_cadera_union_completa_izquierdo"
+  },
+  {
+    "name": "chasis_imanes",
+    "source": "entrega/cad/ensamble/eltronico_patas.FCStd",
+    "obj": "chasis_r3",
+    "stl": "cad/stl/chasis_y_complementos/chasis_imanes.stl",
+    "material": "PETG",
+    "status": "Repuesto catalogado",
+    "volume_error": 0.00011482658594647446,
+    "id": "ELT-010",
+    "filename": "010_chasis_imanes"
+  },
+  {
+    "name": "soporte_pi_bateria_validado",
+    "source": "entrega/cad/ensamble/eltronico_patas.FCStd",
+    "obj": "soporte_pi_bateria",
+    "stl": "cad/stl/chasis_y_complementos/soporte_pi_bateria_validado.stl",
+    "material": "PETG",
+    "status": "Repuesto catalogado",
+    "volume_error": 6.976982443466147e-05,
+    "id": "ELT-011",
+    "filename": "011_soporte_pi_bateria_validado"
+  },
+  {
+    "name": "tapa_imanes",
+    "source": "entrega/cad/ensamble/eltronico_patas.FCStd",
+    "obj": "PiCaseLid",
+    "stl": "cad/stl/chasis_y_complementos/tapa_imanes.stl",
+    "material": "PETG",
+    "status": "Repuesto catalogado",
+    "volume_error": 1.4879868669448143e-05,
+    "id": "ELT-012",
+    "filename": "012_tapa_imanes"
+  },
+  {
+    "name": "funda_caster_tpu",
+    "source": "impresion_eltronico/listo_para_imprimir/funda_caster_tpu/funda_caster_tpu.FCStd",
+    "obj": "funda_caster_tpu",
+    "stl": "cad/stl/funda_caster_tpu/funda_caster_tpu.stl",
+    "material": "TPU",
+    "status": "Repuesto catalogado",
+    "volume_error": 2.2246627285251917e-06,
+    "id": "ELT-013",
+    "filename": "013_funda_caster_tpu"
+  },
+  {
+    "name": "minipuente_eje",
+    "source": "impresion_eltronico/listo_para_imprimir/minipuente_eje/minipuente_eje.FCStd",
+    "obj": "minipuente_eje_montaje",
+    "stl": "cad/stl/minipuente_eje/minipuente_eje.stl",
+    "material": "PETG",
+    "status": "Revision anterior; r2 disponible",
+    "volume_error": 1.2406548333569945e-05,
+    "id": "ELT-014",
+    "filename": "014_minipuente_eje"
+  },
+  {
+    "name": "minipuente_eje_r2",
+    "source": "impresion_eltronico/listo_para_imprimir/minipuente_eje/minipuente_eje_r2.FCStd",
+    "obj": "minipuente_eje_r2_montaje",
+    "stl": "cad/stl/minipuente_eje/minipuente_eje_r2.stl",
+    "material": "PETG",
+    "status": "Repuesto catalogado",
+    "volume_error": 2.3997104563268577e-05,
+    "id": "ELT-015",
+    "filename": "015_minipuente_eje_r2"
+  },
+  {
+    "name": "derecha_casquillo_exterior",
+    "source": "entrega/cad/ensamble/eltronico_patas.FCStd",
+    "obj": "derecha_casquillo_exterior",
+    "stl": "cad/stl/patas/ABS/derecha_casquillo_exterior.stl",
+    "material": "ABS",
+    "status": "Repuesto catalogado",
+    "volume_error": 0.0008374344706341531,
+    "id": "ELT-016",
+    "filename": "016_derecha_casquillo_exterior"
+  },
+  {
+    "name": "derecha_casquillo_interior",
+    "source": "entrega/cad/ensamble/eltronico_patas.FCStd",
+    "obj": "derecha_casquillo_interior",
+    "stl": "cad/stl/patas/ABS/derecha_casquillo_interior.stl",
+    "material": "ABS",
+    "status": "Repuesto catalogado",
+    "volume_error": 0.0008366479790635675,
+    "id": "ELT-017",
+    "filename": "017_derecha_casquillo_interior"
+  },
+  {
+    "name": "derecha_eje",
+    "source": "entrega/cad/ensamble/eltronico_patas.FCStd",
+    "obj": "derecha_eje",
+    "stl": "cad/stl/patas/ABS/derecha_eje.stl",
+    "material": "ABS",
+    "status": "Repuesto catalogado",
+    "volume_error": 5.813604819473687e-06,
+    "id": "ELT-018",
+    "filename": "018_derecha_eje"
+  },
+  {
+    "name": "derecha_engranaje",
+    "source": "entrega/cad/ensamble/eltronico_patas.FCStd",
+    "obj": "derecha_engranaje",
+    "stl": "cad/stl/patas/PETG/derecha_engranaje.stl",
+    "material": "PETG",
+    "status": "Repuesto catalogado",
+    "volume_error": 0.00035317413622310603,
+    "id": "ELT-019",
+    "filename": "019_derecha_engranaje"
+  },
+  {
+    "name": "derecha_pinon_motor",
+    "source": "entrega/cad/ensamble/eltronico_patas.FCStd",
+    "obj": "derecha_pinon_motor",
+    "stl": "cad/stl/patas/PETG/derecha_pinon_motor.stl",
+    "material": "PETG",
+    "status": "Repuesto catalogado",
+    "volume_error": 0.00011256702758225904,
+    "id": "ELT-020",
+    "filename": "020_derecha_pinon_motor"
+  },
+  {
+    "name": "izquierda_casquillo_exterior",
+    "source": "entrega/cad/ensamble/eltronico_patas.FCStd",
+    "obj": "izquierda_casquillo_exterior",
+    "stl": "cad/stl/patas/ABS/izquierda_casquillo_exterior.stl",
+    "material": "ABS",
+    "status": "Repuesto catalogado",
+    "volume_error": 0.0008338468549940678,
+    "id": "ELT-021",
+    "filename": "021_izquierda_casquillo_exterior"
+  },
+  {
+    "name": "izquierda_casquillo_interior",
+    "source": "entrega/cad/ensamble/eltronico_patas.FCStd",
+    "obj": "izquierda_casquillo_interior",
+    "stl": "cad/stl/patas/ABS/izquierda_casquillo_interior.stl",
+    "material": "ABS",
+    "status": "Repuesto catalogado",
+    "volume_error": 0.0008379953482194197,
+    "id": "ELT-022",
+    "filename": "022_izquierda_casquillo_interior"
+  },
+  {
+    "name": "izquierda_eje",
+    "source": "entrega/cad/ensamble/eltronico_patas.FCStd",
+    "obj": "izquierda_eje",
+    "stl": "cad/stl/patas/ABS/izquierda_eje.stl",
+    "material": "ABS",
+    "status": "Repuesto catalogado",
+    "volume_error": 4.538293823101494e-06,
+    "id": "ELT-023",
+    "filename": "023_izquierda_eje"
+  },
+  {
+    "name": "izquierda_engranaje",
+    "source": "entrega/cad/ensamble/eltronico_patas.FCStd",
+    "obj": "izquierda_engranaje",
+    "stl": "cad/stl/patas/PETG/izquierda_engranaje.stl",
+    "material": "PETG",
+    "status": "Repuesto catalogado",
+    "volume_error": 0.00035521808191277477,
+    "id": "ELT-024",
+    "filename": "024_izquierda_engranaje"
+  },
+  {
+    "name": "izquierda_pinon_motor",
+    "source": "entrega/cad/ensamble/eltronico_patas.FCStd",
+    "obj": "izquierda_pinon_motor",
+    "stl": "cad/stl/patas/PETG/izquierda_pinon_motor.stl",
+    "material": "PETG",
+    "status": "Repuesto catalogado",
+    "volume_error": 0.00011234252506729673,
+    "id": "ELT-025",
+    "filename": "025_izquierda_pinon_motor"
+  },
+  {
+    "name": "derecha_arandela_engranaje",
+    "source": "entrega/cad/ensamble/eltronico_patas.FCStd",
+    "obj": "derecha_arandela_engranaje",
+    "stl": "cad/stl/patas/PETG/derecha_arandela_engranaje.stl",
+    "material": "PETG",
+    "status": "Repuesto catalogado",
+    "volume_error": 0.000660769079491758,
+    "id": "ELT-026",
+    "filename": "026_derecha_arandela_engranaje"
+  },
+  {
+    "name": "derecha_pie",
+    "source": "impresion_eltronico/listo_para_imprimir/patas_impresion_r2/placa_ambas_petg.FCStd",
+    "obj": "derecha_pie",
+    "stl": "cad/stl/patas/PETG/derecha_pie.stl",
+    "material": "PETG",
+    "status": "Repuesto catalogado",
+    "volume_error": 6.0841128577375535e-05,
+    "id": "ELT-027",
+    "filename": "027_derecha_pie"
+  },
+  {
+    "name": "derecha_pierna_inferior",
+    "source": "entrega/cad/ensamble/eltronico_patas.FCStd",
+    "obj": "derecha_pierna_inferior",
+    "stl": "cad/stl/patas/PETG/derecha_pierna_inferior.stl",
+    "material": "PETG",
+    "status": "Repuesto catalogado",
+    "volume_error": 5.750129268754521e-05,
+    "id": "ELT-028",
+    "filename": "028_derecha_pierna_inferior"
+  },
+  {
+    "name": "derecha_pierna_superior",
+    "source": "entrega/cad/ensamble/eltronico_patas.FCStd",
+    "obj": "derecha_pierna_superior",
+    "stl": "cad/stl/patas/PETG/derecha_pierna_superior.stl",
+    "material": "PETG",
+    "status": "Repuesto catalogado",
+    "volume_error": 5.3829671209565795e-05,
+    "id": "ELT-029",
+    "filename": "029_derecha_pierna_superior"
+  },
+  {
+    "name": "derecha_retencion_eje",
+    "source": "entrega/cad/ensamble/eltronico_patas.FCStd",
+    "obj": "derecha_retencion_eje",
+    "stl": "cad/stl/patas/PETG/derecha_retencion_eje.stl",
+    "material": "PETG",
+    "status": "Repuesto catalogado",
+    "volume_error": 0.00041775369496715184,
+    "id": "ELT-030",
+    "filename": "030_derecha_retencion_eje"
+  },
+  {
+    "name": "derecha_suela",
+    "source": "entrega/cad/ensamble/eltronico_patas.FCStd",
+    "obj": "derecha_suela",
+    "stl": "cad/stl/patas/PETG/derecha_suela.stl",
+    "material": "PETG",
+    "status": "Repuesto catalogado",
+    "volume_error": 0.00014453660615739962,
+    "id": "ELT-031",
+    "filename": "031_derecha_suela"
+  },
+  {
+    "name": "derecha_tapa_pinon",
+    "source": "entrega/cad/ensamble/eltronico_patas.FCStd",
+    "obj": "derecha_tapa_pinon",
+    "stl": "cad/stl/patas/PETG/derecha_tapa_pinon.stl",
+    "material": "PETG",
+    "status": "Repuesto catalogado",
+    "volume_error": 0.00016863914383804095,
+    "id": "ELT-032",
+    "filename": "032_derecha_tapa_pinon"
+  },
+  {
+    "name": "izquierda_arandela_engranaje",
+    "source": "entrega/cad/ensamble/eltronico_patas.FCStd",
+    "obj": "izquierda_arandela_engranaje",
+    "stl": "cad/stl/patas/PETG/izquierda_arandela_engranaje.stl",
+    "material": "PETG",
+    "status": "Repuesto catalogado",
+    "volume_error": 0.0006606617838796079,
+    "id": "ELT-033",
+    "filename": "033_izquierda_arandela_engranaje"
+  },
+  {
+    "name": "izquierda_pie",
+    "source": "impresion_eltronico/listo_para_imprimir/patas_impresion_r2/placa_ambas_petg.FCStd",
+    "obj": "izquierda_pie",
+    "stl": "cad/stl/patas/PETG/izquierda_pie.stl",
+    "material": "PETG",
+    "status": "Repuesto catalogado",
+    "volume_error": 6.714255961555468e-05,
+    "id": "ELT-034",
+    "filename": "034_izquierda_pie"
+  },
+  {
+    "name": "izquierda_pierna_inferior",
+    "source": "entrega/cad/ensamble/eltronico_patas.FCStd",
+    "obj": "izquierda_pierna_inferior",
+    "stl": "cad/stl/patas/PETG/izquierda_pierna_inferior.stl",
+    "material": "PETG",
+    "status": "Repuesto catalogado",
+    "volume_error": 5.573147264237946e-05,
+    "id": "ELT-035",
+    "filename": "035_izquierda_pierna_inferior"
+  },
+  {
+    "name": "izquierda_pierna_superior",
+    "source": "entrega/cad/ensamble/eltronico_patas.FCStd",
+    "obj": "izquierda_pierna_superior",
+    "stl": "cad/stl/patas/PETG/izquierda_pierna_superior.stl",
+    "material": "PETG",
+    "status": "Repuesto catalogado",
+    "volume_error": 2.9298004895285037e-05,
+    "id": "ELT-036",
+    "filename": "036_izquierda_pierna_superior"
+  },
+  {
+    "name": "izquierda_retencion_eje",
+    "source": "entrega/cad/ensamble/eltronico_patas.FCStd",
+    "obj": "izquierda_retencion_eje",
+    "stl": "cad/stl/patas/PETG/izquierda_retencion_eje.stl",
+    "material": "PETG",
+    "status": "Repuesto catalogado",
+    "volume_error": 0.0004173696475262001,
+    "id": "ELT-037",
+    "filename": "037_izquierda_retencion_eje"
+  },
+  {
+    "name": "izquierda_suela",
+    "source": "entrega/cad/ensamble/eltronico_patas.FCStd",
+    "obj": "izquierda_suela",
+    "stl": "cad/stl/patas/PETG/izquierda_suela.stl",
+    "material": "PETG",
+    "status": "Repuesto catalogado",
+    "volume_error": 0.00014224230348153133,
+    "id": "ELT-038",
+    "filename": "038_izquierda_suela"
+  },
+  {
+    "name": "izquierda_tapa_pinon",
+    "source": "entrega/cad/ensamble/eltronico_patas.FCStd",
+    "obj": "izquierda_tapa_pinon",
+    "stl": "cad/stl/patas/PETG/izquierda_tapa_pinon.stl",
+    "material": "PETG",
+    "status": "Repuesto catalogado",
+    "volume_error": 0.0001738892835723189,
+    "id": "ELT-039",
+    "filename": "039_izquierda_tapa_pinon"
+  },
+  {
+    "name": "pinon_rodilla_petg",
+    "source": "impresion_eltronico/listo_para_imprimir/patas_impresion_r2/pinon_rodilla_petg/pinon_rodilla_petg.FCStd",
+    "obj": "pinon_rodilla_petg",
+    "stl": "cad/stl/pinon_rodilla_petg/pinon_rodilla_petg.stl",
+    "material": "PETG",
+    "status": "Variante PETG con engrane de rodilla corregido",
+    "volume_error": 2.8569855671430453e-05,
+    "id": "ELT-040",
+    "filename": "040_pinon_rodilla_petg"
+  },
+  {
+    "name": "cuna_cadera_lateral_derecha",
+    "source": "actualizado_reunion/impresion/retenedores_ajustados/cuna_cadera_lateral_derecha.FCStd",
+    "obj": "cuna",
+    "stl": "cad/stl/retenedores_ajustados/cuna_cadera_lateral_derecha.stl",
+    "material": "Por confirmar",
+    "status": "Variante: montaje real por confirmar",
+    "volume_error": 0.0004636562627213842,
+    "id": "ELT-041",
+    "filename": "041_cuna_cadera_lateral_derecha"
+  },
+  {
+    "name": "cuna_cadera_lateral_izquierda",
+    "source": "actualizado_reunion/impresion/retenedores_ajustados/cuna_cadera_lateral_izquierda.FCStd",
+    "obj": "cuna",
+    "stl": "cad/stl/retenedores_ajustados/cuna_cadera_lateral_izquierda.stl",
+    "material": "Por confirmar",
+    "status": "Variante: montaje real por confirmar",
+    "volume_error": 0.00046328919940060267,
+    "id": "ELT-042",
+    "filename": "042_cuna_cadera_lateral_izquierda"
+  },
+  {
+    "name": "retenedor_ancho_derecho",
+    "source": "actualizado_reunion/impresion/retenedores_ajustados/retenedor_ancho_derecho.FCStd",
+    "obj": "Body",
+    "stl": "cad/stl/retenedores_ajustados/retenedor_ancho_derecho.stl",
+    "material": "Por confirmar",
+    "status": "Variante: montaje real por confirmar",
+    "volume_error": 0.000472515821676165,
+    "id": "ELT-043",
+    "filename": "043_retenedor_ancho_derecho"
+  },
+  {
+    "name": "retenedor_ancho_izquierdo",
+    "source": "actualizado_reunion/impresion/retenedores_ajustados/retenedor_ancho_izquierdo.FCStd",
+    "obj": "retenedor_abierto",
+    "stl": "cad/stl/retenedores_ajustados/retenedor_ancho_izquierdo.stl",
+    "material": "Por confirmar",
+    "status": "Variante: montaje real por confirmar",
+    "volume_error": 0.00048222436288011263,
+    "id": "ELT-044",
+    "filename": "044_retenedor_ancho_izquierdo"
+  },
+  {
+    "name": "retenedor_d19_derecho",
+    "source": "actualizado_reunion/impresion/retenedores_ajustados/retenedor_d19_derecho.FCStd",
+    "obj": "Body",
+    "stl": "cad/stl/retenedores_ajustados/retenedor_d19_derecho.stl",
+    "material": "Por confirmar",
+    "status": "Variante: montaje real por confirmar",
+    "volume_error": 0.0004755159865865499,
+    "id": "ELT-045",
+    "filename": "045_retenedor_d19_derecho"
+  },
+  {
+    "name": "retenedor_d19_g430_derecho",
+    "source": "actualizado_reunion/impresion/retenedores_ajustados/retenedor_d19_g430_derecho.FCStd",
+    "obj": "Body",
+    "stl": "cad/stl/retenedores_ajustados/retenedor_d19_g430_derecho.stl",
+    "material": "Por confirmar",
+    "status": "Variante: montaje real por confirmar",
+    "volume_error": 0.0004746433892349541,
+    "id": "ELT-046",
+    "filename": "046_retenedor_d19_g430_derecho"
+  },
+  {
+    "name": "separador_corona_izquierda",
+    "source": "actualizado_reunion/impresion/retenedores_ajustados/separador_corona_izquierda.FCStd",
+    "obj": "separador",
+    "stl": "cad/stl/retenedores_ajustados/separador_corona_izquierda.stl",
+    "material": "Por confirmar",
+    "status": "Variante: montaje real por confirmar",
+    "volume_error": 0.0002975171974089609,
+    "id": "ELT-047",
+    "filename": "047_separador_corona_izquierda"
+  },
+  {
+    "name": "rueda_rodilla_petg",
+    "source": "impresion_eltronico/listo_para_imprimir/patas_impresion_r2/rueda_rodilla_petg/rueda_rodilla_petg.FCStd",
+    "obj": "rueda_rodilla_petg",
+    "stl": "cad/stl/rueda_rodilla_petg/rueda_rodilla_petg.stl",
+    "material": "PETG",
+    "status": "Variante PETG con engrane de rodilla corregido",
+    "volume_error": 1.7931529113421636e-06,
+    "id": "ELT-048",
+    "filename": "048_rueda_rodilla_petg"
+  },
+  {
+    "name": "soporte_microservo_derecho_r2",
+    "source": "impresion_eltronico/listo_para_imprimir/soportes_microservo_robustos_r2/soportes_microservo_robustos_r2.FCStd",
+    "obj": "soporte_derecho_montaje",
+    "stl": "cad/stl/soportes_microservo_robustos_r2/soporte_microservo_derecho_r2.stl",
+    "material": "PETG",
+    "status": "Repuesto catalogado",
+    "volume_error": 1.8309793296770002e-06,
+    "id": "ELT-049",
+    "filename": "049_soporte_microservo_derecho_r2"
+  },
+  {
+    "name": "soporte_microservo_izquierdo_r2",
+    "source": "impresion_eltronico/listo_para_imprimir/soportes_microservo_robustos_r2/soportes_microservo_robustos_r2.FCStd",
+    "obj": "soporte_izquierdo_impresion",
+    "stl": "cad/stl/soportes_microservo_robustos_r2/soporte_microservo_izquierdo_r2.stl",
+    "material": "PETG",
+    "status": "Repuesto catalogado",
+    "volume_error": 5.933832345158433e-07,
+    "id": "ELT-050",
+    "filename": "050_soporte_microservo_izquierdo_r2"
+  },
+  {
+    "name": "pinon_cadera_21mm_pinon_left",
+    "source": "actualizado_reunion/impresion/pinones_servo/cadera_21mm/cadera_21mm.FCStd",
+    "obj": "pinon_left",
+    "stl": "cad/stl/chasis_y_complementos/cadera_21mm/cadera_21mm.stl",
+    "material": "PETG",
+    "status": "Variante / pieza de placa; confirmar montaje",
+    "id": "ELT-051",
+    "filename": "051_pinon_cadera_21mm_pinon_left"
+  },
+  {
+    "name": "pinon_cadera_21mm_pinon_right",
+    "source": "actualizado_reunion/impresion/pinones_servo/cadera_21mm/cadera_21mm.FCStd",
+    "obj": "pinon_right",
+    "stl": "cad/stl/chasis_y_complementos/cadera_21mm/cadera_21mm.stl",
+    "material": "PETG",
+    "status": "Variante / pieza de placa; confirmar montaje",
+    "id": "ELT-052",
+    "filename": "052_pinon_cadera_21mm_pinon_right"
+  },
+  {
+    "name": "caderas_reforzadas_izquierdo_eje_abs",
+    "source": "entrega_2/impresion/ajustes_de_prueba/caderas_reforzadas/caderas_reforzadas.FCStd",
+    "obj": "izquierdo_eje_abs",
+    "stl": "cad/stl/chasis_y_complementos/caderas_reforzadas/placa_caderas_reforzadas.stl",
+    "material": "Por confirmar",
+    "status": "Variante / pieza de placa; confirmar montaje",
+    "id": "ELT-053",
+    "filename": "053_caderas_reforzadas_izquierdo_eje_abs"
+  },
+  {
+    "name": "caderas_reforzadas_izquierdo_corona",
+    "source": "entrega_2/impresion/ajustes_de_prueba/caderas_reforzadas/caderas_reforzadas.FCStd",
+    "obj": "izquierdo_corona",
+    "stl": "cad/stl/chasis_y_complementos/caderas_reforzadas/placa_caderas_reforzadas.stl",
+    "material": "ABS",
+    "status": "Variante / pieza de placa; confirmar montaje",
+    "id": "ELT-054",
+    "filename": "054_caderas_reforzadas_izquierdo_corona"
+  },
+  {
+    "name": "caderas_reforzadas_izquierdo_adaptador_femur",
+    "source": "entrega_2/impresion/ajustes_de_prueba/caderas_reforzadas/caderas_reforzadas.FCStd",
+    "obj": "izquierdo_adaptador_femur",
+    "stl": "cad/stl/chasis_y_complementos/caderas_reforzadas/placa_caderas_reforzadas.stl",
+    "material": "Por confirmar",
+    "status": "Variante / pieza de placa; confirmar montaje",
+    "id": "ELT-055",
+    "filename": "055_caderas_reforzadas_izquierdo_adaptador_femur"
+  },
+  {
+    "name": "caderas_reforzadas_izquierdo_apoyo_1",
+    "source": "entrega_2/impresion/ajustes_de_prueba/caderas_reforzadas/caderas_reforzadas.FCStd",
+    "obj": "izquierdo_apoyo_1",
+    "stl": "cad/stl/chasis_y_complementos/caderas_reforzadas/placa_caderas_reforzadas.stl",
+    "material": "Por confirmar",
+    "status": "Variante / pieza de placa; confirmar montaje",
+    "id": "ELT-056",
+    "filename": "056_caderas_reforzadas_izquierdo_apoyo_1"
+  },
+  {
+    "name": "caderas_reforzadas_izquierdo_apoyo_2",
+    "source": "entrega_2/impresion/ajustes_de_prueba/caderas_reforzadas/caderas_reforzadas.FCStd",
+    "obj": "izquierdo_apoyo_2",
+    "stl": "cad/stl/chasis_y_complementos/caderas_reforzadas/placa_caderas_reforzadas.stl",
+    "material": "Por confirmar",
+    "status": "Variante / pieza de placa; confirmar montaje",
+    "id": "ELT-057",
+    "filename": "057_caderas_reforzadas_izquierdo_apoyo_2"
+  },
+  {
+    "name": "caderas_reforzadas_izquierdo_apoyo_3",
+    "source": "entrega_2/impresion/ajustes_de_prueba/caderas_reforzadas/caderas_reforzadas.FCStd",
+    "obj": "izquierdo_apoyo_3",
+    "stl": "cad/stl/chasis_y_complementos/caderas_reforzadas/placa_caderas_reforzadas.stl",
+    "material": "Por confirmar",
+    "status": "Variante / pieza de placa; confirmar montaje",
+    "id": "ELT-058",
+    "filename": "058_caderas_reforzadas_izquierdo_apoyo_3"
+  },
+  {
+    "name": "caderas_reforzadas_izquierdo_esparrago_m3",
+    "source": "entrega_2/impresion/ajustes_de_prueba/caderas_reforzadas/caderas_reforzadas.FCStd",
+    "obj": "izquierdo_esparrago_m3",
+    "stl": "",
+    "material": "Comercial",
+    "status": "Tornilleria de la variante de cadera; no imprimir",
+    "id": "ELT-059",
+    "filename": "059_caderas_reforzadas_izquierdo_esparrago_m3"
+  },
+  {
+    "name": "caderas_reforzadas_izquierdo_arandela",
+    "source": "entrega_2/impresion/ajustes_de_prueba/caderas_reforzadas/caderas_reforzadas.FCStd",
+    "obj": "izquierdo_arandela",
+    "stl": "",
+    "material": "Comercial",
+    "status": "Tornilleria de la variante de cadera; no imprimir",
+    "id": "ELT-060",
+    "filename": "060_caderas_reforzadas_izquierdo_arandela"
+  },
+  {
+    "name": "caderas_reforzadas_izquierdo_tuerca_m3",
+    "source": "entrega_2/impresion/ajustes_de_prueba/caderas_reforzadas/caderas_reforzadas.FCStd",
+    "obj": "izquierdo_tuerca_m3",
+    "stl": "",
+    "material": "Comercial",
+    "status": "Tornilleria de la variante de cadera; no imprimir",
+    "id": "ELT-061",
+    "filename": "061_caderas_reforzadas_izquierdo_tuerca_m3"
+  },
+  {
+    "name": "caderas_reforzadas_derecho_eje_abs",
+    "source": "entrega_2/impresion/ajustes_de_prueba/caderas_reforzadas/caderas_reforzadas.FCStd",
+    "obj": "derecho_eje_abs",
+    "stl": "cad/stl/chasis_y_complementos/caderas_reforzadas/placa_caderas_reforzadas.stl",
+    "material": "Por confirmar",
+    "status": "Variante / pieza de placa; confirmar montaje",
+    "id": "ELT-062",
+    "filename": "062_caderas_reforzadas_derecho_eje_abs"
+  },
+  {
+    "name": "caderas_reforzadas_derecho_corona",
+    "source": "entrega_2/impresion/ajustes_de_prueba/caderas_reforzadas/caderas_reforzadas.FCStd",
+    "obj": "derecho_corona",
+    "stl": "cad/stl/chasis_y_complementos/caderas_reforzadas/placa_caderas_reforzadas.stl",
+    "material": "ABS",
+    "status": "Variante / pieza de placa; confirmar montaje",
+    "id": "ELT-063",
+    "filename": "063_caderas_reforzadas_derecho_corona"
+  },
+  {
+    "name": "caderas_reforzadas_derecho_adaptador_femur",
+    "source": "entrega_2/impresion/ajustes_de_prueba/caderas_reforzadas/caderas_reforzadas.FCStd",
+    "obj": "derecho_adaptador_femur",
+    "stl": "cad/stl/chasis_y_complementos/caderas_reforzadas/placa_caderas_reforzadas.stl",
+    "material": "Por confirmar",
+    "status": "Variante / pieza de placa; confirmar montaje",
+    "id": "ELT-064",
+    "filename": "064_caderas_reforzadas_derecho_adaptador_femur"
+  },
+  {
+    "name": "caderas_reforzadas_derecho_apoyo_1",
+    "source": "entrega_2/impresion/ajustes_de_prueba/caderas_reforzadas/caderas_reforzadas.FCStd",
+    "obj": "derecho_apoyo_1",
+    "stl": "cad/stl/chasis_y_complementos/caderas_reforzadas/placa_caderas_reforzadas.stl",
+    "material": "Por confirmar",
+    "status": "Variante / pieza de placa; confirmar montaje",
+    "id": "ELT-065",
+    "filename": "065_caderas_reforzadas_derecho_apoyo_1"
+  },
+  {
+    "name": "caderas_reforzadas_derecho_apoyo_2",
+    "source": "entrega_2/impresion/ajustes_de_prueba/caderas_reforzadas/caderas_reforzadas.FCStd",
+    "obj": "derecho_apoyo_2",
+    "stl": "cad/stl/chasis_y_complementos/caderas_reforzadas/placa_caderas_reforzadas.stl",
+    "material": "Por confirmar",
+    "status": "Variante / pieza de placa; confirmar montaje",
+    "id": "ELT-066",
+    "filename": "066_caderas_reforzadas_derecho_apoyo_2"
+  },
+  {
+    "name": "caderas_reforzadas_derecho_apoyo_3",
+    "source": "entrega_2/impresion/ajustes_de_prueba/caderas_reforzadas/caderas_reforzadas.FCStd",
+    "obj": "derecho_apoyo_3",
+    "stl": "cad/stl/chasis_y_complementos/caderas_reforzadas/placa_caderas_reforzadas.stl",
+    "material": "Por confirmar",
+    "status": "Variante / pieza de placa; confirmar montaje",
+    "id": "ELT-067",
+    "filename": "067_caderas_reforzadas_derecho_apoyo_3"
+  },
+  {
+    "name": "caderas_reforzadas_derecho_esparrago_m3",
+    "source": "entrega_2/impresion/ajustes_de_prueba/caderas_reforzadas/caderas_reforzadas.FCStd",
+    "obj": "derecho_esparrago_m3",
+    "stl": "",
+    "material": "Comercial",
+    "status": "Tornilleria de la variante de cadera; no imprimir",
+    "id": "ELT-068",
+    "filename": "068_caderas_reforzadas_derecho_esparrago_m3"
+  },
+  {
+    "name": "caderas_reforzadas_derecho_arandela",
+    "source": "entrega_2/impresion/ajustes_de_prueba/caderas_reforzadas/caderas_reforzadas.FCStd",
+    "obj": "derecho_arandela",
+    "stl": "",
+    "material": "Comercial",
+    "status": "Tornilleria de la variante de cadera; no imprimir",
+    "id": "ELT-069",
+    "filename": "069_caderas_reforzadas_derecho_arandela"
+  },
+  {
+    "name": "caderas_reforzadas_derecho_tuerca_m3",
+    "source": "entrega_2/impresion/ajustes_de_prueba/caderas_reforzadas/caderas_reforzadas.FCStd",
+    "obj": "derecho_tuerca_m3",
+    "stl": "",
+    "material": "Comercial",
+    "status": "Tornilleria de la variante de cadera; no imprimir",
+    "id": "ELT-070",
+    "filename": "070_caderas_reforzadas_derecho_tuerca_m3"
+  },
+  {
+    "name": "caderas_corona_plana_izquierdo",
+    "source": "entrega_2/impresion/ajustes_de_prueba/caderas_reforzadas/caderas_corona_plana.FCStd",
+    "obj": "izquierdo",
+    "stl": "cad/stl/chasis_y_complementos/caderas_reforzadas/placa_caderas_corona_plana.stl",
+    "material": "ABS",
+    "status": "Variante / pieza de placa; confirmar montaje",
+    "id": "ELT-071",
+    "filename": "071_caderas_corona_plana_izquierdo"
+  },
+  {
+    "name": "caderas_corona_plana_derecho",
+    "source": "entrega_2/impresion/ajustes_de_prueba/caderas_reforzadas/caderas_corona_plana.FCStd",
+    "obj": "derecho",
+    "stl": "cad/stl/chasis_y_complementos/caderas_reforzadas/placa_caderas_corona_plana.stl",
+    "material": "ABS",
+    "status": "Variante / pieza de placa; confirmar montaje",
+    "id": "ELT-072",
+    "filename": "072_caderas_corona_plana_derecho"
+  },
+  {
+    "name": "front_strut",
+    "source": "entrega/cad/ensamble/eltronico_patas.FCStd",
+    "obj": "FrontStrut",
+    "stl": "",
+    "material": "Por confirmar",
+    "status": "Referencia del ensamble; verificar revision fisica",
+    "id": "ELT-073",
+    "filename": "073_front_strut"
+  },
+  {
+    "name": "mpu6050_mount_bossv23_1",
+    "source": "entrega/cad/ensamble/eltronico_patas.FCStd",
+    "obj": "MPU6050MountBossV23_1",
+    "stl": "",
+    "material": "Por confirmar",
+    "status": "Referencia del ensamble; verificar revision fisica",
+    "id": "ELT-074",
+    "filename": "074_mpu6050_mount_bossv23_1"
+  },
+  {
+    "name": "neo_pixel_tabv23_1",
+    "source": "entrega/cad/ensamble/eltronico_patas.FCStd",
+    "obj": "NeoPixelTabV23_1",
+    "stl": "",
+    "material": "Por confirmar",
+    "status": "Referencia del ensamble; verificar revision fisica",
+    "id": "ELT-075",
+    "filename": "075_neo_pixel_tabv23_1"
+  },
+  {
+    "name": "pca9685_base_postv25_1",
+    "source": "entrega/cad/ensamble/eltronico_patas.FCStd",
+    "obj": "PCA9685BasePostV25_1",
+    "stl": "",
+    "material": "Por confirmar",
+    "status": "Referencia del ensamble; verificar revision fisica",
+    "id": "ELT-076",
+    "filename": "076_pca9685_base_postv25_1"
+  },
+  {
+    "name": "pi_camera_carrierv27",
+    "source": "entrega/cad/ensamble/eltronico_patas.FCStd",
+    "obj": "PiCameraCarrierV27",
+    "stl": "",
+    "material": "Por confirmar",
+    "status": "Referencia del ensamble; verificar revision fisica",
+    "id": "ELT-077",
+    "filename": "077_pi_camera_carrierv27"
+  },
+  {
+    "name": "pololu1405_mountv23_1",
+    "source": "entrega/cad/ensamble/eltronico_patas.FCStd",
+    "obj": "Pololu1405MountV23_1",
+    "stl": "",
+    "material": "Por confirmar",
+    "status": "Referencia del ensamble; verificar revision fisica",
+    "id": "ELT-078",
+    "filename": "078_pololu1405_mountv23_1"
+  },
+  {
+    "name": "pololu1405_wall_spacerv26",
+    "source": "entrega/cad/ensamble/eltronico_patas.FCStd",
+    "obj": "Pololu1405WallSpacerV26",
+    "stl": "",
+    "material": "Por confirmar",
+    "status": "Referencia del ensamble; verificar revision fisica",
+    "id": "ELT-079",
+    "filename": "079_pololu1405_wall_spacerv26"
+  },
+  {
+    "name": "servobec_cradlev26_1",
+    "source": "entrega/cad/ensamble/eltronico_patas.FCStd",
+    "obj": "ServoBECCradleV26_1",
+    "stl": "",
+    "material": "Por confirmar",
+    "status": "Referencia del ensamble; verificar revision fisica",
+    "id": "ELT-080",
+    "filename": "080_servobec_cradlev26_1"
+  },
+  {
+    "name": "servobec_cradlev26_2",
+    "source": "entrega/cad/ensamble/eltronico_patas.FCStd",
+    "obj": "ServoBECCradleV26_2",
+    "stl": "",
+    "material": "Por confirmar",
+    "status": "Referencia del ensamble; verificar revision fisica",
+    "id": "ELT-081",
+    "filename": "081_servobec_cradlev26_2"
+  },
+  {
+    "name": "servobec_cradlev26_3",
+    "source": "entrega/cad/ensamble/eltronico_patas.FCStd",
+    "obj": "ServoBECCradleV26_3",
+    "stl": "",
+    "material": "Por confirmar",
+    "status": "Referencia del ensamble; verificar revision fisica",
+    "id": "ELT-082",
+    "filename": "082_servobec_cradlev26_3"
+  },
+  {
+    "name": "speaker_cradlev23",
+    "source": "entrega/cad/ensamble/eltronico_patas.FCStd",
+    "obj": "SpeakerCradleV23",
+    "stl": "",
+    "material": "Por confirmar",
+    "status": "Referencia del ensamble; verificar revision fisica",
+    "id": "ELT-083",
+    "filename": "083_speaker_cradlev23"
+  },
+  {
+    "name": "speaker_lid_postv23_1",
+    "source": "entrega/cad/ensamble/eltronico_patas.FCStd",
+    "obj": "SpeakerLidPostV23_1",
+    "stl": "",
+    "material": "Por confirmar",
+    "status": "Referencia del ensamble; verificar revision fisica",
+    "id": "ELT-084",
+    "filename": "084_speaker_lid_postv23_1"
+  },
+  {
+    "name": "referencia_hip_servo_left_output_link",
+    "source": "entrega/cad/ensamble/eltronico_patas.FCStd",
+    "obj": "V50_HipServoLeftOutputLink",
+    "stl": "",
+    "material": "ABS",
+    "status": "Referencia del ensamble; verificar revision fisica",
+    "id": "ELT-085",
+    "filename": "085_referencia_hip_servo_left_output_link"
+  },
+  {
+    "name": "referencia_hip_servo_right_output_link",
+    "source": "entrega/cad/ensamble/eltronico_patas.FCStd",
+    "obj": "V50_HipServoRightOutputLink",
+    "stl": "",
+    "material": "ABS",
+    "status": "Referencia del ensamble; verificar revision fisica",
+    "id": "ELT-086",
+    "filename": "086_referencia_hip_servo_right_output_link"
+  },
+  {
+    "name": "referencia_hip_motor_pinion_left",
+    "source": "entrega/cad/ensamble/eltronico_patas.FCStd",
+    "obj": "V50_HipMotorPinionLeft",
+    "stl": "",
+    "material": "PETG",
+    "status": "Referencia del ensamble; verificar revision fisica",
+    "id": "ELT-087",
+    "filename": "087_referencia_hip_motor_pinion_left"
+  },
+  {
+    "name": "referencia_hip_motor_pinion_right",
+    "source": "entrega/cad/ensamble/eltronico_patas.FCStd",
+    "obj": "V50_HipMotorPinionRight",
+    "stl": "",
+    "material": "PETG",
+    "status": "Referencia del ensamble; verificar revision fisica",
+    "id": "ELT-088",
+    "filename": "088_referencia_hip_motor_pinion_right"
+  },
+  {
+    "name": "engranaje_superior",
+    "source": "entrega/cad/ensamble/eltronico_patas.FCStd",
+    "obj": "Engranaje_superior",
+    "stl": "",
+    "material": "PETG",
+    "status": "Referencia del ensamble; verificar revision fisica",
+    "id": "ELT-089",
+    "filename": "089_engranaje_superior"
+  },
+  {
+    "name": "engranaje_inferior",
+    "source": "entrega/cad/ensamble/eltronico_patas.FCStd",
+    "obj": "Engranaje_inferior",
+    "stl": "",
+    "material": "PETG",
+    "status": "Referencia del ensamble; verificar revision fisica",
+    "id": "ELT-090",
+    "filename": "090_engranaje_inferior"
+  },
+  {
+    "name": "eje_retractil",
+    "source": "entrega/cad/ensamble/eltronico_patas.FCStd",
+    "obj": "Eje_retractil",
+    "stl": "",
+    "material": "Por confirmar",
+    "status": "Referencia del ensamble; verificar revision fisica",
+    "id": "ELT-091",
+    "filename": "091_eje_retractil"
+  },
+  {
+    "name": "geometria_soporte_eje_exterior",
+    "source": "entrega/cad/ensamble/eltronico_patas.FCStd",
+    "obj": "geometria_soporte_eje_exterior",
+    "stl": "",
+    "material": "Por confirmar",
+    "status": "Referencia del ensamble; verificar revision fisica",
+    "id": "ELT-092",
+    "filename": "092_geometria_soporte_eje_exterior"
+  },
+  {
+    "name": "geometria_soporte_eje_interior",
+    "source": "entrega/cad/ensamble/eltronico_patas.FCStd",
+    "obj": "geometria_soporte_eje_interior",
+    "stl": "",
+    "material": "Por confirmar",
+    "status": "Referencia del ensamble; verificar revision fisica",
+    "id": "ELT-093",
+    "filename": "093_geometria_soporte_eje_interior"
+  },
+  {
+    "name": "llave_cadera_izquierda",
+    "source": "entrega/cad/ensamble/eltronico_patas.FCStd",
+    "obj": "llave_cadera_izquierda",
+    "stl": "",
+    "material": "Por confirmar",
+    "status": "Referencia del ensamble; verificar revision fisica",
+    "id": "ELT-094",
+    "filename": "094_llave_cadera_izquierda"
+  },
+  {
+    "name": "llave_cadera_derecha",
+    "source": "entrega/cad/ensamble/eltronico_patas.FCStd",
+    "obj": "llave_cadera_derecha",
+    "stl": "",
+    "material": "Por confirmar",
+    "status": "Referencia del ensamble; verificar revision fisica",
+    "id": "ELT-095",
+    "filename": "095_llave_cadera_derecha"
+  },
+  {
+    "name": "soporte_nuevo_izquierdo",
+    "source": "entrega/cad/ensamble/eltronico_patas.FCStd",
+    "obj": "soporte_nuevo_izquierdo",
+    "stl": "",
+    "material": "Por confirmar",
+    "status": "Referencia del ensamble; verificar revision fisica",
+    "id": "ELT-096",
+    "filename": "096_soporte_nuevo_izquierdo"
+  },
+  {
+    "name": "soporte_nuevo_derecho",
+    "source": "entrega/cad/ensamble/eltronico_patas.FCStd",
+    "obj": "soporte_nuevo_derecho",
+    "stl": "",
+    "material": "Por confirmar",
+    "status": "Referencia del ensamble; verificar revision fisica",
+    "id": "ELT-097",
+    "filename": "097_soporte_nuevo_derecho"
+  },
+  {
+    "name": "raspberry_pi_4b",
+    "source": "entrega/cad/ensamble/eltronico_patas.FCStd",
+    "obj": "V50_RaspberryPi4B_STEP_V23",
+    "objects": [
+      "V50_RaspberryPi4B_STEP_V23"
+    ],
+    "stl": "",
+    "material": "Comercial",
+    "status": "Referencia CAD de componente comprado; no fabricar",
+    "id": "ELT-098",
+    "filename": "098_raspberry_pi_4b"
+  },
+  {
+    "name": "camara_pi",
+    "source": "entrega/cad/ensamble/eltronico_patas.FCStd",
+    "obj": "V50_PiCameraBoardV24",
+    "objects": [
+      "V50_PiCameraBoardV24",
+      "V50_PiCameraLensV24"
+    ],
+    "stl": "",
+    "material": "Comercial",
+    "status": "Referencia CAD de componente comprado; no fabricar",
+    "id": "ELT-099",
+    "filename": "099_camara_pi"
+  },
+  {
+    "name": "driver_pca9685",
+    "source": "entrega/cad/ensamble/eltronico_patas.FCStd",
+    "obj": "V50_AdafruitPCA9685_815_STEP_V23",
+    "objects": [
+      "V50_AdafruitPCA9685_815_STEP_V23"
+    ],
+    "stl": "",
+    "material": "Comercial",
+    "status": "Referencia comercial: solo PCB; conectores y pines en el modelo 3D",
+    "id": "ELT-100",
+    "filename": "100_driver_pca9685",
+    "projection": "pcb"
+  },
+  {
+    "name": "imu_mpu6050",
+    "source": "entrega/cad/ensamble/eltronico_patas.FCStd",
+    "obj": "V50_MPU6050BoardV23",
+    "objects": [
+      "V50_MPU6050BoardV23"
+    ],
+    "stl": "",
+    "material": "Comercial",
+    "status": "Referencia CAD de componente comprado; no fabricar",
+    "id": "ELT-101",
+    "filename": "101_imu_mpu6050"
+  },
+  {
+    "name": "altavoz",
+    "source": "entrega/cad/ensamble/eltronico_patas.FCStd",
+    "obj": "V50_Speaker1890V23",
+    "objects": [
+      "V50_Speaker1890V23"
+    ],
+    "stl": "",
+    "material": "Comercial",
+    "status": "Referencia CAD de componente comprado; no fabricar",
+    "id": "ELT-102",
+    "filename": "102_altavoz"
+  },
+  {
+    "name": "bola_loca_retractil",
+    "source": "entrega/cad/ensamble/eltronico_patas.FCStd",
+    "obj": "V50_Pololu951RetractV24",
+    "objects": [
+      "V50_Pololu951RetractV24"
+    ],
+    "stl": "",
+    "material": "Comercial",
+    "status": "Referencia CAD de componente comprado; no fabricar",
+    "id": "ELT-103",
+    "filename": "103_bola_loca_retractil"
+  },
+  {
+    "name": "bolas_chasis",
+    "source": "entrega/cad/ensamble/eltronico_patas.FCStd",
+    "obj": "bola_0",
+    "objects": [
+      "bola_0"
+    ],
+    "stl": "",
+    "material": "Comercial",
+    "status": "Referencia CAD de componente comprado; no fabricar",
+    "id": "ELT-104",
+    "filename": "104_bolas_chasis"
+  },
+  {
+    "name": "servo_parallax",
+    "source": "entrega/cad/ensamble/eltronico_patas.FCStd",
+    "obj": "HipLeftCase",
+    "objects": [
+      "HipLeftCase",
+      "HipLeftMountEars",
+      "HipLeftBoss",
+      "HipLeftSpline25T",
+      "HipLeftCableExit"
+    ],
+    "stl": "",
+    "material": "Comercial",
+    "status": "Referencia CAD de componente comprado; no fabricar",
+    "id": "ELT-105",
+    "filename": "105_servo_parallax"
+  },
+  {
+    "name": "microservo",
+    "source": "entrega/cad/ensamble/eltronico_patas.FCStd",
+    "obj": "V50_FrontMicroCase",
+    "objects": [
+      "V50_FrontMicroCase",
+      "V50_FrontMicroLid",
+      "V50_FrontMicroEar_1",
+      "V50_FrontMicroEar1",
+      "V50_FrontMicroBoss",
+      "V50_FrontMicroSpline",
+      "V50_FrontMicroHornHub",
+      "V50_FrontMicroHornArm"
+    ],
+    "stl": "",
+    "material": "Comercial",
+    "status": "Referencia CAD de componente comprado; no fabricar",
+    "id": "ELT-106",
+    "filename": "106_microservo"
+  },
+  {
+    "name": "bateria_lipo_1100",
+    "source": "entrega/cad/ensamble/eltronico_patas.FCStd",
+    "obj": "bateria_lipo_1100",
+    "objects": [
+      "bateria_lipo_1100"
+    ],
+    "stl": "",
+    "material": "Comercial",
+    "status": "Referencia CAD de componente comprado; no fabricar",
+    "id": "ELT-107",
+    "filename": "107_bateria_lipo_1100"
+  },
+  {
+    "name": "tuerca_tobillo",
+    "source": "entrega/cad/ensamble/eltronico_patas.FCStd",
+    "obj": "derecha_tuerca_tobillo",
+    "objects": [
+      "derecha_tuerca_tobillo"
+    ],
+    "stl": "",
+    "material": "Comercial",
+    "status": "Referencia CAD de componente comprado; no fabricar",
+    "id": "ELT-108",
+    "filename": "108_tuerca_tobillo"
+  },
+  {
+    "name": "tornillo_engranaje_servo",
+    "source": "entrega/cad/ensamble/eltronico_patas.FCStd",
+    "obj": "Tornillo_engranaje_servo",
+    "objects": [
+      "Tornillo_engranaje_servo"
+    ],
+    "stl": "",
+    "material": "Comercial",
+    "status": "Referencia CAD de componente comprado; no fabricar",
+    "id": "ELT-109",
+    "filename": "109_tornillo_engranaje_servo"
+  },
+  {
+    "name": "conector_servo",
+    "source": "entrega/cad/ensamble/eltronico_patas.FCStd",
+    "obj": "V50_PCA9685ServoPlugHipRight",
+    "objects": [
+      "V50_PCA9685ServoPlugHipRight"
+    ],
+    "stl": "",
+    "material": "Comercial",
+    "status": "Referencia CAD de componente comprado; no fabricar",
+    "id": "ELT-110",
+    "filename": "110_conector_servo"
+  }
+]

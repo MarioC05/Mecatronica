@@ -1,0 +1,29 @@
+\section{Pinout de señales}
+\label{tab:pinout}
+BCM identifica el GPIO; «físico» indica su posición en el conector de 40 pines. La PCB se intercala en ECHO, sin cambiar la asignación del software.
+\begin{table}[H]\centering\small
+\begin{tabularx}{\linewidth}{@{}X l l@{}}
+\toprule Señal & Canal / BCM & Pin físico \\\midrule
+Cadera derecha: PWM / feedback & PCA0 / BCM27 & 13 (feedback) \\
+Cadera izquierda: PWM / feedback & PCA1 / BCM17 & 11 (feedback) \\
+Rodilla derecha: PWM / feedback & PCA2 / BCM5 & 29 (feedback) \\
+Rodilla izquierda: PWM / feedback & PCA3 / BCM6 & 31 (feedback) \\
+Apoyo delantero MG90S & PCA4 & Sin feedback \\
+I²C SDA / SCL: PCA9685 e IMU & BCM2 / BCM3 & 3 / 5 \\
+NeoPixel DIN & BCM10 & 19 \\
+Receptor IR: OUT / S & BCM18 & 12 \\
+HC-SR04 TRIG: PCB J9.1 & BCM13 (*) & 33 \\
+HC-SR04 ECHO\_GPIO: PCB J9.2 & BCM14 (*) & 8 \\
+Masa de la Pi: PCB J9.3 / GND común & GND & 6, por ejemplo \\
+Entrada regulada de alimentación de la Pi & 5 V & 2 \\
+Salida lógica de la Pi & 3V3 & 1 \\
+\bottomrule
+\end{tabularx}
+\caption{Canales y GPIO de la configuración entregada.}
+\end{table}
+(*) BCM13/14 son los valores por defecto de \texttt{servos\_tui.py}; comprobar que coinciden con el cableado y los argumentos del servidor. BCM14 tiene función alternativa UART TXD. No mezclar esta tabla con la asignación del Fritzing histórico.
+\begin{figure}[H]\centering
+\includegraphics[width=.94\linewidth]{esquema_ultrasonidos_actual.pdf}
+\caption{HC-SR04 conectado a J8 y Raspberry a J9. La adaptación de ECHO se realiza dentro de la PCB; no se intercala otro divisor externo.}
+\end{figure}
+Receptor IR: VCC a 3V3 y GND a masa común; identificar las patillas por su serigrafía. Para I²C, conservar SDA, SCL y masa común; VCC del PCA9685 es lógica a 3,3 V y no equivale a V+ de los servos.

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 297 210"><rect width="297" height="210" fill="white"/><g font-family="DejaVu Sans, sans-serif"><rect x="7" y="7" width="283" height="196" fill="none" stroke="#263b48" stroke-width="0.35"/><text x="12" y="15" font-size="3.3" text-anchor="start" font-weight="bold" fill="#182a36" stroke="none">ELTRONICO / DESPIECE Y REPUESTOS</text><text x="285" y="15" font-size="3.8" text-anchor="end" font-weight="bold" fill="#182a36" stroke="none">ELT-061</text><text x="12" y="22" font-size="3.7" text-anchor="start" font-weight="bold" fill="#182a36" stroke="none">caderas reforzadas izquierdo tuerca m3</text><path d="M7,26 L290,26" fill="none" stroke="#263b48" stroke-width="0.18"/><text x="12" y="31" font-size="2.5" text-anchor="start" font-weight="normal" fill="#182a36" stroke="none">Tornilleria de la variante de cadera; no imprimir</text><text x="86" y="37" font-size="2.5" text-anchor="middle" font-weight="normal" fill="#182a36" stroke="none">PLANTA</text><text x="86" y="106" font-size="2.5" text-anchor="middle" font-weight="normal" fill="#182a36" stroke="none">ALZADO</text><text x="225" y="37" font-size="2.5" text-anchor="middle" font-weight="normal" fill="#182a36" stroke="none">PERFIL</text><text x="225" y="106" font-size="2.5" text-anchor="middle" font-weight="normal" fill="#182a36" stroke="none">ISOMETRICA</text><path d="M7,164 L290,164" fill="none" stroke="#263b48" stroke-width="0.18"/><text x="12" y="170" font-size="2.3" text-anchor="start" font-weight="normal" fill="#182a36" stroke="none">Unidades: mm  |  Cotas nominales del CAD, sin tolerancias asignadas  |  Proyeccion: tercer diedro</text><text x="12" y="175" font-size="2.3" text-anchor="start" font-weight="normal" fill="#182a36" stroke="none">Envolvente local: 6.35 x 5.5 x 2.4 mm. Los diametros marcados corresponden a aristas visibles.</text><text x="12" y="180" font-size="2.4" text-anchor="start" font-weight="normal" fill="#182a36" stroke="none">Material: Comercial  |  Escala: 5:1  |  A4 horizontal  |  19/12/2026</text><text x="12" y="185" font-size="2.0" text-anchor="start" font-weight="normal" fill="#182a36" stroke="none">Fuente: entrega_2/impresion/ajustes_de_prueba/caderas_reforzadas/caderas_reforzadas.FCStd :: izquierdo_tuerca_m3</text><text x="12" y="195" font-size="1.85" text-anchor="start" font-weight="normal" fill="#182a36" stroke="none">STL: sin STL individual en entrega; referencia del ensamble</text><text x="12" y="200" font-size="2.1" text-anchor="start" font-weight="normal" fill="#182a36" stroke="none">Geometria y acotacion editables en FreeCAD / TechDraw. No deducir roscas ni ajustes de los modelos comerciales.</text></g><g transform="translate(86,64)"><g   fill="none"
+   stroke="rgb(0, 0, 0)"
+   stroke-linecap="butt"
+   stroke-linejoin="miter"
+   stroke-width="0.22"
+   transform="scale(1, -1)"
+  >
+<path id= "1" d=" M 15.8771 0 L 7.93857 -13.75 " />
+<path id= "2" d=" M 7.93857 13.75 L 15.8771 3.55271e-15 " />
+<path id= "3" d=" M 7.93857 -13.75 L -7.93857 -13.75 " />
+<path id= "4" d=" M -7.93857 13.75 L 7.93857 13.75 " />
+<path id= "5" d=" M -7.93857 -13.75 L -15.8771 0 " />
+<path id= "6" d=" M -15.8771 0 L -7.93857 13.75 " />
+<circle cx ="0" cy ="0" r ="7.5" /></g>
+</g><g transform="translate(86,133)"><g   fill="none"
+   stroke="rgb(0, 0, 0)"
+   stroke-linecap="butt"
+   stroke-linejoin="miter"
+   stroke-width="0.22"
+   transform="scale(1, -1)"
+  >
+<path id= "1" d=" M 15.8771 6 L 15.8771 -6 " />
+<path id= "2" d=" M 7.93857 6 L 7.93857 -6 " />
+<path id= "3" d=" M 7.93857 6 L 15.8771 6 " />
+<path id= "4" d=" M 7.93857 -6 L 15.8771 -6 " />
+<path id= "5" d=" M -7.93857 6 L 7.93857 6 " />
+<path id= "6" d=" M -15.8771 6 L -7.93857 6 " />
+<path id= "7" d=" M -7.93857 -6 L 7.93857 -6 " />
+<path id= "8" d=" M -15.8771 -6 L -7.93857 -6 " />
+<path id= "9" d=" M -7.93857 6 L -7.93857 -6 " />
+<path id= "10" d=" M -15.8771 6 L -15.8771 -6 " />
+</g>
+</g><g transform="translate(225,64)"><g   fill="none"
+   stroke="rgb(0, 0, 0)"
+   stroke-linecap="butt"
+   stroke-linejoin="miter"
+   stroke-width="0.22"
+   transform="scale(1, -1)"
+  >
+<path id= "1" d=" M 0 6 L -2.66454e-15 -6 " />
+<path id= "2" d=" M 13.75 6 L 13.75 -6 " />
+<path id= "3" d=" M 0 6 L 13.75 6 " />
+<path id= "4" d=" M 0 -6 L 13.75 -6 " />
+<path id= "5" d=" M -13.75 6 L -13.75 -6 " />
+<path id= "6" d=" M -13.75 6 L -3.55271e-15 6 " />
+<path id= "7" d=" M -13.75 -6 L -3.55271e-15 -6 " />
+</g>
+</g><g transform="translate(225,133)"><g   fill="none"
+   stroke="rgb(0, 0, 0)"
+   stroke-linecap="butt"
+   stroke-linejoin="miter"
+   stroke-width="0.22"
+   transform="scale(1, -1)"
+  >
+<path id= "1" d=" M 11.2268 11.3808 L 11.2268 1.58283 " />
+<path id= "2" d=" M 15.3361 2.52647 L 15.3361 -7.27149 " />
+<path id= "3" d=" M 11.2268 11.3808 L 15.3361 2.52647 " />
+<path id= "4" d=" M 11.2268 1.58283 L 15.3361 -7.27149 " />
+<path id= "5" d=" M -4.1093 13.7533 L -4.1093 3.95534 " />
+<path id= "6" d=" M -4.1093 13.7533 L 11.2268 11.3808 " />
+<path id= "7" d=" M -4.1093 3.95534 L 11.2268 1.58283 " />
+<path id= "8" d=" M 15.3361 -7.27149 L 4.1093 -13.7533 " />
+<path id= "9" d=" M -15.3361 7.27149 L -4.1093 13.7533 " />
+<path id= "10" d=" M -15.3361 -2.52647 L -4.1093 3.95534 " />
+<path id= "11" d=" M 4.1093 -13.7533 L -11.2268 -11.3808 " />
+<path id= "12" d=" M -11.2268 -11.3808 L -15.3361 -2.52647 " />
+<path d="M-5.3033 -1.83712 A7.5 4.33013 -9.73842e-15 0 0 7.5 -4.89898" />
+<path d="M7.5 -4.89898 A7.5 4.33013 -9.73842e-15 0 0 -7.5 -4.89898" />
+<path d="M-7.5 -4.89898 A7.5 4.33013 -9.73842e-15 0 0 -5.3033 -1.83712" />
+<path id= "16" d=" M -15.3361 7.27149 L -15.3361 -2.52647 " />
+</g>
+</g><path d="M70.12286759728529,77.75 L70.12286759728529,87.25" fill="none" stroke="#263b48" stroke-width="0.18"/><path d="M101.87713240271471,77.75 L101.87713240271471,87.25" fill="none" stroke="#263b48" stroke-width="0.18"/><path d="M70.12286759728529,85.75 L101.87713240271471,85.75" fill="none" stroke="#263b48" stroke-width="0.18"/><path d="M70.12286759728529,85.75 l2,-0.65 l0,1.3 Z" fill="#263b48"/><path d="M101.87713240271471,85.75 l-2,-0.65 l0,1.3 Z" fill="#263b48"/><rect x="79.0" y="82.25" width="14" height="3.6" fill="white"/><text x="86.0" y="85.05" font-size="2.7" text-anchor="middle" font-weight="normal" fill="#182a36" stroke="none">6.35</text><path d="M70.12286759728529,50.25 L60.62286759728529,50.25" fill="none" stroke="#263b48" stroke-width="0.18"/><path d="M70.12286759728529,77.75 L60.62286759728529,77.75" fill="none" stroke="#263b48" stroke-width="0.18"/><path d="M62.12286759728529,50.25 L62.12286759728529,77.75" fill="none" stroke="#263b48" stroke-width="0.18"/><path d="M62.12286759728529,50.25 l-0.65,2 l1.3,0 Z" fill="#263b48"/><path d="M62.12286759728529,77.75 l-0.65,-2 l1.3,0 Z" fill="#263b48"/><g transform="translate(61.12286759728529,64.0) rotate(-90)"><rect x="-7" y="-3" width="14" height="4" fill="white"/><text x="0" y="0" font-size="2.7" text-anchor="middle" font-weight="normal" fill="#182a36" stroke="none">5.5</text></g><path d="M70.12286759728529,126.99999999999999 L60.62286759728529,126.99999999999999" fill="none" stroke="#263b48" stroke-width="0.18"/><path d="M70.12286759728529,139.00000000000003 L60.62286759728529,139.00000000000003" fill="none" stroke="#263b48" stroke-width="0.18"/><path d="M62.12286759728529,126.99999999999999 L62.12286759728529,139.00000000000003" fill="none" stroke="#263b48" stroke-width="0.18"/><path d="M62.12286759728529,126.99999999999999 l-0.65,2 l1.3,0 Z" fill="#263b48"/><path d="M62.12286759728529,139.00000000000003 l-0.65,-2 l1.3,0 Z" fill="#263b48"/><g transform="translate(61.12286759728529,133.0) rotate(-90)"><rect x="-7" y="-3" width="14" height="4" fill="white"/><text x="0" y="0" font-size="2.7" text-anchor="middle" font-weight="normal" fill="#182a36" stroke="none">2.4</text></g><path d="M86.0,64.0 L109,47.2" fill="none" stroke="#263b48" stroke-width="0.18"/><circle cx="86.0" cy="64.0" r=".55" fill="#263b48"/><rect x="110" y="45" width="21" height="4" fill="white"/><text x="111" y="48" font-size="2.6" text-anchor="start" font-weight="normal" fill="#182a36" stroke="none">Ø3</text></svg>

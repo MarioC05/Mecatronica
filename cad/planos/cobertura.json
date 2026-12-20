@@ -1,0 +1,766 @@
+{
+  "objetos_ensamble": {
+    "chasis_r3": "ELT-010",
+    "soporte_pi_bateria": "ELT-011",
+    "PiCaseLid": "ELT-012",
+    "derecha_casquillo_exterior": "ELT-016",
+    "derecha_casquillo_interior": "ELT-017",
+    "derecha_eje": "ELT-018",
+    "derecha_engranaje": "ELT-019",
+    "derecha_pinon_motor": "ELT-020",
+    "izquierda_casquillo_exterior": "ELT-021",
+    "izquierda_casquillo_interior": "ELT-022",
+    "izquierda_eje": "ELT-023",
+    "izquierda_engranaje": "ELT-024",
+    "izquierda_pinon_motor": "ELT-025",
+    "derecha_arandela_engranaje": "ELT-026",
+    "derecha_pie": "ELT-027",
+    "derecha_pierna_inferior": "ELT-028",
+    "derecha_pierna_superior": "ELT-029",
+    "derecha_retencion_eje": "ELT-030",
+    "derecha_suela": "ELT-031",
+    "derecha_tapa_pinon": "ELT-032",
+    "izquierda_arandela_engranaje": "ELT-033",
+    "izquierda_pie": "ELT-034",
+    "izquierda_pierna_inferior": "ELT-035",
+    "izquierda_pierna_superior": "ELT-036",
+    "izquierda_retencion_eje": "ELT-037",
+    "izquierda_suela": "ELT-038",
+    "izquierda_tapa_pinon": "ELT-039",
+    "FrontStrut": "ELT-073",
+    "MPU6050MountBossV23_1": "ELT-074",
+    "NeoPixelTabV23_1": "ELT-075",
+    "PCA9685BasePostV25_1": "ELT-076",
+    "PiCameraCarrierV27": "ELT-077",
+    "Pololu1405MountV23_1": "ELT-078",
+    "Pololu1405WallSpacerV26": "ELT-079",
+    "ServoBECCradleV26_1": "ELT-080",
+    "ServoBECCradleV26_2": "ELT-081",
+    "ServoBECCradleV26_3": "ELT-082",
+    "SpeakerCradleV23": "ELT-083",
+    "SpeakerLidPostV23_1": "ELT-084",
+    "V50_HipServoLeftOutputLink": "ELT-085",
+    "V50_HipServoRightOutputLink": "ELT-086",
+    "V50_HipMotorPinionLeft": "ELT-087",
+    "V50_HipMotorPinionRight": "ELT-088",
+    "Engranaje_superior": "ELT-089",
+    "Engranaje_inferior": "ELT-090",
+    "Eje_retractil": "ELT-091",
+    "geometria_soporte_eje_exterior": "ELT-092",
+    "geometria_soporte_eje_interior": "ELT-093",
+    "llave_cadera_izquierda": "ELT-094",
+    "llave_cadera_derecha": "ELT-095",
+    "soporte_nuevo_izquierdo": "ELT-096",
+    "soporte_nuevo_derecho": "ELT-097",
+    "V50_RaspberryPi4B_STEP_V23": "ELT-098",
+    "V50_PiCameraBoardV24": "ELT-099",
+    "V50_PiCameraLensV24": "ELT-099",
+    "V50_AdafruitPCA9685_815_STEP_V23": "ELT-100",
+    "V50_MPU6050BoardV23": "ELT-101",
+    "V50_Speaker1890V23": "ELT-102",
+    "V50_Pololu951RetractV24": "ELT-103",
+    "bola_0": "ELT-104",
+    "HipLeftCase": "ELT-105",
+    "HipLeftMountEars": "ELT-105",
+    "HipLeftBoss": "ELT-105",
+    "HipLeftSpline25T": "ELT-105",
+    "HipLeftCableExit": "ELT-105",
+    "V50_FrontMicroCase": "ELT-106",
+    "V50_FrontMicroLid": "ELT-106",
+    "V50_FrontMicroEar_1": "ELT-106",
+    "V50_FrontMicroEar1": "ELT-106",
+    "V50_FrontMicroBoss": "ELT-106",
+    "V50_FrontMicroSpline": "ELT-106",
+    "V50_FrontMicroHornHub": "ELT-106",
+    "V50_FrontMicroHornArm": "ELT-106",
+    "bateria_lipo_1100": "ELT-107",
+    "derecha_tuerca_tobillo": "ELT-108",
+    "Tornillo_engranaje_servo": "ELT-109",
+    "V50_PCA9685ServoPlugHipRight": "ELT-110",
+    "MPU6050MountBossV23_2": "ELT-074",
+    "NeoPixelTabV23_2": "ELT-075",
+    "NeoPixelTabV23_3": "ELT-075",
+    "PCA9685BasePostV25_2": "ELT-076",
+    "PCA9685BasePostV25_3": "ELT-076",
+    "PCA9685BasePostV25_4": "ELT-076",
+    "ServoBECCradleV26_4": "ELT-081",
+    "SpeakerLidPostV23_2": "ELT-084",
+    "SpeakerLidPostV23_3": "ELT-084",
+    "bola_1": "ELT-104",
+    "izquierda_tuerca_tobillo": "ELT-108",
+    "HipRightCase": "ELT-105",
+    "HipRightMountEars": "ELT-105",
+    "HipRightBoss": "ELT-105",
+    "HipRightSpline25T": "ELT-105",
+    "HipRightCableExit": "ELT-105",
+    "derecha_KneeRightCase": "ELT-105",
+    "derecha_KneeRightMountEars": "ELT-105",
+    "derecha_KneeRightBoss": "ELT-105",
+    "derecha_KneeRightSpline25T": "ELT-105",
+    "derecha_KneeRightCableExit": "ELT-105",
+    "izquierda_KneeLeftCase": "ELT-105",
+    "izquierda_KneeLeftMountEars": "ELT-105",
+    "izquierda_KneeLeftBoss": "ELT-105",
+    "izquierda_KneeLeftSpline25T": "ELT-105",
+    "izquierda_KneeLeftCableExit": "ELT-105"
+  },
+  "archivos_stl": [
+    {
+      "stl": "cad/stl/chasis_y_complementos/cadera_21mm/cadera_21mm.stl",
+      "tipo": "Pieza individual",
+      "laminas_relacionadas": [
+        "ELT-051",
+        "ELT-052"
+      ]
+    },
+    {
+      "stl": "cad/stl/chasis_y_complementos/caderas_reforzadas/cadera_banda_mas050_derecho.stl",
+      "tipo": "Pieza individual",
+      "laminas_relacionadas": [
+        "ELT-001"
+      ]
+    },
+    {
+      "stl": "cad/stl/chasis_y_complementos/caderas_reforzadas/cadera_monopieza_derecho.stl",
+      "tipo": "Pieza individual",
+      "laminas_relacionadas": [
+        "ELT-002"
+      ]
+    },
+    {
+      "stl": "cad/stl/chasis_y_complementos/caderas_reforzadas/cadera_monopieza_izquierdo.stl",
+      "tipo": "Pieza individual",
+      "laminas_relacionadas": [
+        "ELT-003"
+      ]
+    },
+    {
+      "stl": "cad/stl/chasis_y_complementos/caderas_reforzadas/cadera_reborde_mas020_derecho.stl",
+      "tipo": "Pieza individual",
+      "laminas_relacionadas": [
+        "ELT-004"
+      ]
+    },
+    {
+      "stl": "cad/stl/chasis_y_complementos/caderas_reforzadas/cadera_reborde_mas020_izquierdo.stl",
+      "tipo": "Pieza individual",
+      "laminas_relacionadas": [
+        "ELT-005"
+      ]
+    },
+    {
+      "stl": "cad/stl/chasis_y_complementos/caderas_reforzadas/cadera_sin_ranura_derecho.stl",
+      "tipo": "Pieza individual",
+      "laminas_relacionadas": [
+        "ELT-006"
+      ]
+    },
+    {
+      "stl": "cad/stl/chasis_y_complementos/caderas_reforzadas/cadera_sin_ranura_izquierdo.stl",
+      "tipo": "Pieza individual",
+      "laminas_relacionadas": [
+        "ELT-007"
+      ]
+    },
+    {
+      "stl": "cad/stl/chasis_y_complementos/caderas_reforzadas/cadera_union_completa_derecho.stl",
+      "tipo": "Pieza individual",
+      "laminas_relacionadas": [
+        "ELT-008"
+      ]
+    },
+    {
+      "stl": "cad/stl/chasis_y_complementos/caderas_reforzadas/cadera_union_completa_izquierdo.stl",
+      "tipo": "Pieza individual",
+      "laminas_relacionadas": [
+        "ELT-009"
+      ]
+    },
+    {
+      "stl": "cad/stl/chasis_y_complementos/caderas_reforzadas/placa_cadera_derecha_banda_mas050.stl",
+      "tipo": "Placa/agrupacion de piezas; consultar las laminas individuales",
+      "laminas_relacionadas": [
+        "ELT-001"
+      ]
+    },
+    {
+      "stl": "cad/stl/chasis_y_complementos/caderas_reforzadas/placa_caderas_corona_plana.stl",
+      "tipo": "Pieza individual",
+      "laminas_relacionadas": [
+        "ELT-071",
+        "ELT-072"
+      ]
+    },
+    {
+      "stl": "cad/stl/chasis_y_complementos/caderas_reforzadas/placa_caderas_eje_horizontal.stl",
+      "tipo": "Placa/agrupacion de piezas; consultar las laminas individuales",
+      "laminas_relacionadas": [
+        "ELT-008",
+        "ELT-009"
+      ]
+    },
+    {
+      "stl": "cad/stl/chasis_y_complementos/caderas_reforzadas/placa_caderas_monopieza.stl",
+      "tipo": "Placa/agrupacion de piezas; consultar las laminas individuales",
+      "laminas_relacionadas": [
+        "ELT-002",
+        "ELT-003"
+      ]
+    },
+    {
+      "stl": "cad/stl/chasis_y_complementos/caderas_reforzadas/placa_caderas_reborde_mas020.stl",
+      "tipo": "Placa/agrupacion de piezas; consultar las laminas individuales",
+      "laminas_relacionadas": [
+        "ELT-004",
+        "ELT-005"
+      ]
+    },
+    {
+      "stl": "cad/stl/chasis_y_complementos/caderas_reforzadas/placa_caderas_reforzadas.stl",
+      "tipo": "Pieza individual",
+      "laminas_relacionadas": [
+        "ELT-053",
+        "ELT-054",
+        "ELT-055",
+        "ELT-056",
+        "ELT-057",
+        "ELT-058",
+        "ELT-062",
+        "ELT-063",
+        "ELT-064",
+        "ELT-065",
+        "ELT-066",
+        "ELT-067"
+      ]
+    },
+    {
+      "stl": "cad/stl/chasis_y_complementos/caderas_reforzadas/placa_caderas_sin_ranura.stl",
+      "tipo": "Placa/agrupacion de piezas; consultar las laminas individuales",
+      "laminas_relacionadas": [
+        "ELT-006",
+        "ELT-007"
+      ]
+    },
+    {
+      "stl": "cad/stl/chasis_y_complementos/caderas_reforzadas/placa_caderas_union_completa.stl",
+      "tipo": "Placa/agrupacion de piezas; consultar las laminas individuales",
+      "laminas_relacionadas": [
+        "ELT-008",
+        "ELT-009"
+      ]
+    },
+    {
+      "stl": "cad/stl/chasis_y_complementos/chasis_imanes.stl",
+      "tipo": "Pieza individual",
+      "laminas_relacionadas": [
+        "ELT-010"
+      ]
+    },
+    {
+      "stl": "cad/stl/chasis_y_complementos/soporte_pi_bateria_validado.stl",
+      "tipo": "Pieza individual",
+      "laminas_relacionadas": [
+        "ELT-011"
+      ]
+    },
+    {
+      "stl": "cad/stl/chasis_y_complementos/soportes_miniservo_nuevos.stl",
+      "tipo": "Placa/agrupacion de piezas; consultar las laminas individuales",
+      "laminas_relacionadas": [
+        "ELT-096",
+        "ELT-097"
+      ]
+    },
+    {
+      "stl": "cad/stl/chasis_y_complementos/tapa_imanes.stl",
+      "tipo": "Pieza individual",
+      "laminas_relacionadas": [
+        "ELT-012"
+      ]
+    },
+    {
+      "stl": "cad/stl/funda_caster_tpu/dos_fundas_caster_tpu.stl",
+      "tipo": "Placa/agrupacion de piezas; consultar las laminas individuales",
+      "laminas_relacionadas": [
+        "ELT-013"
+      ]
+    },
+    {
+      "stl": "cad/stl/funda_caster_tpu/funda_caster_tpu.stl",
+      "tipo": "Pieza individual",
+      "laminas_relacionadas": [
+        "ELT-013"
+      ]
+    },
+    {
+      "stl": "cad/stl/minipuente_eje/minipuente_eje.stl",
+      "tipo": "Pieza individual",
+      "laminas_relacionadas": [
+        "ELT-014"
+      ]
+    },
+    {
+      "stl": "cad/stl/minipuente_eje/minipuente_eje_r2.stl",
+      "tipo": "Pieza individual",
+      "laminas_relacionadas": [
+        "ELT-015"
+      ]
+    },
+    {
+      "stl": "cad/stl/patas/ABS/derecha_casquillo_exterior.stl",
+      "tipo": "Pieza individual",
+      "laminas_relacionadas": [
+        "ELT-016"
+      ]
+    },
+    {
+      "stl": "cad/stl/patas/ABS/derecha_casquillo_interior.stl",
+      "tipo": "Pieza individual",
+      "laminas_relacionadas": [
+        "ELT-017"
+      ]
+    },
+    {
+      "stl": "cad/stl/patas/ABS/derecha_eje.stl",
+      "tipo": "Pieza individual",
+      "laminas_relacionadas": [
+        "ELT-018"
+      ]
+    },
+    {
+      "stl": "cad/stl/patas/PETG/derecha_engranaje.stl",
+      "tipo": "Pieza individual",
+      "laminas_relacionadas": [
+        "ELT-019"
+      ]
+    },
+    {
+      "stl": "cad/stl/patas/PETG/derecha_pinon_motor.stl",
+      "tipo": "Pieza individual",
+      "laminas_relacionadas": [
+        "ELT-020"
+      ]
+    },
+    {
+      "stl": "cad/stl/patas/ABS/izquierda_casquillo_exterior.stl",
+      "tipo": "Pieza individual",
+      "laminas_relacionadas": [
+        "ELT-021"
+      ]
+    },
+    {
+      "stl": "cad/stl/patas/ABS/izquierda_casquillo_interior.stl",
+      "tipo": "Pieza individual",
+      "laminas_relacionadas": [
+        "ELT-022"
+      ]
+    },
+    {
+      "stl": "cad/stl/patas/ABS/izquierda_eje.stl",
+      "tipo": "Pieza individual",
+      "laminas_relacionadas": [
+        "ELT-023"
+      ]
+    },
+    {
+      "stl": "cad/stl/patas/PETG/izquierda_engranaje.stl",
+      "tipo": "Pieza individual",
+      "laminas_relacionadas": [
+        "ELT-024"
+      ]
+    },
+    {
+      "stl": "cad/stl/patas/PETG/izquierda_pinon_motor.stl",
+      "tipo": "Pieza individual",
+      "laminas_relacionadas": [
+        "ELT-025"
+      ]
+    },
+    {
+      "stl": "cad/stl/patas/PETG/derecha_arandela_engranaje.stl",
+      "tipo": "Pieza individual",
+      "laminas_relacionadas": [
+        "ELT-026"
+      ]
+    },
+    {
+      "stl": "cad/stl/patas/PETG/derecha_pie.stl",
+      "tipo": "Pieza individual",
+      "laminas_relacionadas": [
+        "ELT-027"
+      ]
+    },
+    {
+      "stl": "cad/stl/patas/PETG/derecha_pierna_inferior.stl",
+      "tipo": "Pieza individual",
+      "laminas_relacionadas": [
+        "ELT-028"
+      ]
+    },
+    {
+      "stl": "cad/stl/patas/PETG/derecha_pierna_superior.stl",
+      "tipo": "Pieza individual",
+      "laminas_relacionadas": [
+        "ELT-029"
+      ]
+    },
+    {
+      "stl": "cad/stl/patas/PETG/derecha_retencion_eje.stl",
+      "tipo": "Pieza individual",
+      "laminas_relacionadas": [
+        "ELT-030"
+      ]
+    },
+    {
+      "stl": "cad/stl/patas/PETG/derecha_suela.stl",
+      "tipo": "Pieza individual",
+      "laminas_relacionadas": [
+        "ELT-031"
+      ]
+    },
+    {
+      "stl": "cad/stl/patas/PETG/derecha_tapa_pinon.stl",
+      "tipo": "Pieza individual",
+      "laminas_relacionadas": [
+        "ELT-032"
+      ]
+    },
+    {
+      "stl": "cad/stl/patas/PETG/izquierda_arandela_engranaje.stl",
+      "tipo": "Pieza individual",
+      "laminas_relacionadas": [
+        "ELT-033"
+      ]
+    },
+    {
+      "stl": "cad/stl/patas/PETG/izquierda_pie.stl",
+      "tipo": "Pieza individual",
+      "laminas_relacionadas": [
+        "ELT-034"
+      ]
+    },
+    {
+      "stl": "cad/stl/patas/PETG/izquierda_pierna_inferior.stl",
+      "tipo": "Pieza individual",
+      "laminas_relacionadas": [
+        "ELT-035"
+      ]
+    },
+    {
+      "stl": "cad/stl/patas/PETG/izquierda_pierna_superior.stl",
+      "tipo": "Pieza individual",
+      "laminas_relacionadas": [
+        "ELT-036"
+      ]
+    },
+    {
+      "stl": "cad/stl/patas/PETG/izquierda_retencion_eje.stl",
+      "tipo": "Pieza individual",
+      "laminas_relacionadas": [
+        "ELT-037"
+      ]
+    },
+    {
+      "stl": "cad/stl/patas/PETG/izquierda_suela.stl",
+      "tipo": "Pieza individual",
+      "laminas_relacionadas": [
+        "ELT-038"
+      ]
+    },
+    {
+      "stl": "cad/stl/patas/PETG/izquierda_tapa_pinon.stl",
+      "tipo": "Pieza individual",
+      "laminas_relacionadas": [
+        "ELT-039"
+      ]
+    },
+    {
+      "stl": "cad/stl/patas/placa_abs.stl",
+      "tipo": "Placa/agrupacion de piezas; consultar las laminas individuales",
+      "laminas_relacionadas": [
+        "ELT-016",
+        "ELT-017",
+        "ELT-018",
+        "ELT-019",
+        "ELT-020",
+        "ELT-021",
+        "ELT-022",
+        "ELT-023",
+        "ELT-024",
+        "ELT-025"
+      ]
+    },
+    {
+      "stl": "cad/stl/patas/placa_accesorios_petg.stl",
+      "tipo": "Placa/agrupacion de piezas; consultar las laminas individuales",
+      "laminas_relacionadas": [
+        "ELT-026",
+        "ELT-027",
+        "ELT-028",
+        "ELT-029",
+        "ELT-030",
+        "ELT-031",
+        "ELT-032",
+        "ELT-033",
+        "ELT-034",
+        "ELT-035",
+        "ELT-036",
+        "ELT-037",
+        "ELT-038",
+        "ELT-039"
+      ]
+    },
+    {
+      "stl": "cad/stl/patas/placa_ambas_petg.stl",
+      "tipo": "Placa/agrupacion de piezas; consultar las laminas individuales",
+      "laminas_relacionadas": [
+        "ELT-026",
+        "ELT-027",
+        "ELT-028",
+        "ELT-029",
+        "ELT-030",
+        "ELT-031",
+        "ELT-032",
+        "ELT-033",
+        "ELT-034",
+        "ELT-035",
+        "ELT-036",
+        "ELT-037",
+        "ELT-038",
+        "ELT-039"
+      ]
+    },
+    {
+      "stl": "cad/stl/patas/placa_cuerpos_petg.stl",
+      "tipo": "Placa/agrupacion de piezas; consultar las laminas individuales",
+      "laminas_relacionadas": [
+        "ELT-026",
+        "ELT-027",
+        "ELT-028",
+        "ELT-029",
+        "ELT-030",
+        "ELT-031",
+        "ELT-032",
+        "ELT-033",
+        "ELT-034",
+        "ELT-035",
+        "ELT-036",
+        "ELT-037",
+        "ELT-038",
+        "ELT-039"
+      ]
+    },
+    {
+      "stl": "cad/stl/patas/placa_derecha_petg.stl",
+      "tipo": "Placa/agrupacion de piezas; consultar las laminas individuales",
+      "laminas_relacionadas": [
+        "ELT-026",
+        "ELT-027",
+        "ELT-028",
+        "ELT-029",
+        "ELT-030",
+        "ELT-031",
+        "ELT-032",
+        "ELT-033",
+        "ELT-034",
+        "ELT-035",
+        "ELT-036",
+        "ELT-037",
+        "ELT-038",
+        "ELT-039"
+      ]
+    },
+    {
+      "stl": "cad/stl/patas/placa_izquierda_petg.stl",
+      "tipo": "Placa/agrupacion de piezas; consultar las laminas individuales",
+      "laminas_relacionadas": [
+        "ELT-026",
+        "ELT-027",
+        "ELT-028",
+        "ELT-029",
+        "ELT-030",
+        "ELT-031",
+        "ELT-032",
+        "ELT-033",
+        "ELT-034",
+        "ELT-035",
+        "ELT-036",
+        "ELT-037",
+        "ELT-038",
+        "ELT-039"
+      ]
+    },
+    {
+      "stl": "cad/stl/patas/placa_solo_superiores_petg.stl",
+      "tipo": "Placa/agrupacion de piezas; consultar las laminas individuales",
+      "laminas_relacionadas": [
+        "ELT-026",
+        "ELT-027",
+        "ELT-028",
+        "ELT-029",
+        "ELT-030",
+        "ELT-031",
+        "ELT-032",
+        "ELT-033",
+        "ELT-034",
+        "ELT-035",
+        "ELT-036",
+        "ELT-037",
+        "ELT-038",
+        "ELT-039"
+      ]
+    },
+    {
+      "stl": "cad/stl/patas/prueba_encajes_abs.stl",
+      "tipo": "Muestra de encaje; no es una pieza del robot",
+      "laminas_relacionadas": []
+    },
+    {
+      "stl": "cad/stl/patas/prueba_encajes_petg.stl",
+      "tipo": "Muestra de encaje; no es una pieza del robot",
+      "laminas_relacionadas": []
+    },
+    {
+      "stl": "cad/stl/pinon_rodilla_petg/dos_pinones_rodilla_petg.stl",
+      "tipo": "Placa/agrupacion de piezas; consultar las laminas individuales",
+      "laminas_relacionadas": [
+        "ELT-040"
+      ]
+    },
+    {
+      "stl": "cad/stl/pinon_rodilla_petg/pinon_rodilla_petg.stl",
+      "tipo": "Pieza individual",
+      "laminas_relacionadas": [
+        "ELT-040"
+      ]
+    },
+    {
+      "stl": "cad/stl/retenedores_ajustados/cama_mini_pie_y_cuna_lateral_derechos.stl",
+      "tipo": "Placa/agrupacion de piezas; consultar las laminas individuales",
+      "laminas_relacionadas": [
+        "ELT-095",
+        "ELT-041"
+      ]
+    },
+    {
+      "stl": "cad/stl/retenedores_ajustados/cama_mini_pie_y_cuna_lateral_izquierdos.stl",
+      "tipo": "Placa/agrupacion de piezas; consultar las laminas individuales",
+      "laminas_relacionadas": [
+        "ELT-094",
+        "ELT-042"
+      ]
+    },
+    {
+      "stl": "cad/stl/retenedores_ajustados/cama_retenedor_carcasa_y_mini_pie_derechos.stl",
+      "tipo": "Placa/agrupacion de piezas; consultar las laminas individuales",
+      "laminas_relacionadas": [
+        "ELT-095",
+        "ELT-043"
+      ]
+    },
+    {
+      "stl": "cad/stl/retenedores_ajustados/cama_retenedor_carcasa_y_mini_pie_izquierdos.stl",
+      "tipo": "Placa/agrupacion de piezas; consultar las laminas individuales",
+      "laminas_relacionadas": [
+        "ELT-094",
+        "ELT-044"
+      ]
+    },
+    {
+      "stl": "cad/stl/retenedores_ajustados/cuna_cadera_lateral_derecha.stl",
+      "tipo": "Pieza individual",
+      "laminas_relacionadas": [
+        "ELT-041"
+      ]
+    },
+    {
+      "stl": "cad/stl/retenedores_ajustados/cuna_cadera_lateral_izquierda.stl",
+      "tipo": "Pieza individual",
+      "laminas_relacionadas": [
+        "ELT-042"
+      ]
+    },
+    {
+      "stl": "cad/stl/retenedores_ajustados/placa_10_mini_pies_10_retenedores_originales.stl",
+      "tipo": "Placa/agrupacion de piezas; consultar las laminas individuales",
+      "laminas_relacionadas": [
+        "ELT-094",
+        "ELT-095",
+        "ELT-043",
+        "ELT-044"
+      ]
+    },
+    {
+      "stl": "cad/stl/retenedores_ajustados/placa_dos_retenedores.stl",
+      "tipo": "Placa/agrupacion de piezas; consultar las laminas individuales",
+      "laminas_relacionadas": [
+        "ELT-043",
+        "ELT-044"
+      ]
+    },
+    {
+      "stl": "cad/stl/retenedores_ajustados/retenedor_ancho_derecho.stl",
+      "tipo": "Pieza individual",
+      "laminas_relacionadas": [
+        "ELT-043"
+      ]
+    },
+    {
+      "stl": "cad/stl/retenedores_ajustados/retenedor_ancho_izquierdo.stl",
+      "tipo": "Pieza individual",
+      "laminas_relacionadas": [
+        "ELT-044"
+      ]
+    },
+    {
+      "stl": "cad/stl/retenedores_ajustados/retenedor_d19_derecho.stl",
+      "tipo": "Pieza individual",
+      "laminas_relacionadas": [
+        "ELT-045"
+      ]
+    },
+    {
+      "stl": "cad/stl/retenedores_ajustados/retenedor_d19_g430_derecho.stl",
+      "tipo": "Pieza individual",
+      "laminas_relacionadas": [
+        "ELT-046"
+      ]
+    },
+    {
+      "stl": "cad/stl/retenedores_ajustados/separador_corona_izquierda.stl",
+      "tipo": "Pieza individual",
+      "laminas_relacionadas": [
+        "ELT-047"
+      ]
+    },
+    {
+      "stl": "cad/stl/rueda_rodilla_petg/rueda_rodilla_petg.stl",
+      "tipo": "Pieza individual",
+      "laminas_relacionadas": [
+        "ELT-048"
+      ]
+    },
+    {
+      "stl": "cad/stl/soportes_microservo_robustos_r2/dos_soportes_microservo_r2.stl",
+      "tipo": "Placa/agrupacion de piezas; consultar las laminas individuales",
+      "laminas_relacionadas": [
+        "ELT-049",
+        "ELT-050"
+      ]
+    },
+    {
+      "stl": "cad/stl/soportes_microservo_robustos_r2/soporte_microservo_derecho_r2.stl",
+      "tipo": "Pieza individual",
+      "laminas_relacionadas": [
+        "ELT-049"
+      ]
+    },
+    {
+      "stl": "cad/stl/soportes_microservo_robustos_r2/soporte_microservo_izquierdo_r2.stl",
+      "tipo": "Pieza individual",
+      "laminas_relacionadas": [
+        "ELT-050"
+      ]
+    }
+  ]
+}

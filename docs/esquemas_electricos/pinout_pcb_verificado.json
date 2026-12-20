@@ -1,0 +1,50 @@
+{
+  "referencia_pcb": "alimentacion_2s_2capas_revision_potencia.kicad_pcb",
+  "conectores": {
+    "J1": {
+      "1": "/VBAT_RAW",
+      "2": "/GND"
+    },
+    "J2": {
+      "1": "/OUT_1",
+      "2": "/GND"
+    },
+    "J6": {
+      "1": "/OUT_1",
+      "2": "/GND"
+    },
+    "J5": {
+      "1": "/OUT_1",
+      "2": "/GND"
+    },
+    "J8": {
+      "1": "/OUT_1",
+      "2": "/TRIG",
+      "3": "/ECHO_5V",
+      "4": "/GND"
+    },
+    "J3": {
+      "1": "/OUT_2",
+      "2": "/GND"
+    },
+    "J9": {
+      "1": "/TRIG",
+      "2": "/ECHO_GPIO",
+      "3": "/GND"
+    },
+    "J7": {
+      "1": "/OUT_1",
+      "2": "/GND"
+    },
+    "J4": {
+      "1": "/OUT_1",
+      "2": "/GND"
+    }
+  },
+  "feedback_bcm": [
+    27,
+    17,
+    5,
+    6
+  ]
+}

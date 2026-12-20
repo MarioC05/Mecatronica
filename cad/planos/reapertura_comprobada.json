@@ -1,0 +1,97 @@
+[
+  {
+    "archivo": "027_derecha_pie.FCStd",
+    "cotas": [
+      {
+        "nombre": "Largo",
+        "valor_mm": 34.3,
+        "estado": "Valid"
+      },
+      {
+        "nombre": "Ancho",
+        "valor_mm": 27.05241114645321,
+        "estado": "Valid"
+      },
+      {
+        "nombre": "Alto",
+        "valor_mm": 16.485314810424725,
+        "estado": "Valid"
+      },
+      {
+        "nombre": "Diametro1",
+        "valor_mm": 3.3,
+        "estado": "Valid"
+      },
+      {
+        "nombre": "Diametro2",
+        "valor_mm": 4.099999999999999,
+        "estado": "Valid"
+      },
+      {
+        "nombre": "Diametro3",
+        "valor_mm": 6.0,
+        "estado": "Valid"
+      }
+    ],
+    "geometria_valida": true
+  },
+  {
+    "archivo": "034_izquierda_pie.FCStd",
+    "cotas": [
+      {
+        "nombre": "Largo",
+        "valor_mm": 34.300000000000004,
+        "estado": "Valid"
+      },
+      {
+        "nombre": "Ancho",
+        "valor_mm": 27.052411146453213,
+        "estado": "Valid"
+      },
+      {
+        "nombre": "Alto",
+        "valor_mm": 16.485314810424686,
+        "estado": "Valid"
+      },
+      {
+        "nombre": "Diametro1",
+        "valor_mm": 4.099999999999999,
+        "estado": "Valid"
+      }
+    ],
+    "geometria_valida": true
+  },
+  {
+    "archivo": "100_driver_pca9685.FCStd",
+    "cotas": [
+      {
+        "nombre": "Largo",
+        "valor_mm": 62.23000000000002,
+        "estado": "Valid"
+      },
+      {
+        "nombre": "Ancho",
+        "valor_mm": 25.400000000000006,
+        "estado": "Valid"
+      },
+      {
+        "nombre": "Alto",
+        "valor_mm": 1.57,
+        "estado": "Valid"
+      },
+      {
+        "nombre": "Diametro1",
+        "valor_mm": 1.015999999999994,
+        "estado": "Valid"
+      },
+      {
+        "nombre": "Diametro2",
+        "valor_mm": 2.5,
+        "estado": "Valid"
+      }
+    ],
+    "geometria_valida": true,
+    "solidos_modelo_completo": 100,
+    "volumen_modelo_completo_mm3": 3748.0574816659637
+  }
+]

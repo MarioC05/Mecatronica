@@ -1,0 +1,58 @@
+{
+ "modo": "climb",
+ "velocidad": 0.3,
+ "picos_encoder": true,
+ "fallo_pca0": false,
+ "completado": true,
+ "mensaje_final": "Subir escalón completado.",
+ "duracion_s": 102.62,
+ "fases": [
+  [
+   "APPROACH_STEP",
+   0.02
+  ],
+  [
+   "STAIR",
+   12.0
+  ]
+ ],
+ "pulsado_N": false,
+ "inversiones": {
+  "APPROACH_STEP/PCA0": 6,
+  "APPROACH_STEP/PCA1": 17,
+  "APPROACH_STEP/PCA2": 25,
+  "APPROACH_STEP/PCA3": 5,
+  "STAIR/PCA0": 2,
+  "STAIR/PCA1": 1,
+  "STAIR/PCA2": 1,
+  "STAIR/PCA3": 1
+ },
+ "inversiones_por_waypoint_lift": 0.0,
+ "asimetria_max_deg": {},
+ "mando_max": {
+  "APPROACH_STEP": 0.3,
+  "STAIR": 0.25,
+  "None": 0.0
+ },
+ "error_seguimiento_max_deg": 5.68,
+ "error_seguimiento_final_deg": 0.0,
+ "postura_final_deg": {
+  "hip_left": -236.6,
+  "hip_right": -240.5,
+  "knee_left": 136.3,
+  "knee_right": 149.2,
+  "front_pitch": 0.0
+ },
+ "cubo": {
+  "posturas": 1711,
+  "tam_max_mm": [
+   319.862,
+   249.0,
+   316.479
+  ],
+  "posturas_fuera": 1398,
+  "cabe_siempre": false,
+  "peor_postura": 443
+ },
+ "limpia": false
+}

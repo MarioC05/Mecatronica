@@ -1,0 +1,51 @@
+{
+ "modo": "lift_clean",
+ "velocidad": 0.4,
+ "picos_encoder": true,
+ "fallo_pca0": false,
+ "completado": true,
+ "mensaje_final": "Plegar patas limpio completado.",
+ "duracion_s": 23.66,
+ "fases": [
+  [
+   "RETRACT_FRONT",
+   0.02
+  ],
+  [
+   "LIFT_CLEAN",
+   8.98
+  ]
+ ],
+ "pulsado_N": false,
+ "inversiones": {},
+ "inversiones_por_waypoint_lift": 0.0,
+ "asimetria_max_deg": {
+  "LIFT_CLEAN": 1.33
+ },
+ "mando_max": {
+  "RETRACT_FRONT": 0.0,
+  "LIFT_CLEAN": 0.369,
+  "None": 0.0
+ },
+ "error_seguimiento_max_deg": 8.41,
+ "error_seguimiento_final_deg": 0.0,
+ "postura_final_deg": {
+  "hip_left": -87.8,
+  "hip_right": -88.8,
+  "knee_left": 178.7,
+  "knee_right": 178.7,
+  "front_pitch": 89.8
+ },
+ "cubo": {
+  "posturas": 395,
+  "tam_max_mm": [
+   234.568,
+   249.0,
+   243.818
+  ],
+  "posturas_fuera": 0,
+  "cabe_siempre": true,
+  "peor_postura": 0
+ },
+ "limpia": true
+}

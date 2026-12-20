@@ -1,0 +1,157 @@
+[
+ {
+  "cadera": 240,
+  "w_izq": 2,
+  "w_der": -2,
+  "desfase": 0,
+  "avance_cm_s": -0.7,
+  "giro_deg_s": -13.17,
+  "alabeo_max": 28.7,
+  "cabeceo_final": 0.0,
+  "rodilla_real_rad_s": 2.0,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "cadera": 240,
+  "w_izq": 2,
+  "w_der": 0,
+  "desfase": 0,
+  "avance_cm_s": -0.49,
+  "giro_deg_s": -3.49,
+  "alabeo_max": 28.7,
+  "cabeceo_final": -0.2,
+  "rodilla_real_rad_s": 2.0,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_left"
+  ]
+ },
+ {
+  "cadera": 240,
+  "w_izq": 0,
+  "w_der": 2,
+  "desfase": 0,
+  "avance_cm_s": -0.51,
+  "giro_deg_s": 3.5,
+  "alabeo_max": 28.7,
+  "cabeceo_final": -0.2,
+  "rodilla_real_rad_s": 0.01,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_right"
+  ]
+ },
+ {
+  "cadera": 240,
+  "w_izq": 4.2,
+  "w_der": 1,
+  "desfase": 0,
+  "avance_cm_s": -1.76,
+  "giro_deg_s": -11.59,
+  "alabeo_max": 30.0,
+  "cabeceo_final": -0.4,
+  "rodilla_real_rad_s": 4.19,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_left",
+   "shin_right"
+  ]
+ },
+ {
+  "cadera": 120,
+  "w_izq": -2,
+  "w_der": 2,
+  "desfase": 180,
+  "avance_cm_s": -0.07,
+  "giro_deg_s": 17.93,
+  "alabeo_max": 22.6,
+  "cabeceo_final": -0.1,
+  "rodilla_real_rad_s": -2.0,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_left",
+   "shin_right",
+   "thigh_left",
+   "thigh_right"
+  ]
+ },
+ {
+  "cadera": 120,
+  "w_izq": -2,
+  "w_der": 0,
+  "desfase": 180,
+  "avance_cm_s": -0.38,
+  "giro_deg_s": 13.09,
+  "alabeo_max": 21.2,
+  "cabeceo_final": -0.1,
+  "rodilla_real_rad_s": -2.0,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_left",
+   "shin_right",
+   "thigh_right"
+  ]
+ },
+ {
+  "cadera": 120,
+  "w_izq": 0,
+  "w_der": -2,
+  "desfase": 180,
+  "avance_cm_s": 1.14,
+  "giro_deg_s": 17.07,
+  "alabeo_max": 25.9,
+  "cabeceo_final": -3.1,
+  "rodilla_real_rad_s": 0.0,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_right",
+   "thigh_left"
+  ]
+ },
+ {
+  "cadera": 120,
+  "w_izq": -4.2,
+  "w_der": -1,
+  "desfase": 180,
+  "avance_cm_s": 5.13,
+  "giro_deg_s": -0.39,
+  "alabeo_max": 27.5,
+  "cabeceo_final": -2.3,
+  "rodilla_real_rad_s": -4.2,
+  "apoyos": [
+   "base",
+   "caster_left",
+   "caster_right",
+   "front_leg",
+   "shin_left",
+   "shin_right",
+   "thigh_left",
+   "thigh_right"
+  ]
+ }
+]

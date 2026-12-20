@@ -1,0 +1,19 @@
+eltronico:
+  ros__parameters:
+    frequency: 50.0
+    # Límite de variación de consigna de salida (NO velocidad real).
+    # 30.0 conserva la simulación; no habilitar hardware sin validar sus límites.
+    joint_speed_deg_s: 30.0
+    behavior: idle
+    # Perfil WALK rápido de aproximación corta (solo simulación).
+    walk_period_s: 2.5
+    # Amplitudes nominales en grados articulares.
+    walk_hip_amp_deg: 9.0
+    walk_knee_amp_deg: 10.5
+    step_number: 1
+    # Solo usar true para probar la estimación de proximidad en Gazebo.
+    # false impide el plegado sin un medidor fiable de distancia al escalón.
+    climb_allow_geometric_clearance: false
+    # Sólo para comprobar movimiento articular si falla la odometría.
+    # SIN estabilización de orientación. Nunca usar en el robot físico.
+    walk_open_loop_test: false

@@ -1,0 +1,54 @@
+\section{Piezas de FreeCAD}
+\label{anx:cad}
+Vistas tridimensionales de las piezas aisladas, agrupadas por conjunto en una misma hoja. Los códigos ELT se corresponden con el catálogo visual completo del manual de mantenimiento. Las imágenes se han regenerado a partir de los sólidos nativos; las variantes del montaje real deben identificarse antes de imprimir.
+\input{comun/hojas_cad_resumen}
+\clearpage
+
+\section{Conexiones y electrónica}
+Los diagramas actualizados siguen la configuración del software entregado. El Fritzing histórico difiere tanto en el orden PWM como en varios GPIO; se conserva como antecedente. El manual de mantenimiento contiene el mapa GPIO completo y los detalles de IMU, NeoPixel e IR.
+\begin{figure}[H]
+\centering\includegraphics[width=\linewidth]{esquema_servos_actuales.pdf}
+\caption{Canales PWM y feedback según servos.ini y posicion.yaml. El MG90S se alimenta a 5 V por separado si la fila V+ del PCA9685 se usa a 6 V}
+\end{figure}
+\begin{figure}[H]
+\centering\includegraphics[width=\linewidth]{esquema_ultrasonidos_actual.pdf}
+\caption{HC-SR04 y divisor de ECHO. BCM13/14 son los valores por defecto del software; el cableado físico sigue pendiente de confirmación}
+\end{figure}
+\clearpage
+
+\section{Cálculos}
+Cálculos completos de motores y baterías en \path{docs/calculos/motores.pdf}, \texttt{baterias.pdf} y \texttt{SELECCION\_MOTORES.md}. Resumen:
+\begin{center}\small
+\begin{tabular}{@{}ll@{}}
+\toprule
+\rowcolor{CabeceraInforme} \cabecerainforme{Magnitud} & \cabecerainforme{Valor} \\
+\midrule
+\rowcolor{white} Par de bloqueo del motor (6 V) & 35 oz·in = 0,2472 N·m \\
+\rowcolor{FilaInforme} Par de bloqueo en la articulación (3:1, \(\eta = 0{,}8\)) & 0,593 N·m \\
+\rowcolor{white} Par sostenido de referencia (30 \%) & 0,178 N·m \\
+\rowcolor{FilaInforme} Velocidad de la articulación en vacío & 46,7 rpm = 4,89 rad/s \\
+\rowcolor{white} Masa de referencia (estimada) & 1,393 kg → 13,66 N \\
+\rowcolor{FilaInforme} Par estático con brazo de 25 / 50 mm & 0,171 / 0,342 N·m \\
+\rowcolor{white} Brazo máximo para el par sostenido & 26 mm \\
+\rowcolor{FilaInforme} MG90S: bloqueo a 4,8 V / peso del brazo & 0,176 / 0,0885 N·m \\
+\rowcolor{white} Energía de la batería (2S, 1100 mAh) & 8,1 Wh \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{Diagrama de Gantt y PERT}
+\label{anx:gantt}
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.9\linewidth]{diagrama_pert.png}
+  \caption{Diagrama PERT. El Gantt completo está en \texttt{docs/referencia/diagrama\_gantt.pdf}}
+\end{figure}
+
+\section{Enlaces}
+\begin{itemize}
+  \item Repositorio: \repo
+  \item Manual de usuario: \path{docs/manual_usuario.pdf}
+  \item Manual de mantenimiento: \path{docs/manual_mantenimiento.pdf}
+  \item Vídeos de simulación: \path{media/simulacion/}. Vídeos del robot real: \path{media/robot_real/}.
+\end{itemize}
+

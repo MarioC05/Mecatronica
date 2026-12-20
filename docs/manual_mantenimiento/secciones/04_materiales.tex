@@ -1,0 +1,24 @@
+\section{Materiales y mantenimiento mecánico}
+\begin{table}[H]\centering
+\begin{tabularx}{\linewidth}{@{}l X X@{}}
+\toprule Material & Uso en el robot & Qué revisar \\\midrule
+PETG & Cuerpos de patas, pies, suelas, soportes y estructura según el STL correspondiente. & Fisuras en alojamientos, deformación, separación de capas y holgura en tornillos. \\
+ABS & Ejes, engranajes, piñones y casquillos del juego base. & Dientes dañados, desgaste del eje, giro duro y juego entre piezas. \\
+TPU & Suela de las patas y funda para la retráctil & Para disminuir fricción con el suelo. \\
+\bottomrule
+\end{tabularx}
+\caption{Materiales principales. Las alternativas PETG de piñón/rueda de rodilla se identifican por su propio archivo.}
+\end{table}
+\subsection{Revisión antes de usar}
+\begin{itemize}
+\item Comprobar que engranajes y articulaciones giran a mano sin puntos duros, con la batería desconectada.
+\item Buscar grietas junto a motores, casquillos, pies y fijaciones; sustituir piezas fisuradas antes de cargar el robot.
+\item Comprobar retención de ejes y apriete de tornillos sin deformar el plástico. Los M3 del pie usan tuerca metálica; no se roscan directamente en PETG.
+\item Retirar polvo y restos de impresión. Mantener el plástico apartado del calor del soldador, del aire caliente y de los elementos de potencia.
+\end{itemize}
+\subsection{Reponer una pieza}
+Elegir el STL y el lado correctos en \path{cad/stl/}. Conservar el material de la revisión utilizada. Las piezas resistentes PETG de la guía vigente usan seis paredes y relleno del 100 \%; mantener el perfil de impresión correspondiente. Para ABS, utilizar el perfil preparado para la impresora cerrada, sin inventar temperaturas a partir del aspecto de una pieza.
+
+Después de montar, comprobar a mano el encaje y el engrane. Si se desmontó una articulación, verificar el cero de esa articulación antes de mover el robot. Las variantes de cadera y retenedores deben coincidir con las que ya están montadas.
+\subsection{Periodicidad}
+Inspección visual antes de cada sesión, revisión detallada tras golpes, saltos de diente, calentamiento anormal o cambios de piezas. No esperar a un intervalo fijo si aparece un daño.

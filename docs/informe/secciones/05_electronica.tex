@@ -1,0 +1,62 @@
+\section{Diseño electrónico y de potencia}
+
+\subsection{Componentes}
+\begin{table}[H]
+\centering\small
+\begin{tabularx}{\linewidth}{@{}>{\raggedright}p{4.6cm} X >{\raggedright\arraybackslash}p{4.4cm}@{}}
+\toprule
+\rowcolor{CabeceraInforme} \cabecerainforme{Componente} & \cabecerainforme{Función} & \cabecerainforme{Conexión} \\
+\midrule
+\rowcolor{white} Raspberry Pi 4B & Control, ROS~2 en Docker & 5 V por GPIO (pin 2) \\
+\rowcolor{FilaInforme} PCA9685 & PWM de los 5 servos & I²C 0x40, 3,3 V lógica \\
+\rowcolor{white} 4 × Parallax Feedback 360 (\#3432) & Caderas y rodillas (rotación continua, feedback Hall) & PCA0–3, 6 V \\
+\rowcolor{FilaInforme} TowerPro MG90S & Apoyo delantero (servo de posición) & PCA4, 5 V \\
+\rowcolor{white} GY-521 (MPU6050) & IMU: giróscopo y acelerómetro & I²C 0x68 \\
+\rowcolor{FilaInforme} HC-SR04 & Ultrasonidos frontal & TRIG/ECHO, ECHO con divisor 1 kΩ/2 kΩ \\
+\rowcolor{white} Anillo NeoPixel, 12 LED & Estado del robot (colores por fase) & DIN en BCM10 (SPI) \\
+\rowcolor{FilaInforme} Receptor IR (NEC) + mando de 21 botones & Botón físico de arranque y parada & BCM18 (pin 12) \\
+\rowcolor{white} LiPo 2S 1100 mAh (7,4 V) & Batería, XT60 & Interruptor general \\
+\rowcolor{FilaInforme} PCB propia con 2 × buck-boost TPS552892 & 6 V para servos y 5 V para Pi y periféricos & — \\
+\bottomrule
+\end{tabularx}
+\caption{Componentes electrónicos instalados}
+\end{table}
+El modelo físico exacto del receptor IR no está identificado en la entrega.
+
+\subsection{Selección de motores}
+Par de bloqueo del Feedback 360 a 6 V: 35 oz·in = 0,247 N·m. Con la reducción 3:1 y una eficiencia supuesta del 80 \%:
+\[ T_{\text{salida}} = 0{,}2472 \times 3 \times 0{,}80 = 0{,}593~\text{N·m}, \qquad T_{\text{sostenido}} \approx 0{,}30\,T_{\text{salida}} = 0{,}178~\text{N·m}. \]
+Velocidad en vacío de la articulación: 46,7 rpm. Con 1,39 kg de masa de referencia (estimada), cada pata soporta 6,83 N, y el brazo efectivo debe quedar por debajo de 26 mm para no superar el par sostenido. El MG90S (0,176 N·m) debe vencer 0,089 N·m del brazo retráctil (Anexo~C de \texttt{Anexos\_Eltronico.pdf} y \path{docs/calculos/motores.pdf}).
+
+\subsection{Alimentación}
+La LiPo 2S alimenta, tras el interruptor, la PCB de alimentación propia, que integra dos convertidores buck-boost TPS552892: uno a 6 V para los cuatro Parallax (hasta 1,2 A por servo en bloqueo) y otro a 5 V para la Pi (por GPIO, no por USB-C), el NeoPixel, el HC-SR04 y el MG90S, con 5 A de diseño por salida. Estos convertidores sustituyen a los XL4015 previstos al principio: el XL4015 exige al menos 8 V de entrada, fuera del alcance de una LiPo 2S (7,4 V nominales y unos 6,0 V al final de la descarga), mientras que el TPS552892 trabaja desde 2,7 V y cubre todo el rango de la batería. Además, integrar la regulación en la PCB comprime el espacio que ocupa la electrónica: toda la alimentación queda en una placa de 44 × 36 mm y 2 capas, frente a los dos módulos XL4015 sueltos. La masa es común. Con una fuente de laboratorio a 7,4 V y los cinco motores en marcha se midió un consumo aproximado de 1 A. La autonomía estimada es de unos 17 min a 20 W medios (70 \% de 8,1 Wh); es una estimación, no una medida. La PCB se diseñó en KiCad (\path{docs/esquemas_electricos/pcb_alimentacion/}) y se fabricó en PCBWay por unos 140 €.
+
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=.60\linewidth,height=4.3cm,keepaspectratio]{esquema_potencia_actual.pdf}\hfill
+  \includegraphics[width=.35\linewidth,height=4.3cm,keepaspectratio]{pcb_eltronico_3d.png}
+  \caption{Distribución de alimentación y diseño de PCB (KiCad); instalación de la PCB no confirmada}
+\end{figure}
+
+\subsection{Asignación de pines}
+El software usa los pines de la Tabla~\ref{tab:pines}. El esquema Fritzing histórico difiere en el orden PWM de los motores y asigna otros GPIO al feedback (BCM5/6/13/19) y al ultrasonidos (TRIG 24, ECHO 25). La referencia válida es la del software y \texttt{servos.ini}.
+
+\begin{table}[H]
+\centering\small
+\begin{tabular}{@{}lllll@{}}
+\toprule
+\rowcolor{CabeceraInforme} \cabecerainforme{Canal} & \cabecerainforme{Servo (\texttt{posicion.yaml})} & \cabecerainforme{Articulación} & \cabecerainforme{Feedback} & \cabecerainforme{Neutro calibrado} \\
+\midrule
+\rowcolor{white} PCA0 & servo1 & Cadera derecha & BCM27 & 1720 µs \\
+\rowcolor{FilaInforme} PCA1 & servo2 & Cadera izquierda & BCM17 & 1720 µs \\
+\rowcolor{white} PCA2 & servo3 & Rodilla derecha & BCM5 & 1730 µs \\
+\rowcolor{FilaInforme} PCA3 & servo4 & Rodilla izquierda & BCM6 & 1720 µs \\
+\rowcolor{white} PCA4 & — & Apoyo delantero (MG90S) & — & 500–2500 µs = 0–180° \\
+\bottomrule
+\end{tabular}
+\caption{Canales del PCA9685, GPIO del feedback y neutros de \texttt{real\_ws/config\_raspberry/servos.ini} (copia del 16/12; el 18/12 en la Pi eran 1765 µs en PCA0 y 1730 µs en PCA3)}
+\label{tab:pines}
+\end{table}
+
+

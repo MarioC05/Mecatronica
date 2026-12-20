@@ -1,0 +1,34 @@
+\documentclass[11pt,a4paper]{article}
+
+\makeatletter\def\input@path{{./}{../}{informe/}}\makeatother
+\input{comun/preambulo}
+\input{comun/catalogo_piezas}
+
+% Estilo visual del informe (no modifica los manuales)
+\usepackage{colortbl}
+\definecolor{CabeceraInforme}{HTML}{41454B}
+\definecolor{FilaInforme}{HTML}{F0F1F2}
+\newcommand{\cabecerainforme}[1]{\textcolor{white}{\textbf{#1}}}
+\captionsetup[figure]{format=plain,labelfont=bf,labelsep=newline,font=small,justification=centering,singlelinecheck=false}
+\captionsetup[table]{format=plain,labelfont=bf,labelsep=newline,font=small,justification=centering,singlelinecheck=false}
+% Línea discreta bajo los títulos de primer nivel
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\Large\bfseries}{\thesection.}{0.8em}{}[\vspace{0.1ex}{\color{CabeceraInforme}\titlerule[0.4pt]}]
+\titlespacing*{\section}{0pt}{2.6ex plus .5ex minus .2ex}{1.5ex plus .2ex}
+
+
+\title{Eltronico: anexos del informe técnico}
+\author{Adrián Manzanares Romera, Claudia Élez Mencía, Mario Casero Sández, Rebeca Castilla Puerta}
+
+\begin{document}
+\pagenumbering{arabic}
+\begin{center}
+  {\LARGE\bfseries Eltronico: anexos del informe técnico\par}
+  \medskip
+  {\large Grupo F --- Mecatrónica\par}
+\end{center}
+\tableofcontents
+\appendix
+\input{informe/secciones/anexos}
+\end{document}
+

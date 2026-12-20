@@ -1,0 +1,547 @@
+{
+ "paso_la_caja": false,
+ "toques_con_caja_pasos": 90,
+ "volcado": false,
+ "log": [
+  {
+   "ciclo": 1,
+   "modo": "avanzar",
+   "dist_us_m": 4.0,
+   "x_cm": 2.5,
+   "y_cm": 0.2,
+   "yaw": -19.4,
+   "roll": -38.8
+  },
+  {
+   "ciclo": 2,
+   "modo": "avanzar",
+   "dist_us_m": 4.0,
+   "x_cm": 5.9,
+   "y_cm": 0.2,
+   "yaw": -16.6,
+   "roll": -38.8
+  },
+  {
+   "ciclo": 3,
+   "modo": "avanzar",
+   "dist_us_m": 4.0,
+   "x_cm": 9.4,
+   "y_cm": 0.3,
+   "yaw": -15.7,
+   "roll": -38.8
+  },
+  {
+   "ciclo": 4,
+   "modo": "avanzar",
+   "dist_us_m": 4.0,
+   "x_cm": 13.0,
+   "y_cm": 0.3,
+   "yaw": -15.4,
+   "roll": -38.8
+  },
+  {
+   "ciclo": 5,
+   "modo": "avanzar",
+   "dist_us_m": 4.0,
+   "x_cm": 16.5,
+   "y_cm": 0.3,
+   "yaw": -15.3,
+   "roll": -38.8
+  },
+  {
+   "ciclo": 6,
+   "modo": "avanzar",
+   "dist_us_m": 4.0,
+   "x_cm": 20.0,
+   "y_cm": 0.3,
+   "yaw": -15.3,
+   "roll": -38.8
+  },
+  {
+   "ciclo": 7,
+   "modo": "avanzar",
+   "dist_us_m": 4.0,
+   "x_cm": 23.6,
+   "y_cm": 0.3,
+   "yaw": -15.3,
+   "roll": -38.8
+  },
+  {
+   "ciclo": 8,
+   "modo": "avanzar",
+   "dist_us_m": 4.0,
+   "x_cm": 27.1,
+   "y_cm": 0.3,
+   "yaw": -15.3,
+   "roll": -38.8
+  },
+  {
+   "ciclo": 9,
+   "modo": "girar",
+   "dist_us_m": 0.18,
+   "x_cm": 23.6,
+   "y_cm": -4.8,
+   "yaw": 20.2,
+   "roll": 43.6
+  },
+  {
+   "ciclo": 10,
+   "modo": "avanzar",
+   "dist_us_m": 4.0,
+   "x_cm": 23.1,
+   "y_cm": 2.8,
+   "yaw": -16.7,
+   "roll": -38.8
+  },
+  {
+   "ciclo": 11,
+   "modo": "avanzar",
+   "dist_us_m": 4.0,
+   "x_cm": 26.6,
+   "y_cm": 2.8,
+   "yaw": -15.7,
+   "roll": -38.8
+  },
+  {
+   "ciclo": 12,
+   "modo": "girar",
+   "dist_us_m": 0.19,
+   "x_cm": 23.1,
+   "y_cm": -2.2,
+   "yaw": 19.5,
+   "roll": 43.6
+  },
+  {
+   "ciclo": 13,
+   "modo": "avanzar",
+   "dist_us_m": 4.0,
+   "x_cm": 22.5,
+   "y_cm": 5.4,
+   "yaw": -17.0,
+   "roll": -38.8
+  },
+  {
+   "ciclo": 14,
+   "modo": "avanzar",
+   "dist_us_m": 0.25,
+   "x_cm": 26.1,
+   "y_cm": 5.4,
+   "yaw": -15.8,
+   "roll": -38.8
+  },
+  {
+   "ciclo": 15,
+   "modo": "girar",
+   "dist_us_m": 0.19,
+   "x_cm": 22.6,
+   "y_cm": 0.4,
+   "yaw": 19.2,
+   "roll": 43.6
+  },
+  {
+   "ciclo": 16,
+   "modo": "avanzar",
+   "dist_us_m": 4.0,
+   "x_cm": 22.0,
+   "y_cm": 8.0,
+   "yaw": -17.0,
+   "roll": -38.8
+  },
+  {
+   "ciclo": 17,
+   "modo": "avanzar",
+   "dist_us_m": 0.25,
+   "x_cm": 25.5,
+   "y_cm": 8.0,
+   "yaw": -15.8,
+   "roll": -38.8
+  },
+  {
+   "ciclo": 18,
+   "modo": "girar",
+   "dist_us_m": 0.2,
+   "x_cm": 22.0,
+   "y_cm": 3.0,
+   "yaw": 19.2,
+   "roll": 43.6
+  },
+  {
+   "ciclo": 19,
+   "modo": "avanzar",
+   "dist_us_m": 4.0,
+   "x_cm": 21.5,
+   "y_cm": 10.6,
+   "yaw": -17.0,
+   "roll": -38.8
+  },
+  {
+   "ciclo": 20,
+   "modo": "avanzar",
+   "dist_us_m": 0.26,
+   "x_cm": 25.0,
+   "y_cm": 10.6,
+   "yaw": -15.8,
+   "roll": -38.8
+  },
+  {
+   "ciclo": 21,
+   "modo": "avanzar",
+   "dist_us_m": 0.2,
+   "x_cm": 28.6,
+   "y_cm": 10.6,
+   "yaw": -15.5,
+   "roll": -38.8
+  },
+  {
+   "ciclo": 22,
+   "modo": "girar",
+   "dist_us_m": 0.16,
+   "x_cm": 25.1,
+   "y_cm": 5.6,
+   "yaw": 20.0,
+   "roll": 43.6
+  },
+  {
+   "ciclo": 23,
+   "modo": "avanzar",
+   "dist_us_m": 4.0,
+   "x_cm": 24.5,
+   "y_cm": 13.1,
+   "yaw": -16.8,
+   "roll": -38.8
+  },
+  {
+   "ciclo": 24,
+   "modo": "avanzar",
+   "dist_us_m": 0.21,
+   "x_cm": 28.0,
+   "y_cm": 13.2,
+   "yaw": -15.8,
+   "roll": -38.8
+  },
+  {
+   "ciclo": 25,
+   "modo": "girar",
+   "dist_us_m": 0.17,
+   "x_cm": 24.5,
+   "y_cm": 8.2,
+   "yaw": 19.4,
+   "roll": 43.6
+  },
+  {
+   "ciclo": 26,
+   "modo": "avanzar",
+   "dist_us_m": 4.0,
+   "x_cm": 24.0,
+   "y_cm": 15.7,
+   "yaw": -17.0,
+   "roll": -38.8
+  },
+  {
+   "ciclo": 27,
+   "modo": "avanzar",
+   "dist_us_m": 0.23,
+   "x_cm": 27.5,
+   "y_cm": 15.8,
+   "yaw": -15.8,
+   "roll": -38.8
+  },
+  {
+   "ciclo": 28,
+   "modo": "girar",
+   "dist_us_m": 0.18,
+   "x_cm": 24.0,
+   "y_cm": 10.8,
+   "yaw": 19.2,
+   "roll": 43.6
+  },
+  {
+   "ciclo": 29,
+   "modo": "avanzar",
+   "dist_us_m": 4.0,
+   "x_cm": 23.4,
+   "y_cm": 18.4,
+   "yaw": -17.0,
+   "roll": -38.8
+  },
+  {
+   "ciclo": 30,
+   "modo": "avanzar",
+   "dist_us_m": 0.24,
+   "x_cm": 27.0,
+   "y_cm": 18.4,
+   "yaw": -15.8,
+   "roll": -38.8
+  },
+  {
+   "ciclo": 31,
+   "modo": "girar",
+   "dist_us_m": 0.18,
+   "x_cm": 23.5,
+   "y_cm": 13.4,
+   "yaw": 19.2,
+   "roll": 43.6
+  },
+  {
+   "ciclo": 32,
+   "modo": "avanzar",
+   "dist_us_m": 4.0,
+   "x_cm": 22.9,
+   "y_cm": 21.0,
+   "yaw": -17.0,
+   "roll": -38.8
+  },
+  {
+   "ciclo": 33,
+   "modo": "avanzar",
+   "dist_us_m": 0.24,
+   "x_cm": 26.4,
+   "y_cm": 21.0,
+   "yaw": -15.8,
+   "roll": -38.8
+  },
+  {
+   "ciclo": 34,
+   "modo": "girar",
+   "dist_us_m": 0.19,
+   "x_cm": 22.9,
+   "y_cm": 16.0,
+   "yaw": 19.2,
+   "roll": 43.6
+  },
+  {
+   "ciclo": 35,
+   "modo": "avanzar",
+   "dist_us_m": 4.0,
+   "x_cm": 22.4,
+   "y_cm": 23.6,
+   "yaw": -17.0,
+   "roll": -38.8
+  },
+  {
+   "ciclo": 36,
+   "modo": "avanzar",
+   "dist_us_m": 0.25,
+   "x_cm": 25.9,
+   "y_cm": 23.6,
+   "yaw": -15.8,
+   "roll": -38.8
+  },
+  {
+   "ciclo": 37,
+   "modo": "girar",
+   "dist_us_m": 0.19,
+   "x_cm": 22.4,
+   "y_cm": 18.7,
+   "yaw": 19.2,
+   "roll": 43.6
+  },
+  {
+   "ciclo": 38,
+   "modo": "avanzar",
+   "dist_us_m": 4.0,
+   "x_cm": 21.9,
+   "y_cm": 26.2,
+   "yaw": -17.0,
+   "roll": -38.8
+  },
+  {
+   "ciclo": 39,
+   "modo": "avanzar",
+   "dist_us_m": 0.25,
+   "x_cm": 25.4,
+   "y_cm": 26.3,
+   "yaw": -15.8,
+   "roll": -38.8
+  },
+  {
+   "ciclo": 40,
+   "modo": "girar",
+   "dist_us_m": 0.2,
+   "x_cm": 21.9,
+   "y_cm": 21.3,
+   "yaw": 19.2,
+   "roll": 43.6
+  },
+  {
+   "ciclo": 41,
+   "modo": "avanzar",
+   "dist_us_m": 4.0,
+   "x_cm": 21.4,
+   "y_cm": 28.9,
+   "yaw": -17.0,
+   "roll": -38.8
+  },
+  {
+   "ciclo": 42,
+   "modo": "avanzar",
+   "dist_us_m": 0.26,
+   "x_cm": 24.9,
+   "y_cm": 28.9,
+   "yaw": -15.8,
+   "roll": -38.8
+  },
+  {
+   "ciclo": 43,
+   "modo": "avanzar",
+   "dist_us_m": 0.22,
+   "x_cm": 28.4,
+   "y_cm": 28.9,
+   "yaw": -15.5,
+   "roll": -38.8
+  },
+  {
+   "ciclo": 44,
+   "modo": "girar",
+   "dist_us_m": 0.18,
+   "x_cm": 24.9,
+   "y_cm": 23.8,
+   "yaw": 20.0,
+   "roll": 43.6
+  },
+  {
+   "ciclo": 45,
+   "modo": "avanzar",
+   "dist_us_m": 4.0,
+   "x_cm": 24.4,
+   "y_cm": 31.4,
+   "yaw": -16.8,
+   "roll": -38.8
+  },
+  {
+   "ciclo": 46,
+   "modo": "avanzar",
+   "dist_us_m": 0.23,
+   "x_cm": 27.9,
+   "y_cm": 31.4,
+   "yaw": -15.8,
+   "roll": -38.8
+  },
+  {
+   "ciclo": 47,
+   "modo": "girar",
+   "dist_us_m": 0.18,
+   "x_cm": 24.4,
+   "y_cm": 26.4,
+   "yaw": 19.4,
+   "roll": 43.6
+  },
+  {
+   "ciclo": 48,
+   "modo": "avanzar",
+   "dist_us_m": 4.0,
+   "x_cm": 23.8,
+   "y_cm": 34.0,
+   "yaw": -17.0,
+   "roll": -38.8
+  },
+  {
+   "ciclo": 49,
+   "modo": "avanzar",
+   "dist_us_m": 0.23,
+   "x_cm": 27.3,
+   "y_cm": 34.0,
+   "yaw": -15.8,
+   "roll": -38.8
+  },
+  {
+   "ciclo": 50,
+   "modo": "avanzar",
+   "dist_us_m": 0.24,
+   "x_cm": 30.9,
+   "y_cm": 34.0,
+   "yaw": -15.5,
+   "roll": -38.8
+  },
+  {
+   "ciclo": 51,
+   "modo": "avanzar",
+   "dist_us_m": 0.24,
+   "x_cm": 34.4,
+   "y_cm": 34.0,
+   "yaw": -15.4,
+   "roll": -38.8
+  },
+  {
+   "ciclo": 52,
+   "modo": "avanzar",
+   "dist_us_m": 0.25,
+   "x_cm": 37.9,
+   "y_cm": 34.0,
+   "yaw": -15.3,
+   "roll": -38.8
+  },
+  {
+   "ciclo": 53,
+   "modo": "avanzar",
+   "dist_us_m": 0.25,
+   "x_cm": 41.5,
+   "y_cm": 34.0,
+   "yaw": -15.3,
+   "roll": -38.8
+  },
+  {
+   "ciclo": 54,
+   "modo": "avanzar",
+   "dist_us_m": 0.25,
+   "x_cm": 45.0,
+   "y_cm": 34.0,
+   "yaw": -15.3,
+   "roll": -38.8
+  },
+  {
+   "ciclo": 55,
+   "modo": "avanzar",
+   "dist_us_m": 0.25,
+   "x_cm": 48.5,
+   "y_cm": 34.0,
+   "yaw": -15.3,
+   "roll": -38.8
+  },
+  {
+   "ciclo": 56,
+   "modo": "avanzar",
+   "dist_us_m": 0.25,
+   "x_cm": 52.1,
+   "y_cm": 34.0,
+   "yaw": -15.3,
+   "roll": -38.8
+  },
+  {
+   "ciclo": 57,
+   "modo": "avanzar",
+   "dist_us_m": 4.0,
+   "x_cm": 55.6,
+   "y_cm": 34.0,
+   "yaw": -15.3,
+   "roll": -38.8
+  },
+  {
+   "ciclo": 58,
+   "modo": "avanzar",
+   "dist_us_m": 4.0,
+   "x_cm": 59.1,
+   "y_cm": 34.0,
+   "yaw": -15.3,
+   "roll": -38.8
+  },
+  {
+   "ciclo": 59,
+   "modo": "avanzar",
+   "dist_us_m": 4.0,
+   "x_cm": 61.9,
+   "y_cm": 34.4,
+   "yaw": -15.9,
+   "roll": -38.8
+  },
+  {
+   "ciclo": 60,
+   "modo": "avanzar",
+   "dist_us_m": 4.0,
+   "x_cm": 63.9,
+   "y_cm": 37.6,
+   "yaw": -18.3,
+   "roll": -38.8
+  }
+ ]
+}

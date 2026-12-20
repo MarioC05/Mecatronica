@@ -1,0 +1,25 @@
+# Gazebo con patas por VELOCIDAD (servos continuos) y palanca por posición (microservo PCA4).
+# Las consignas de posición de /eltronico las convierte el nodo posicion.
+controller_manager:
+  ros__parameters:
+    update_rate: 50
+    use_sim_time: true
+
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+
+    leg_velocity_controller:
+      type: forward_command_controller/ForwardCommandController
+
+    front_pitch_controller:
+      type: forward_command_controller/ForwardCommandController
+
+leg_velocity_controller:
+  ros__parameters:
+    joints: [hip_left, knee_left, hip_right, knee_right]
+    interface_name: velocity
+
+front_pitch_controller:
+  ros__parameters:
+    joints: [front_pitch]
+    interface_name: position

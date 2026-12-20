@@ -1,0 +1,36 @@
+\section{Diseño mecánico}
+
+El robot se diseñó en FreeCAD. El ensamble vigente es \path{cad/ensamble/eltronico_patas.FCStd}; las piezas imprimibles están en \path{cad/stl/}. Convenio de ejes: X hacia delante, Y lateral, Z hacia arriba.
+
+\subsection{Chasis}
+Chasis integral impreso de una pieza (base y laterales enrasados) con alojamientos para los motores de cadera, la Raspberry Pi, la batería, el PCA9685 y la cuna de dos bolas locas Pololu 951 en la parte delantera. La tapa se sujeta con imanes de Ø4 × 2 mm (\path{cad/stl/chasis_y_complementos/chasis_imanes.stl} y \texttt{tapa\_imanes.stl}). La Pi y la batería van en un soporte común (\texttt{soporte\_pi\_bateria\_validado.stl}); la Pi se fija con cuatro M2,5 × 6 y la batería con dos bridas.
+
+\subsection{Patas}
+Cada pata tiene doce piezas impresas por separado (no \emph{print-in-place}):
+\begin{itemize}
+  \item \textbf{ABS}: eje hexagonal (12,4 mm entre vértices), engranaje de 36 dientes, piñón de 12 dientes, casquillo interior y exterior.
+  \item \textbf{PETG}: cuerpo superior (brazo recto de 16 × 6,2 mm), cuerpo inferior, pie, suela, retención del eje, arandela y tapa del apoyo.
+\end{itemize}
+La transmisión es de módulo 1 con relación 36/12 = 3:1. El servo de rodilla se colocó detrás del eje para acercar el frente del torso al escalón: el extremo delantero de las patas pasa de X~56,9 a X~14,0 mm (42,9 mm de aproximación ganada, calculado en el CAD). Holguras nominales: 0,15 mm por cara en el hexágono del engranaje y 0,2 mm radial en los apoyos. Tornillería por pata: 4 M3 × 10 con tuerca (orejas del servo), 2 M2,5 × 12 (tapa del apoyo) y 2 M2 × 8 (extremos del eje).
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[height=4.4cm,trim=150 40 150 40,clip]{eltronico-lateral.png}\hspace{1cm}
+  \includegraphics[height=4.4cm,trim=150 40 150 40,clip]{eltronico-despiece.png}
+  \caption{Vista lateral y despiece del CAD}
+\end{figure}
+
+\subsection{Apoyo delantero retráctil}
+Brazo con rueda loca accionado por un MG90S en el canal PCA4 (0–180°). En diciembre se rediseñaron piezas tras las pruebas: soportes en L del microservo más robustos (\texttt{soportes\_\allowbreak microservo\_\allowbreak robustos\_r2}), un minipuente que sujeta el eje de la retráctil (\texttt{minipuente\_eje}) y una funda de TPU para el caster (\texttt{funda\_caster\_tpu}). El primer puente del microservo se rompió y se descartó.
+
+\subsection{Correcciones del engrane de rodilla}
+En el montaje real saltaban dientes en la rodilla: los centros piñón–rueda quedaban a 24,633 mm en lugar de 24,00 mm (relación de contacto estimada 0,96). Sin mover el eje se diseñó un piñón PETG con desplazamiento \(x = +0{,}55\) (relación estimada 1,20) y una rueda con punta alargada (Ø38,3 mm, relación estimada 1,31). Ambas piezas están en \path{cad/stl/} y no se han probado físicamente.
+
+\subsection{Dimensionado y verificación}
+\begin{itemize}
+  \item Volumen en reposo: 230 × 249 × 243,8 mm. Con giros completos de la articulación el robot supera 250 mm; se aceptó a cambio de permitir casi 360° de articulación.
+  \item Comprobaciones en CAD: sin penetraciones mayores de 0,02 mm³ en reposo, engrane sin solape en 201 posiciones, 30 mallas STL cerradas.
+  \item Cribado de resistencia del cuello con hipótesis de 0,75 N·m y 19 MPa: cociente mínimo 4,43. Es un cálculo con hipótesis, no un ensayo.
+\end{itemize}
+
+

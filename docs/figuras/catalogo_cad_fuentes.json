@@ -1,0 +1,663 @@
+[
+  {
+    "id": "ELT-001",
+    "imagen": "figuras/cad_001.png",
+    "fuente": "cad/planos/freecad/001_cadera_banda_mas050_derecho.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-002",
+    "imagen": "figuras/cad_002.png",
+    "fuente": "cad/planos/freecad/002_cadera_monopieza_derecho.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-003",
+    "imagen": "figuras/cad_003.png",
+    "fuente": "cad/planos/freecad/003_cadera_monopieza_izquierdo.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-004",
+    "imagen": "figuras/cad_004.png",
+    "fuente": "cad/planos/freecad/004_cadera_reborde_mas020_derecho.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-005",
+    "imagen": "figuras/cad_005.png",
+    "fuente": "cad/planos/freecad/005_cadera_reborde_mas020_izquierdo.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-006",
+    "imagen": "figuras/cad_006.png",
+    "fuente": "cad/planos/freecad/006_cadera_sin_ranura_derecho.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-007",
+    "imagen": "figuras/cad_007.png",
+    "fuente": "cad/planos/freecad/007_cadera_sin_ranura_izquierdo.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-008",
+    "imagen": "figuras/cad_008.png",
+    "fuente": "cad/planos/freecad/008_cadera_union_completa_derecho.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-009",
+    "imagen": "figuras/cad_009.png",
+    "fuente": "cad/planos/freecad/009_cadera_union_completa_izquierdo.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-010",
+    "imagen": "figuras/cad_010.png",
+    "fuente": "cad/planos/freecad/010_chasis_imanes.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-011",
+    "imagen": "figuras/cad_011.png",
+    "fuente": "cad/planos/freecad/011_soporte_pi_bateria_validado.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-012",
+    "imagen": "figuras/cad_012.png",
+    "fuente": "cad/planos/freecad/012_tapa_imanes.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-013",
+    "imagen": "figuras/cad_013.png",
+    "fuente": "cad/planos/freecad/013_funda_caster_tpu.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-014",
+    "imagen": "figuras/cad_014.png",
+    "fuente": "cad/planos/freecad/014_minipuente_eje.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-015",
+    "imagen": "figuras/cad_015.png",
+    "fuente": "cad/planos/freecad/015_minipuente_eje_r2.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-016",
+    "imagen": "figuras/cad_016.png",
+    "fuente": "cad/planos/freecad/016_derecha_casquillo_exterior.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-017",
+    "imagen": "figuras/cad_017.png",
+    "fuente": "cad/planos/freecad/017_derecha_casquillo_interior.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-018",
+    "imagen": "figuras/cad_018.png",
+    "fuente": "cad/planos/freecad/018_derecha_eje.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-019",
+    "imagen": "figuras/cad_019.png",
+    "fuente": "cad/planos/freecad/019_derecha_engranaje.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-020",
+    "imagen": "figuras/cad_020.png",
+    "fuente": "cad/planos/freecad/020_derecha_pinon_motor.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-021",
+    "imagen": "figuras/cad_021.png",
+    "fuente": "cad/planos/freecad/021_izquierda_casquillo_exterior.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-022",
+    "imagen": "figuras/cad_022.png",
+    "fuente": "cad/planos/freecad/022_izquierda_casquillo_interior.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-023",
+    "imagen": "figuras/cad_023.png",
+    "fuente": "cad/planos/freecad/023_izquierda_eje.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-024",
+    "imagen": "figuras/cad_024.png",
+    "fuente": "cad/planos/freecad/024_izquierda_engranaje.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-025",
+    "imagen": "figuras/cad_025.png",
+    "fuente": "cad/planos/freecad/025_izquierda_pinon_motor.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-026",
+    "imagen": "figuras/cad_026.png",
+    "fuente": "cad/planos/freecad/026_derecha_arandela_engranaje.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-027",
+    "imagen": "figuras/cad_027.png",
+    "fuente": "cad/planos/freecad/027_derecha_pie.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-028",
+    "imagen": "figuras/cad_028.png",
+    "fuente": "cad/planos/freecad/028_derecha_pierna_inferior.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-029",
+    "imagen": "figuras/cad_029.png",
+    "fuente": "cad/planos/freecad/029_derecha_pierna_superior.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-030",
+    "imagen": "figuras/cad_030.png",
+    "fuente": "cad/planos/freecad/030_derecha_retencion_eje.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-031",
+    "imagen": "figuras/cad_031.png",
+    "fuente": "cad/planos/freecad/031_derecha_suela.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-032",
+    "imagen": "figuras/cad_032.png",
+    "fuente": "cad/planos/freecad/032_derecha_tapa_pinon.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-033",
+    "imagen": "figuras/cad_033.png",
+    "fuente": "cad/planos/freecad/033_izquierda_arandela_engranaje.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-034",
+    "imagen": "figuras/cad_034.png",
+    "fuente": "cad/planos/freecad/034_izquierda_pie.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-035",
+    "imagen": "figuras/cad_035.png",
+    "fuente": "cad/planos/freecad/035_izquierda_pierna_inferior.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-036",
+    "imagen": "figuras/cad_036.png",
+    "fuente": "cad/planos/freecad/036_izquierda_pierna_superior.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-037",
+    "imagen": "figuras/cad_037.png",
+    "fuente": "cad/planos/freecad/037_izquierda_retencion_eje.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-038",
+    "imagen": "figuras/cad_038.png",
+    "fuente": "cad/planos/freecad/038_izquierda_suela.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-039",
+    "imagen": "figuras/cad_039.png",
+    "fuente": "cad/planos/freecad/039_izquierda_tapa_pinon.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-040",
+    "imagen": "figuras/cad_040.png",
+    "fuente": "cad/planos/freecad/040_pinon_rodilla_petg.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-041",
+    "imagen": "figuras/cad_041.png",
+    "fuente": "cad/planos/freecad/041_cuna_cadera_lateral_derecha.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-042",
+    "imagen": "figuras/cad_042.png",
+    "fuente": "cad/planos/freecad/042_cuna_cadera_lateral_izquierda.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-043",
+    "imagen": "figuras/cad_043.png",
+    "fuente": "cad/planos/freecad/043_retenedor_ancho_derecho.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-044",
+    "imagen": "figuras/cad_044.png",
+    "fuente": "cad/planos/freecad/044_retenedor_ancho_izquierdo.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-045",
+    "imagen": "figuras/cad_045.png",
+    "fuente": "cad/planos/freecad/045_retenedor_d19_derecho.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-046",
+    "imagen": "figuras/cad_046.png",
+    "fuente": "cad/planos/freecad/046_retenedor_d19_g430_derecho.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-047",
+    "imagen": "figuras/cad_047.png",
+    "fuente": "cad/planos/freecad/047_separador_corona_izquierda.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-048",
+    "imagen": "figuras/cad_048.png",
+    "fuente": "cad/planos/freecad/048_rueda_rodilla_petg.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-049",
+    "imagen": "figuras/cad_049.png",
+    "fuente": "cad/planos/freecad/049_soporte_microservo_derecho_r2.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-050",
+    "imagen": "figuras/cad_050.png",
+    "fuente": "cad/planos/freecad/050_soporte_microservo_izquierdo_r2.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-051",
+    "imagen": "figuras/cad_051.png",
+    "fuente": "cad/planos/freecad/051_pinon_cadera_21mm_pinon_left.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-052",
+    "imagen": "figuras/cad_052.png",
+    "fuente": "cad/planos/freecad/052_pinon_cadera_21mm_pinon_right.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-053",
+    "imagen": "figuras/cad_053.png",
+    "fuente": "cad/planos/freecad/053_caderas_reforzadas_izquierdo_eje_abs.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-054",
+    "imagen": "figuras/cad_054.png",
+    "fuente": "cad/planos/freecad/054_caderas_reforzadas_izquierdo_corona.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-055",
+    "imagen": "figuras/cad_055.png",
+    "fuente": "cad/planos/freecad/055_caderas_reforzadas_izquierdo_adaptador_femur.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-056",
+    "imagen": "figuras/cad_056.png",
+    "fuente": "cad/planos/freecad/056_caderas_reforzadas_izquierdo_apoyo_1.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-057",
+    "imagen": "figuras/cad_057.png",
+    "fuente": "cad/planos/freecad/057_caderas_reforzadas_izquierdo_apoyo_2.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-058",
+    "imagen": "figuras/cad_058.png",
+    "fuente": "cad/planos/freecad/058_caderas_reforzadas_izquierdo_apoyo_3.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-059",
+    "imagen": "figuras/cad_059.png",
+    "fuente": "cad/planos/freecad/059_caderas_reforzadas_izquierdo_esparrago_m3.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-060",
+    "imagen": "figuras/cad_060.png",
+    "fuente": "cad/planos/freecad/060_caderas_reforzadas_izquierdo_arandela.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-061",
+    "imagen": "figuras/cad_061.png",
+    "fuente": "cad/planos/freecad/061_caderas_reforzadas_izquierdo_tuerca_m3.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-062",
+    "imagen": "figuras/cad_062.png",
+    "fuente": "cad/planos/freecad/062_caderas_reforzadas_derecho_eje_abs.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-063",
+    "imagen": "figuras/cad_063.png",
+    "fuente": "cad/planos/freecad/063_caderas_reforzadas_derecho_corona.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-064",
+    "imagen": "figuras/cad_064.png",
+    "fuente": "cad/planos/freecad/064_caderas_reforzadas_derecho_adaptador_femur.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-065",
+    "imagen": "figuras/cad_065.png",
+    "fuente": "cad/planos/freecad/065_caderas_reforzadas_derecho_apoyo_1.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-066",
+    "imagen": "figuras/cad_066.png",
+    "fuente": "cad/planos/freecad/066_caderas_reforzadas_derecho_apoyo_2.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-067",
+    "imagen": "figuras/cad_067.png",
+    "fuente": "cad/planos/freecad/067_caderas_reforzadas_derecho_apoyo_3.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-068",
+    "imagen": "figuras/cad_068.png",
+    "fuente": "cad/planos/freecad/068_caderas_reforzadas_derecho_esparrago_m3.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-069",
+    "imagen": "figuras/cad_069.png",
+    "fuente": "cad/planos/freecad/069_caderas_reforzadas_derecho_arandela.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-070",
+    "imagen": "figuras/cad_070.png",
+    "fuente": "cad/planos/freecad/070_caderas_reforzadas_derecho_tuerca_m3.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-071",
+    "imagen": "figuras/cad_071.png",
+    "fuente": "cad/planos/freecad/071_caderas_corona_plana_izquierdo.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-072",
+    "imagen": "figuras/cad_072.png",
+    "fuente": "cad/planos/freecad/072_caderas_corona_plana_derecho.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-073",
+    "imagen": "figuras/cad_073.png",
+    "fuente": "cad/planos/freecad/073_front_strut.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-074",
+    "imagen": "figuras/cad_074.png",
+    "fuente": "cad/planos/freecad/074_mpu6050_mount_bossv23_1.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-075",
+    "imagen": "figuras/cad_075.png",
+    "fuente": "cad/planos/freecad/075_neo_pixel_tabv23_1.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-076",
+    "imagen": "figuras/cad_076.png",
+    "fuente": "cad/planos/freecad/076_pca9685_base_postv25_1.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-077",
+    "imagen": "figuras/cad_077.png",
+    "fuente": "cad/planos/freecad/077_pi_camera_carrierv27.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-078",
+    "imagen": "figuras/cad_078.png",
+    "fuente": "cad/planos/freecad/078_pololu1405_mountv23_1.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-079",
+    "imagen": "figuras/cad_079.png",
+    "fuente": "cad/planos/freecad/079_pololu1405_wall_spacerv26.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-080",
+    "imagen": "figuras/cad_080.png",
+    "fuente": "cad/planos/freecad/080_servobec_cradlev26_1.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-081",
+    "imagen": "figuras/cad_081.png",
+    "fuente": "cad/planos/freecad/081_servobec_cradlev26_2.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-082",
+    "imagen": "figuras/cad_082.png",
+    "fuente": "cad/planos/freecad/082_servobec_cradlev26_3.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-083",
+    "imagen": "figuras/cad_083.png",
+    "fuente": "cad/planos/freecad/083_speaker_cradlev23.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-084",
+    "imagen": "figuras/cad_084.png",
+    "fuente": "cad/planos/freecad/084_speaker_lid_postv23_1.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-085",
+    "imagen": "figuras/cad_085.png",
+    "fuente": "cad/planos/freecad/085_referencia_hip_servo_left_output_link.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-086",
+    "imagen": "figuras/cad_086.png",
+    "fuente": "cad/planos/freecad/086_referencia_hip_servo_right_output_link.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-087",
+    "imagen": "figuras/cad_087.png",
+    "fuente": "cad/planos/freecad/087_referencia_hip_motor_pinion_left.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-088",
+    "imagen": "figuras/cad_088.png",
+    "fuente": "cad/planos/freecad/088_referencia_hip_motor_pinion_right.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-089",
+    "imagen": "figuras/cad_089.png",
+    "fuente": "cad/planos/freecad/089_engranaje_superior.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-090",
+    "imagen": "figuras/cad_090.png",
+    "fuente": "cad/planos/freecad/090_engranaje_inferior.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-091",
+    "imagen": "figuras/cad_091.png",
+    "fuente": "cad/planos/freecad/091_eje_retractil.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-092",
+    "imagen": "figuras/cad_092.png",
+    "fuente": "cad/planos/freecad/092_geometria_soporte_eje_exterior.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-093",
+    "imagen": "figuras/cad_093.png",
+    "fuente": "cad/planos/freecad/093_geometria_soporte_eje_interior.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-094",
+    "imagen": "figuras/cad_094.png",
+    "fuente": "cad/planos/freecad/094_llave_cadera_izquierda.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-095",
+    "imagen": "figuras/cad_095.png",
+    "fuente": "cad/planos/freecad/095_llave_cadera_derecha.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-096",
+    "imagen": "figuras/cad_096.png",
+    "fuente": "cad/planos/freecad/096_soporte_nuevo_izquierdo.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-097",
+    "imagen": "figuras/cad_097.png",
+    "fuente": "cad/planos/freecad/097_soporte_nuevo_derecho.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-098",
+    "imagen": "figuras/cad_098.png",
+    "fuente": "cad/planos/freecad/098_raspberry_pi_4b.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-099",
+    "imagen": "figuras/cad_099.png",
+    "fuente": "cad/planos/freecad/099_camara_pi.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-100",
+    "imagen": "figuras/cad_100.png",
+    "fuente": "cad/planos/freecad/100_driver_pca9685.FCStd",
+    "objeto": "ModeloCompleto"
+  },
+  {
+    "id": "ELT-101",
+    "imagen": "figuras/cad_101.png",
+    "fuente": "cad/planos/freecad/101_imu_mpu6050.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-102",
+    "imagen": "figuras/cad_102.png",
+    "fuente": "cad/planos/freecad/102_altavoz.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-103",
+    "imagen": "figuras/cad_103.png",
+    "fuente": "cad/planos/freecad/103_bola_loca_retractil.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-104",
+    "imagen": "figuras/cad_104.png",
+    "fuente": "cad/planos/freecad/104_bolas_chasis.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-105",
+    "imagen": "figuras/cad_105.png",
+    "fuente": "cad/planos/freecad/105_servo_parallax.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-106",
+    "imagen": "figuras/cad_106.png",
+    "fuente": "cad/planos/freecad/106_microservo.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-107",
+    "imagen": "figuras/cad_107.png",
+    "fuente": "cad/planos/freecad/107_bateria_lipo_1100.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-108",
+    "imagen": "figuras/cad_108.png",
+    "fuente": "cad/planos/freecad/108_tuerca_tobillo.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-109",
+    "imagen": "figuras/cad_109.png",
+    "fuente": "cad/planos/freecad/109_tornillo_engranaje_servo.FCStd",
+    "objeto": "Pieza"
+  },
+  {
+    "id": "ELT-110",
+    "imagen": "figuras/cad_110.png",
+    "fuente": "cad/planos/freecad/110_conector_servo.FCStd",
+    "objeto": "Pieza"
+  }
+]
+

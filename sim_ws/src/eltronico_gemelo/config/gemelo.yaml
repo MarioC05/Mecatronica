@@ -1,0 +1,21 @@
+# Nodo /eltronico_gemelo (gemelo digital en Gazebo).
+eltronico_gemelo:
+  ros__parameters:
+    use_sim_time: true
+    # En el URDF, *_left está en -Y: la pata real izquierda se dibuja en *_right.
+    swap_sides: true
+    # Sube o baja el cuerpo para que la forma de colisión más baja del URDF toque el suelo.
+    ground_contact: true
+    # IMU: roll/pitch que calcula el servidor con el acelerómetro (/imu/state).
+    # La orientación de los ejes de la placa en el robot NO está comprobada: ajustar aquí.
+    # Desactivada: el eje X de la MPU6050 real da lecturas erráticas (10/12/2026).
+    # Activar en marcha: ros2 param set /eltronico_gemelo imu_enabled true
+    imu_enabled: false
+    imu_swap_axes: false       # true si el roll del sensor es el pitch del robot
+    imu_roll_sign: 1.0         # -1 si el modelo se inclina al lado contrario
+    imu_pitch_sign: 1.0        # -1 si el modelo cabecea al revés
+    # Cero: robot sobre suelo plano, `ros2 service call /eltronico_gemelo/level std_srvs/srv/Trigger`
+    # y copiar aquí los valores que devuelve.
+    imu_roll_offset_deg: 0.0
+    imu_pitch_offset_deg: 0.0
+    imu_smoothing: 0.3         # 0..1; 1 = sin filtro

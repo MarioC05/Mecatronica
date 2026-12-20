@@ -1,0 +1,30 @@
+\section{Diseño conceptual y selección de alternativas}
+
+Durante la fase de diseño conceptual se estudiaron cuatro alternativas de locomoción: un cuadrúpedo, un bípedo con apoyo delantero retráctil, una serpiente modular y un mecanismo de desplazamiento lineal tipo impresora 3D.
+
+Para la selección del diseño se empleó una matriz QFD, mediante la cual se establecieron las características técnicas y su importancia relativa. La siguiente tabla recoge las características de mayor peso y la valoración obtenida por cada alternativa.
+
+\begin{table}[H]
+\centering\small
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X cccc@{}}
+\toprule
+\rowcolor{CabeceraInforme} \cabecerainforme{Característica (peso)} & \cabecerainforme{Serpiente} & \cabecerainforme{Cuadrúpedo} & \cabecerainforme{Bípedo} & \cabecerainforme{Impresora 3D} \\
+\midrule
+\rowcolor{white} Control de equilibrio (12,9 \%) & 3 & 5 & 5 & 3 \\
+\rowcolor{FilaInforme} Número de actuadores (11,2 \%) & 2 & 3 & 4 & 3 \\
+\rowcolor{white} Par motor disponible (11,2 \%) & 3 & 4 & 5 & 4 \\
+\rowcolor{FilaInforme} Superficie de apoyo (9,8 \%) & 4 & 5 & 5 & 4 \\
+\rowcolor{white} Alcance de apoyo (9,2 \%) & 4 & 5 & 3 & 5 \\
+\midrule
+\rowcolor{FilaInforme} \textbf{Calificación ponderada} & \textbf{3,33} & \textbf{4,08} & \textbf{4,11} & \textbf{3,48} \\
+\bottomrule
+\end{tabularx}
+\caption{Extracto de la matriz de selección (\texttt{docs/referencia/matriz\_seleccion.pdf})}
+\end{table}
+
+A partir de estos resultados, se optó por el diseño bípedo con apoyo delantero retráctil, que ofrece un compromiso entre el número de actuadores, el par disponible y la estabilidad proporcionada por un tercer punto de apoyo.
+
+El diseño contempla la superación del peldaño mediante la transferencia progresiva del peso del robot hacia el torso, la retracción del apoyo delantero y la posterior elevación de las patas.
+
+Durante el desarrollo se incorporó una estrategia de locomoción en posición horizontal para realizar la aproximación y la evasión de obstáculos. Esta modificación afecta al control del movimiento, manteniendo el concepto mecánico seleccionado inicialmente.
+

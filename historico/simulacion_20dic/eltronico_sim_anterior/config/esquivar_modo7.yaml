@@ -1,0 +1,32 @@
+# Nodo /eltronico_esquivar con la marcha del modo 7 de LIFECYCLE (marcha:=modo7): retráctil recogida y
+# ciclo ADVANCE de la Pi (data/walk_advance.json, copia del 16/12): caderas a la vez de +9° a −18° con la
+# rodilla recta y vuelta con la rodilla hasta 36°; 10 s por ciclo. Como en la Pi, se mueve un motor cada vez.
+# Giros y corrección de rumbo: añadidos aquí, no existen en la Pi. Sin prueba física.
+eltronico_esquivar:
+  ros__parameters:
+    rate: 50.0
+    gait: cycle
+    cycle_file: walk_advance.json
+    cycle_period_s: 10.0
+    cycle_steer: 0.35
+    cycle_one_motor: true
+    cycle_tolerance_deg: 1.0
+    cycle_joint_speed_deg: 60.0
+    front_deg: 90.0
+    turn_sign: 1.0
+    steer_sign: 1.0
+    near_m: 0.20
+    clear_m: 0.40
+    self_echo_m: 0.15
+    echo_window_s: 1.6
+    settle_s: 3.0
+    calibrate_s: 5.0
+    clear_margin_deg: 20.0
+    shift_deg: 70.0
+    shift_s: 20.0
+    extra_shifts: 1
+    wide_turn_deg: 90.0
+    stuck_s: 20.0
+    kp: 2.0
+    ki: 0.4
+    steer_limit_deg: 15.0

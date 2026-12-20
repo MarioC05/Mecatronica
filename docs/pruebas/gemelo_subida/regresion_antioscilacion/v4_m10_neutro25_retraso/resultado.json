@@ -1,0 +1,52 @@
+{
+ "modo": "imitation2",
+ "velocidad": 0.3,
+ "picos_encoder": false,
+ "fallo_pca0": false,
+ "completado": true,
+ "mensaje_final": "Imitar demostración 2 completado.",
+ "duracion_s": 102.18,
+ "fases": [
+  [
+   "RETRACT_FRONT",
+   0.02
+  ],
+  [
+   "IMITATE",
+   8.98
+  ]
+ ],
+ "pulsado_N": false,
+ "inversiones": {
+  "IMITATE/PCA2": 2,
+  "IMITATE/PCA3": 2
+ },
+ "inversiones_por_waypoint_lift": 0.03,
+ "asimetria_max_deg": {},
+ "mando_max": {
+  "RETRACT_FRONT": 0.0,
+  "IMITATE": 0.3,
+  "None": 0.0
+ },
+ "error_seguimiento_max_deg": 0.95,
+ "error_seguimiento_final_deg": 0.08,
+ "postura_final_deg": {
+  "hip_left": -217.4,
+  "hip_right": -231.8,
+  "knee_left": 100.5,
+  "knee_right": 100.0,
+  "front_pitch": 89.8
+ },
+ "cubo": {
+  "posturas": 1704,
+  "tam_max_mm": [
+   322.053,
+   249.0,
+   303.058
+  ],
+  "posturas_fuera": 943,
+  "cabe_siempre": false,
+  "peor_postura": 621
+ },
+ "limpia": false
+}

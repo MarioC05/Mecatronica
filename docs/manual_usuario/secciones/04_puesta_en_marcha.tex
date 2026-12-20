@@ -1,0 +1,88 @@
+\section{Puesta en marcha}
+
+\subsection{Carga de la batería}
+\begin{enumerate}
+  \item Desconecta la batería del robot (conector XT60).
+  \item Conéctala al cargador balanceador LiPo: XT60 (con adaptador a bananas) y el cable de balanceo en su puerto.
+  \item En el cargador, selecciona \textbf{LiPo Balance} y \textbf{2S}. La carga completa es 8,4 V (4,2 V por celda).
+\end{enumerate}
+
+\subsection{Encendido del robot real}
+\begin{enumerate}
+  \item Coloca el robot en el soporte, con las patas libres y extendidas.
+  \item Conecta la batería y acciona el interruptor general. La Pi arranca y Docker inicia el contenedor \texttt{ros2\_jazzy\_container}.
+  \item Desde el PC, en la misma red Wi-Fi, abre dos terminales SSH en la Pi. Cada terminal interactiva entra directamente en el contenedor (\texttt{quitros} vuelve a la Pi y \texttt{ros} vuelve a entrar):
+\begin{lstlisting}[style=bash]
+ssh eltronico@raspberrypi.local
+\end{lstlisting}
+  \item En cada terminal, carga el entorno:
+\begin{lstlisting}[style=bash]
+cd ~/ros2_ws
+source /opt/ros/jazzy/setup.bash
+source install/setup.bash
+export ROS_DOMAIN_ID=67 ROS_AUTOMATIC_DISCOVERY_RANGE=SUBNET
+\end{lstlisting}
+  \item \textbf{Terminal 1}, el servidor de hardware con todos los modos (LIFECYCLE, IR, ANDAR y ultrasonidos):
+\begin{lstlisting}[style=bash]
+ros2 run eltronico_common servidor --distance-backend gpio --walk-real-config src/eltronico_common/config/posicion.yaml
+\end{lstlisting}
+  Solo para mover servos a mano basta con \texttt{ros2 run eltronico\_common servidor}.
+  \item \textbf{Terminal 2}, la TUI:
+\begin{lstlisting}[style=bash]
+ros2 run eltronico_common tui --walk-real
+\end{lstlisting}
+  \item \textbf{Terminal 3}, si vas a usar el mando IR, el lector del receptor:
+\begin{lstlisting}[style=bash]
+ros2 run eltronico_ir logger_ir
+\end{lstlisting}
+\end{enumerate}
+
+\subsection{Comprobaciones antes de mover el robot}
+\begin{enumerate}
+  \item Pestaña \textbf{SERVOS}: los cuatro motores muestran feedback reciente y unas RPM próximas a cero en reposo.
+  \item Pestaña \textbf{IMU}: recibe datos correctamente (no hay mensaje de error).
+  \item Pestaña \textbf{DISTANCIA}: la lectura cambia al acercar la mano.
+  \item Pestaña \textbf{CERO}: pulsa \textbf{Z}. Si los cuatro ángulos coinciden con la postura real, pulsa \textbf{R} para recuperar el cero guardado. Si no coinciden, ajusta el sector con \textbf{1–4} y \textbf{[ / ]}, o toma un cero nuevo (apartado~\ref{sec:cero}).
+  \item Pestaña \textbf{NEOPIXEL}: comprueba que el NeoPixel responde.
+\end{enumerate}
+
+\subsection{Arranque de la simulación}
+En un PC con Ubuntu 24.04, ROS~2 Jazzy y Gazebo Harmonic, con \texttt{sim\_ws} compilado (ver el \texttt{README.md} del repositorio):
+\begin{lstlisting}[style=bash]
+source /opt/ros/jazzy/setup.bash
+source sim_ws/install/setup.bash
+ros2 launch eltronico_sim simulacion.launch.py
+\end{lstlisting}
+En otra terminal, el panel, que hace de mando:
+\begin{lstlisting}[style=bash]
+source /opt/ros/jazzy/setup.bash
+source sim_ws/install/setup.bash
+ros2 run eltronico_sim panel_andar
+\end{lstlisting}
+Opciones útiles: \texttt{headless:=true} (sin ventana), \texttt{tubo\_x:=0.6} (posición del obstáculo en m), \texttt{lado:=izquierda|derecha|auto}.
+
+Controlador C++ con el robot de pie (\texttt{sim\_pie\_ws}):
+\begin{lstlisting}[style=bash]
+source /opt/ros/jazzy/setup.bash
+source sim_pie_ws/install/setup.bash
+ros2 launch eltronico eltronico_launch.py        # escaleras
+ros2 launch eltronico pilar.launch.py            # pilar como obstáculo
+
+# en otra terminal:
+ros2 lifecycle set /eltronico configure
+ros2 lifecycle set /eltronico activate
+ros2 param set /eltronico behavior walk          # walk, turn_left, turn_right, climb, idle
+\end{lstlisting}
+
+Controlador C++ con el robot listo para escalar (\texttt{sim\_pie\_ws}):
+\begin{lstlisting}[style=bash]
+source /opt/ros/jazzy/setup.bash
+source sim_pie_ws/install/setup.bash
+ros2 launch eltronico_climb climb.launch.py        # apoyado en las escaleras
+
+# en otra terminal:
+ros2 lifecycle set /eltronico configure
+ros2 lifecycle set /eltronico activate
+ros2 param set /eltronico behavior retract_front          # extend_front, advance, idle, lift_legs, movimiento_eficiente
+\end{lstlisting}
+

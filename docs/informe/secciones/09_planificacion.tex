@@ -1,0 +1,25 @@
+\section{Planificación y conclusiones}
+
+\subsection*{Planificación}
+El proyecto se organizó en 13 fases, recogidas en los diagramas de Gantt y PERT del Anexo~D de \texttt{Anexos\_Eltronico.pdf}. Las tareas se distribuyeron de la siguiente manera:
+\begin{table}[H]
+\centering\small
+\begin{tabularx}{\linewidth}{@{}l >{\raggedright\arraybackslash}X@{}}
+\toprule
+\rowcolor{CabeceraInforme} \cabecerainforme{Integrante} & \cabecerainforme{Contribuciones} \\
+\midrule
+\rowcolor{white} Adrián & Diseño CAD, desarrollo del sistema principal y TUI, integración de hardware y software, adaptación de controladores al robot físico y pruebas experimentales. \\
+\rowcolor{FilaInforme} Claudia & Integración electrónica, alimentación, comunicación y mando IR, desarrollo del gemelo digital, simulación en Gazebo, pruebas físicas y elaboración del manual de mantenimiento. \\
+\rowcolor{white} Mario & Dimensionamiento de motores, rediseño de piezas, optimización de controladores, evasión en posición erguida, participación en las pruebas y elaboración del manual de usuario. \\
+\rowcolor{FilaInforme} Rebeca & Migración de PyBullet a Gazebo, adaptación de modelos CAD, URDF y mallas, implementación inicial del controlador C++ lifecycle, desarrollo y pruebas de estrategias de locomoción en simulación y elaboración del informe técnico. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection*{Conclusiones}
+\begin{itemize}
+  \item Se desarrolló un robot bípedo de diseño propio con distintas estrategias de locomoción y subida.
+  \item La arquitectura ROS~2 permitió separar el acceso al hardware de las interfaces de usuario y los controladores.
+  \item La utilización de servos de rotación continua requirió implementar mecanismos de reconstrucción de la posición articular y gestión de los errores de realimentación.
+\end{itemize}
+

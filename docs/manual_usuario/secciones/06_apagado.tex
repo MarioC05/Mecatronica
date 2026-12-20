@@ -1,0 +1,24 @@
+\section{Apagado y almacenamiento}
+
+\subsection{Apagado}
+\begin{enumerate}
+  \item Para el movimiento (\textbf{ESPACIO} en la TUI o \textbf{PLAY} en el mando).
+  \item Si quieres conservar el cero para la próxima sesión, lleva las patas al cero (\textbf{Z}, después \textbf{0}).
+  \item Sal de la TUI con \textbf{Q} y para el servidor con \textbf{Ctrl+C}. Al cerrarse deja los motores en neutro. Las trazas \texttt{KeyboardInterrupt} que aparecen al pulsar Ctrl+C no son errores.
+  \item Apaga la Pi desde la terminal antes de cortar la corriente. Primero sal del contenedor con \texttt{quitros}:
+\begin{lstlisting}[style=bash]
+quitros
+sudo shutdown -h now
+\end{lstlisting}
+  \item Espera a que se apague el LED verde de la Pi y acciona el interruptor general.
+  \item Desconecta la batería (XT60).
+\end{enumerate}
+
+\subsection{Almacenamiento}
+\begin{itemize}
+  \item Guarda el robot con la batería desconectada y el apoyo delantero extendido, apoyado sobre sus pies y la rueda loca.
+  \item Batería: si no se va a usar en días, déjala a tensión de almacenamiento (unos 3,8 V por celda, modo \emph{Storage} del cargador) en una bolsa ignífuga para LiPo.
+  \item Lugar seco, sin sol directo y lejos de fuentes de calor. El PETG y el ABS se deforman con calor.
+  \item No apiles peso sobre las patas: los engranajes y los ejes son de plástico.
+\end{itemize}
+

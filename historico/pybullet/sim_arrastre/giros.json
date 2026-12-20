@@ -1,0 +1,176 @@
+{
+ "atras_parejas": [
+  {
+   "amp_izq": 40,
+   "amp_der": 40,
+   "avance_cm_ciclo": -7.69,
+   "giro_deg_ciclo": -0.1,
+   "roll": -0.0,
+   "pitch": 17.5
+  },
+  {
+   "amp_izq": 40,
+   "amp_der": 20.0,
+   "avance_cm_ciclo": -2.62,
+   "giro_deg_ciclo": -1.1,
+   "roll": 17.1,
+   "pitch": 21.0
+  },
+  {
+   "amp_izq": 20.0,
+   "amp_der": 40,
+   "avance_cm_ciclo": -2.62,
+   "giro_deg_ciclo": 1.0,
+   "roll": -17.1,
+   "pitch": 21.0
+  },
+  {
+   "amp_izq": 40,
+   "amp_der": 0,
+   "avance_cm_ciclo": 0.28,
+   "giro_deg_ciclo": 4.6,
+   "roll": 30.7,
+   "pitch": 22.6
+  },
+  {
+   "amp_izq": 0,
+   "amp_der": 40,
+   "avance_cm_ciclo": 0.28,
+   "giro_deg_ciclo": -4.5,
+   "roll": -30.7,
+   "pitch": 22.6
+  },
+  {
+   "amp_izq": 40,
+   "amp_der": -40,
+   "avance_cm_ciclo": -2.05,
+   "giro_deg_ciclo": 10.6,
+   "roll": 43.8,
+   "pitch": 22.9
+  },
+  {
+   "amp_izq": -40,
+   "amp_der": 40,
+   "avance_cm_ciclo": -2.05,
+   "giro_deg_ciclo": -10.6,
+   "roll": -43.8,
+   "pitch": 22.9
+  }
+ ],
+ "adelante_ruedas": [
+  {
+   "amp_izq": 40,
+   "amp_der": 40,
+   "avance_cm_ciclo": 1.93,
+   "giro_deg_ciclo": -1.0,
+   "roll": 33.3,
+   "pitch": 0.0
+  },
+  {
+   "amp_izq": 40,
+   "amp_der": 20.0,
+   "avance_cm_ciclo": -0.23,
+   "giro_deg_ciclo": -7.8,
+   "roll": 21.9,
+   "pitch": -0.0
+  },
+  {
+   "amp_izq": 20.0,
+   "amp_der": 40,
+   "avance_cm_ciclo": 0.19,
+   "giro_deg_ciclo": 6.7,
+   "roll": 27.9,
+   "pitch": 3.1
+  },
+  {
+   "amp_izq": 40,
+   "amp_der": 0,
+   "avance_cm_ciclo": -0.63,
+   "giro_deg_ciclo": -3.9,
+   "roll": 7.3,
+   "pitch": -0.1
+  },
+  {
+   "amp_izq": 0,
+   "amp_der": 40,
+   "avance_cm_ciclo": -0.44,
+   "giro_deg_ciclo": 2.2,
+   "roll": 19.5,
+   "pitch": 7.9
+  },
+  {
+   "amp_izq": 40,
+   "amp_der": -40,
+   "avance_cm_ciclo": -0.79,
+   "giro_deg_ciclo": 4.5,
+   "roll": -0.0,
+   "pitch": -0.2
+  },
+  {
+   "amp_izq": -40,
+   "amp_der": 40,
+   "avance_cm_ciclo": -0.33,
+   "giro_deg_ciclo": -3.9,
+   "roll": -14.0,
+   "pitch": 20.8
+  }
+ ],
+ "adelante_max": [
+  {
+   "amp_izq": 40,
+   "amp_der": 40,
+   "avance_cm_ciclo": 2.82,
+   "giro_deg_ciclo": 3.2,
+   "roll": -39.1,
+   "pitch": 12.2
+  },
+  {
+   "amp_izq": 40,
+   "amp_der": 20.0,
+   "avance_cm_ciclo": 1.64,
+   "giro_deg_ciclo": 2.8,
+   "roll": -36.2,
+   "pitch": 15.3
+  },
+  {
+   "amp_izq": 20.0,
+   "amp_der": 40,
+   "avance_cm_ciclo": 1.62,
+   "giro_deg_ciclo": 0.5,
+   "roll": -31.3,
+   "pitch": 9.3
+  },
+  {
+   "amp_izq": 40,
+   "amp_der": 0,
+   "avance_cm_ciclo": -0.33,
+   "giro_deg_ciclo": -0.0,
+   "roll": -30.6,
+   "pitch": 20.9
+  },
+  {
+   "amp_izq": 0,
+   "amp_der": 40,
+   "avance_cm_ciclo": -0.5,
+   "giro_deg_ciclo": 0.9,
+   "roll": -19.5,
+   "pitch": 5.9
+  },
+  {
+   "amp_izq": 40,
+   "amp_der": -40,
+   "avance_cm_ciclo": 0.09,
+   "giro_deg_ciclo": 0.4,
+   "roll": -15.0,
+   "pitch": 33.4
+  },
+  {
+   "amp_izq": -40,
+   "amp_der": 40,
+   "avance_cm_ciclo": 0.05,
+   "giro_deg_ciclo": -0.5,
+   "roll": 2.6,
+   "pitch": -0.4
+  }
+ ]
+}
