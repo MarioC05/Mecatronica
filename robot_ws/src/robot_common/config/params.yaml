@@ -1,0 +1,3 @@
+# Parámetros de ejemplo (se cargan desde robot.launch.py)
+talker:
+  ros__parameters: {}

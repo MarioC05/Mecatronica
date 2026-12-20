@@ -1,0 +1,143 @@
+{
+ "fuente": "imitacion_20261216_135939",
+ "nota": "Ángulos de articulación (°) respecto al cero guardado; canal = PCA. Generado por eltronico_twin imitar_bag; el modo 9 recorre los pasos en orden.",
+ "inicio_deg": {
+  "0": -25.4,
+  "1": 31.2,
+  "2": 41.2,
+  "3": 6.2
+ },
+ "final_deg": {
+  "0": -244.7,
+  "1": -181.2,
+  "2": 160.5,
+  "3": 163.6
+ },
+ "pasos": [
+  {
+   "canal": 1,
+   "desde": 31.2,
+   "hasta": -15.3,
+   "t": 6.5
+  },
+  {
+   "canal": 3,
+   "desde": 6.2,
+   "hasta": 96.6,
+   "t": 18.39
+  },
+  {
+   "canal": 0,
+   "desde": -25.4,
+   "hasta": -100.9,
+   "t": 23.28
+  },
+  {
+   "canal": 2,
+   "desde": 41.2,
+   "hasta": 118.6,
+   "t": 29.56
+  },
+  {
+   "canal": 1,
+   "desde": -15.3,
+   "hasta": -181.2,
+   "t": 34.1
+  },
+  {
+   "canal": 0,
+   "desde": -100.9,
+   "hasta": -244.7,
+   "t": 45.86
+  },
+  {
+   "canal": 2,
+   "desde": 118.6,
+   "hasta": 160.5,
+   "t": 55.52
+  },
+  {
+   "canal": 3,
+   "desde": 96.6,
+   "hasta": 163.6,
+   "t": 63.4
+  }
+ ],
+ "descartado": [
+  {
+   "canal": 3,
+   "t": 18.39,
+   "motivo": "pulsación en contra (0.1 s)"
+  },
+  {
+   "canal": 3,
+   "t": 18.39,
+   "motivo": "excursión fuera del recorrido [-2.0, 96.6] (se queda 6.2 -> 96.6)"
+  },
+  {
+   "canal": 0,
+   "t": 23.28,
+   "motivo": "pulsación en contra (0.1 s)"
+  },
+  {
+   "canal": 0,
+   "t": 23.28,
+   "motivo": "excursión fuera del recorrido [-101.5, -19.5] (se queda -25.4 -> -100.9)"
+  },
+  {
+   "canal": 2,
+   "t": 29.56,
+   "motivo": "pulsación en contra (0.1 s)"
+  },
+  {
+   "canal": 2,
+   "t": 29.56,
+   "motivo": "excursión fuera del recorrido [28.1, 118.7] (se queda 41.2 -> 118.6)"
+  },
+  {
+   "canal": 1,
+   "t": 43.59,
+   "motivo": "pulsación en contra (0.3 s)"
+  },
+  {
+   "canal": 1,
+   "t": 34.1,
+   "motivo": "excursión fuera del recorrido [-196.7, -15.3] (se queda -15.3 -> -181.2)"
+  },
+  {
+   "canal": 0,
+   "t": 45.86,
+   "motivo": "pulsación en contra (0.1 s)"
+  },
+  {
+   "canal": 0,
+   "t": 53.35,
+   "motivo": "pulsación en contra (0.1 s)"
+  },
+  {
+   "canal": 0,
+   "t": 45.86,
+   "motivo": "excursión fuera del recorrido [-252.8, -89.0] (se queda -100.9 -> -244.7)"
+  },
+  {
+   "canal": 2,
+   "t": 55.52,
+   "motivo": "pulsación en contra (0.1 s)"
+  },
+  {
+   "canal": 2,
+   "t": 56.01,
+   "motivo": "tramo en sentido contrario (1.4 s)"
+  },
+  {
+   "canal": 2,
+   "t": 61.99,
+   "motivo": "pulsación en contra (0.1 s)"
+  },
+  {
+   "canal": 2,
+   "t": 55.52,
+   "motivo": "excursión fuera del recorrido [44.9, 172.6] (se queda 118.6 -> 160.5)"
+  }
+ ]
+}

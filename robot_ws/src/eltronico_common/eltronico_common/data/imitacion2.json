@@ -1,0 +1,106 @@
+{
+ "fuente": "imitacion_20261216_141643",
+ "nota": "Ángulos de articulación (°) respecto al cero guardado; canal = PCA. Generado por eltronico_twin imitar_bag; el modo 9 recorre los pasos en orden.",
+ "inicio_deg": {
+  "0": 0.0,
+  "1": -0.0,
+  "2": -0.0,
+  "3": 0.3
+ },
+ "final_deg": {
+  "0": -219.8,
+  "1": -230.9,
+  "2": 99.3,
+  "3": 99.1
+ },
+ "pasos": [
+  {
+   "canal": 0,
+   "desde": 0.0,
+   "hasta": -57.8,
+   "t": 1.25
+  },
+  {
+   "canal": 2,
+   "desde": -0.0,
+   "hasta": 99.3,
+   "t": 10.23
+  },
+  {
+   "canal": 1,
+   "desde": -0.0,
+   "hasta": -56.1,
+   "t": 15.29
+  },
+  {
+   "canal": 3,
+   "desde": 0.3,
+   "hasta": 99.1,
+   "t": 25.05
+  },
+  {
+   "canal": 0,
+   "desde": -57.8,
+   "hasta": -219.8,
+   "t": 28.96
+  },
+  {
+   "canal": 1,
+   "desde": -56.1,
+   "hasta": -230.9,
+   "t": 36.77
+  }
+ ],
+ "descartado": [
+  {
+   "canal": 0,
+   "t": 1.25,
+   "motivo": "pulsación en contra (0.1 s)"
+  },
+  {
+   "canal": 0,
+   "t": 1.25,
+   "motivo": "excursión fuera del recorrido [-58.2, 5.2] (se queda 0.0 -> -57.8)"
+  },
+  {
+   "canal": 2,
+   "t": 10.23,
+   "motivo": "pulsación en contra (0.1 s)"
+  },
+  {
+   "canal": 2,
+   "t": 10.23,
+   "motivo": "excursión fuera del recorrido [-11.3, 99.4] (se queda -0.0 -> 99.3)"
+  },
+  {
+   "canal": 1,
+   "t": 15.29,
+   "motivo": "pulsación en contra (0.1 s)"
+  },
+  {
+   "canal": 1,
+   "t": 15.29,
+   "motivo": "excursión fuera del recorrido [-23.4, 7.7] (se queda -0.0 -> -22.9)"
+  },
+  {
+   "canal": 1,
+   "t": 20.69,
+   "motivo": "parada intermedia en -22.9 (tramo fusionado)"
+  },
+  {
+   "canal": 0,
+   "t": 28.96,
+   "motivo": "pulsación en contra (0.3 s)"
+  },
+  {
+   "canal": 0,
+   "t": 28.96,
+   "motivo": "excursión fuera del recorrido [-221.8, -49.9] (se queda -57.8 -> -219.8)"
+  },
+  {
+   "canal": null,
+   "t": 44.99,
+   "motivo": "grabación cortada: orden leg_zero/save (cambia el cero o mueve sola las patas)"
+  }
+ ]
+}
