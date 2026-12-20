@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.8)
+project(eltronico_devices)
+find_package(ament_cmake REQUIRED)
+install(PROGRAMS scripts/servos_ros2.py DESTINATION lib/${PROJECT_NAME} RENAME servos_ros2)
+install(FILES scripts/servos_tui.py DESTINATION lib/${PROJECT_NAME})
+ament_package()

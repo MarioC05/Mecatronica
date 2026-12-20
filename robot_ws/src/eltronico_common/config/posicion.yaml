@@ -1,0 +1,35 @@
+# Nodo /eltronico_posicion en el robot real. Listas en orden hip_left, knee_left, hip_right, knee_right.
+eltronico_posicion:
+  ros__parameters:
+    rate: 20.0
+    command_topic: /forward_position_controller/commands
+    # Servo N de /servos/servoN: servo1 cadera der., servo2 cadera izq., servo3 rodilla der.,
+    # servo4 rodilla izq. (indicado por el usuario el 24/11/2026).
+    servos: [2, 4, 1, 3]
+    gear_ratio: [-3.0, -3.0, -3.0, -3.0]   # engranaje 36/12; signo por lado sin medir
+    # +1 si un mando positivo hace crecer el feedback. SIN comprobar en el robot real.
+    motor_sign: [1, 1, 1, 1]
+    # Referencia guardada por ~/calibrate (feedback absoluto por vuelta de motor).
+    # Si no existe, auto_zero asume que arranca en initial_position_deg.
+    calibration_file: ~/.config/eltronico/calibracion_posicion.yaml
+    auto_zero: true                        # asume que arranca en initial_position_deg
+    initial_position_deg: [0.0, 0.0, 0.0, 0.0]
+    # Recorrido verificado. No ampliar sin validar CAD, colisiones y par.
+    lower_limit_deg: [-3.0, -38.0, -3.0, -38.0]
+    upper_limit_deg: [3.0, 0.0, 3.0, 0.0]
+    ramp_deg_s: 10.0
+    # Ajuste elegido en simulación: queda un sobrepaso de 2-3° por el margen de arranque.
+    kp: 0.5                  # velocidad normalizada por radián de error
+    max_speed: 0.1           # no superar --limit del servidor
+    tolerance_deg: 1.0
+    limit_margin_deg: 3.0    # parada si la MEDIDA sale de los límites más este margen
+    max_error_deg: 15.0      # error de seguimiento que provoca parada
+    max_state_age_s: 0.3
+
+# Pestaña LIFECYCLE de la TUI (servidor con --walk-real-config). Ángulos del microservo
+# PCA4 para el apoyo delantero. SIN calibrar: mientras estén comentados, RETRAER/EXTENDER
+# se omiten. Mídelos en la pestaña MICROSERVO antes de descomentarlos.
+eltronico_lifecycle:
+  ros__parameters: {}
+    # front_extended_deg: 90.0
+    # front_retracted_deg: 0.0

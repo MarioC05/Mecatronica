@@ -1,0 +1,23 @@
+# Servicio de arranque del modo examen (19/12/2026). NO ACTIVADO.
+# Instalar en la Pi (host, fuera del contenedor):
+#   sudo cp ~/ros2_docker/ros2_ws/install/eltronico_common/share/eltronico_common/arranque/eltronico-examen.service /etc/systemd/system/
+#   sudo systemctl daemon-reload
+# Probar sin dejarlo activado:  sudo systemctl start eltronico-examen   (parar: sudo systemctl stop eltronico-examen)
+# Activar al encender (cuando se decida):  sudo systemctl enable eltronico-examen
+[Unit]
+Description=Eltronico: modo examen (servidor + mando IR + examen + bridges)
+After=docker.service network-online.target eltronico-ir-nec.service
+Wants=network-online.target
+Requires=docker.service
+
+[Service]
+Type=simple
+User=eltronico
+ExecStart=/bin/bash /home/eltronico/ros2_docker/ros2_ws/install/eltronico_common/share/eltronico_common/arranque/arranque_examen.sh
+ExecStop=/usr/bin/docker exec ros2_jazzy_container pkill -INT -f examen.launch.py
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=15
+
+[Install]
+WantedBy=multi-user.target
